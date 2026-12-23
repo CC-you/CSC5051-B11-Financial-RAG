@@ -1,0 +1,12 @@
+{
+  "beta": 0.04,
+  "device": "CPU",
+  "fixture": "random one-layer Qwen2, 32 hidden units, toy vocabulary, unquantized",
+  "generations_per_group": 8,
+  "grpo_optimizer_steps": 1,
+  "oracle_rows": 3,
+  "scope": "Trainer, reference and generation API integration only. No model quality estimate.",
+  "sft_optimizer_steps": 1,
+  "toy_gradient_norm": 0.0,
+  "toy_grpo_reward": 0.0
+}

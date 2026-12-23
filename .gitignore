@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Unpacked large data files (reconstructed via `python scripts/unpack_data.py`)
+data/experiment/rag_corpus.jsonl
+data/experiment/sft.jsonl
+data/experiment/.*.tmp
+
+# Local training runs, checkpoints, and caches
+runs/
+hf_cache/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Report drafts (excluded from public code repository)
+report/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+{
+  "qwen7b_a100": {
+    "cpt_blocks": 1839,
+    "cpt_packed_tokens": 1882368,
+    "grpo_selected": 800,
+    "grpo_skipped_before_selection": 4,
+    "sft_recipe_counts": {
+      "FinQA": 746,
+      "TAT-QA": 2174,
+      "evidence_text": 480,
+      "general_cot": 300,
+      "refusal": 300
+    },
+    "sft_selected": 4000,
+    "sft_skipped_before_selection": 50
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "description": "Reference self-score and sign-flip regression only; no LLM performance claim.",
+  "finance_test": {
+    "numeric_negative_count": 103,
+    "reference_exact": 1000,
+    "reference_failures": [],
+    "sign_reversal_false_positives": [],
+    "total": 1000
+  },
+  "finance_validation": {
+    "numeric_negative_count": 31,
+    "reference_exact": 300,
+    "reference_failures": [],
+    "sign_reversal_false_positives": [],
+    "total": 300
+  },
+  "general_test": {
+    "numeric_negative_count": 0,
+    "reference_exact": 500,
+    "reference_failures": [],
+    "sign_reversal_false_positives": [],
+    "total": 500
+  },
+  "grpo": {
+    "answerable_count": 1800,
+    "answerable_false_refusal_nonzero": [],
+    "answerable_reference_reward_1": 1800,
+    "numeric_negative_count": 304,
+    "reference_reward_0": 0,
+    "reference_reward_1": 2000,
+    "sign_reversal_false_positives": [],
+    "total": 2000,
+    "unanswerable_count": 200,
+    "unanswerable_hallucination_nonzero": [],
+    "unanswerable_refusal_reward_1": 200,
+    "wrong_numeric_zero_check": true
+  },
+  "scoring_version": "financial-v3",
+  "sft": {
+    "numeric_negative_count": 849,
+    "reference_exact": 10000,
+    "reference_failures": [],
+    "sign_reversal_false_positives": [],
+    "total": 10000
+  },
+  "status": "PASS"
+}

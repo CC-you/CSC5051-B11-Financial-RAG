@@ -1,0 +1,25 @@
+{
+  "dataset": "FinanceBench",
+  "index_load_seconds": 3.2996276670019142,
+  "questions": 150,
+  "retrieval": "document-scoped BM25",
+  "scope": "retrieval-only; no LLM inference",
+  "top_k": {
+    "1": {
+      "all_gold_pages_hit_rate": 0.16,
+      "any_gold_page_hit_rate": 0.16666666666666666,
+      "mean_gold_page_recall": 0.16333333333333333
+    },
+    "4": {
+      "all_gold_pages_hit_rate": 0.26666666666666666,
+      "any_gold_page_hit_rate": 0.2733333333333333,
+      "mean_gold_page_recall": 0.27
+    },
+    "8": {
+      "all_gold_pages_hit_rate": 0.3333333333333333,
+      "any_gold_page_hit_rate": 0.36,
+      "mean_gold_page_recall": 0.3466666666666667
+    }
+  },
+  "warning": "Page hit does not prove that the exact supporting span fits the selected chunk."
+}

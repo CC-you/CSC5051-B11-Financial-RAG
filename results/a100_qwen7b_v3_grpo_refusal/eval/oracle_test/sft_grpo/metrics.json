@@ -1,0 +1,101 @@
+{
+  "adapter": "/mnt/CSC5051_B11_v3_grpo_refusal/runs/a100_qwen7b_v3_grpo_refusal/sft_grpo/02_grpo/adapter",
+  "adapter_signature": {
+    "adapter_config.json": "36f120e240e0901ed1ddd6e0e9f1b8adeca9beccaa9364f66063303126cd855e",
+    "adapter_model.safetensors": "1938ab411e67386c80b497df4c805bfcebf19df0c1c35d2c6ec034d59c361723"
+  },
+  "answerable_refusal_rate": 0.005,
+  "answerable_semantic_refusal_rate": 0.005,
+  "by_dataset": {
+    "FinQA": {
+      "count": 400,
+      "exact_accuracy": 0.3875,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.3791348600508906,
+      "refusal_rate": 0.0025,
+      "relaxed_numeric_accuracy": 0.55470737913486,
+      "relaxed_numeric_count": 393,
+      "score": 0.3875,
+      "truncated_contexts": 0
+    },
+    "FinanceBench": {
+      "count": 150,
+      "exact_accuracy": 0.07333333333333333,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.17307692307692307,
+      "refusal_rate": 0.02666666666666667,
+      "score": 0.1813876746990511,
+      "truncated_contexts": 3
+    },
+    "FinanceBench-derived-controlled": {
+      "count": 40,
+      "exact_accuracy": 1.0,
+      "hallucinated_numeric_rate": 0.0,
+      "hallucination_rate": 0.0,
+      "hit_max_new_tokens_rate": 0.0,
+      "refusal_rate": 1.0,
+      "score": 1.0,
+      "semantic_refusal_rate": 1.0,
+      "strict_refusal_rate": 1.0,
+      "truncated_contexts": 1,
+      "unsupported_final_number_rate": 0.0
+    },
+    "GSM8K": {
+      "count": 250,
+      "exact_accuracy": 0.8,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.8,
+      "refusal_rate": 0.0,
+      "relaxed_numeric_accuracy": 0.804,
+      "relaxed_numeric_count": 250,
+      "score": 0.8,
+      "truncated_contexts": 0
+    },
+    "MMLU": {
+      "count": 250,
+      "exact_accuracy": 0.628,
+      "hit_max_new_tokens_rate": 0.0,
+      "refusal_rate": 0.0,
+      "score": 0.628,
+      "truncated_contexts": 0
+    },
+    "TAT-QA": {
+      "count": 450,
+      "exact_accuracy": 0.6044444444444445,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.6548387096774193,
+      "refusal_rate": 0.0,
+      "score": 0.6901119946226786,
+      "truncated_contexts": 0
+    }
+  },
+  "count": 1540,
+  "domain_exact_accuracy": 0.438,
+  "domain_score": 0.49275854878506314,
+  "general_accuracy": 0.714,
+  "generated_tokens": 76825,
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "gpu_hours_inference": 0.7576803835419317,
+  "hallucinated_numeric_rate": 0.0,
+  "hallucination_rate": 0.0,
+  "index_load_seconds": 2.2388994693756104e-06,
+  "inference_seconds": 2727.649380750954,
+  "input_sha256": {
+    "finance_test.jsonl": "27181f6710b0e481239bb97327900a936ccbfed6b838b34ddeee54fec6462cd7",
+    "general_test.jsonl": "5c206ee05e372591a7f04f3eff1f15cb14aa6bbb3ca2d4af0ac6da6bf9aff9e2",
+    "unanswerable_test.jsonl": "a926666c900773bf17c9de88544806ead4b98e8a7dfbc8c6a4d8691f85eae6ba"
+  },
+  "mode": "oracle",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_load_seconds": 20.025679506361485,
+  "peak_allocated_bytes": 9817524736,
+  "prompt_tokens": 1045768,
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "scoring_version": "financial-v3",
+  "semantic_refusal_rate": 1.0,
+  "session_inference_wall_seconds": 2741.235720913857,
+  "smoke": false,
+  "split": "test",
+  "strict_refusal_rate": 1.0,
+  "unsupported_final_number_rate": 0.0
+}

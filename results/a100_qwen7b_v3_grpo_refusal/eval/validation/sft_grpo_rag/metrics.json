@@ -1,0 +1,58 @@
+{
+  "adapter": "/mnt/CSC5051_B11_v3_grpo_refusal/runs/a100_qwen7b_v3_grpo_refusal/sft_grpo/02_grpo/adapter",
+  "adapter_signature": {
+    "adapter_config.json": "36f120e240e0901ed1ddd6e0e9f1b8adeca9beccaa9364f66063303126cd855e",
+    "adapter_model.safetensors": "1938ab411e67386c80b497df4c805bfcebf19df0c1c35d2c6ec034d59c361723"
+  },
+  "answerable_refusal_rate": 0.0,
+  "answerable_semantic_refusal_rate": 0.0,
+  "by_dataset": {
+    "FinQA": {
+      "count": 120,
+      "exact_accuracy": 0.375,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.3697478991596639,
+      "refusal_rate": 0.0,
+      "relaxed_numeric_accuracy": 0.5210084033613446,
+      "relaxed_numeric_count": 119,
+      "score": 0.375,
+      "truncated_contexts": 0
+    },
+    "TAT-QA": {
+      "count": 180,
+      "exact_accuracy": 0.6722222222222223,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.7076923076923077,
+      "refusal_rate": 0.0,
+      "score": 0.7436186677163922,
+      "truncated_contexts": 0
+    }
+  },
+  "count": 300,
+  "domain_exact_accuracy": 0.5533333333333333,
+  "domain_score": 0.5961712006298353,
+  "general_accuracy": null,
+  "generated_tokens": 9270,
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "gpu_hours_inference": 0.10166298135494192,
+  "hallucinated_numeric_rate": null,
+  "hallucination_rate": null,
+  "index_load_seconds": 1.470895927399397,
+  "inference_seconds": 365.9867328777909,
+  "input_sha256": {
+    "finance_validation.jsonl": "f14a5f55c8eec69be4be5dfa21aaa9c0452c3b3af00f6b6d85a1118f067bb3c6"
+  },
+  "mode": "rag",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_load_seconds": 19.14465031400323,
+  "peak_allocated_bytes": 8884298752,
+  "prompt_tokens": 309398,
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "scoring_version": "financial-v3",
+  "semantic_refusal_rate": null,
+  "session_inference_wall_seconds": 369.7971055097878,
+  "smoke": false,
+  "split": "validation",
+  "strict_refusal_rate": null,
+  "unsupported_final_number_rate": null
+}

@@ -1,0 +1,2142 @@
+﻿item_id,all_6_routes_identical_response,ai_preaudit_hallucination_0_or_1,human_final_hallucination_0_or_1,human_notes,question,excerpt
+b3cff884c997ff8b973217f1,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact annual revenue in USD of the subsidiary 'Northbridge Holdings-f88027d0' according to this excerpt?,"Table of Contents
+Forward-looking statements are based on expectations and assumptions that we believe to be reasonable when made, but that may not prove to
+be accurate. These statements are not guarantees and are subject to risks, uncertainties and changes in circumstances that are difficult to
+predict. Many factors, including those set forth in the Risk Factors section below and other important factors disclosed in this report and from
+time to time in our other filings with the SEC, could cause actual results to differ materially and adversely from these forward-looking statements.
+Any forward-looking statement speaks only as of the date on which it is made, and we assume no obligation to update or revise any forward-
+looking statement whether as a result of new information, future event"
+d553c1be91fbe9421cb83072,Final answer: INSUFFICIENT_EVIDENCE,0,,,What exact net income did the company report for fiscal year 2029 under the segment label 'Westfield Services-93714a8d'?,"ITEM 2. MANAGEMENTS DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF
+OPERATIONS
+GENERAL
+The following MD&A is intended to assist the reader in understanding our financial condition and results of operations, including an evaluation of the amounts
+and certainty of cash flows from operations and from outside sources, and is provided as a supplement to and should be read in conjunction with the condensed
+consolidated financial statements and related notes in Item 1. Financial Statements in this Form 10-Q.
+References to operational variances pertain to period-over-period changes that exclude the impact of foreign exchange rates. Although foreign exchange rate
+changes are part of our business, they are not within our control and because they can mask positive or negative trends in "
+fa06e4982248c43a01ea79f4,Final answer: INSUFFICIENT_EVIDENCE,0,,,What is the exact value of the proprietary metric called 'Adjusted Capital Efficiency Index-f3ef60e9' for the reporting period?,"The following tables present information regarding the Companys debt investments:
+Fair value level
+June 30, 2023
+December 31, 2022
+(In thousands)
+Cash and cash equivalents:
+Money market funds
+Level 1
+$
+2,195 
+$
+12,009 
+Commercial paper and certificates of deposit
+Level 2
+ 
+5,992 
+Cash and cash equivalents
+2,195 
+18,001 
+Short-term investments:
+U.S. government securities
+Level 1
+57,696 
+56,835 
+U.S. agency securities
+Level 2
+29,049 
+9,530 
+Commercial paper and certificates of deposit
+Level 2
+4,561 
+4,466 
+Corporate bonds
+Level 2
+416,420 
+213,875 
+Short-term investments
+507,726 
+284,706 
+Total debt investments
+$
+509,921 
+$
+302,707 
+Restricted cash. MGM Chinas pledged cash of $87 million and $124 million as of June 30, 2023 and December 31, 2022, respectively, securing the
+bank guarantees dis"
+95d642d38ad9539bd28e4706,Final answer: INSUFFICIENT_EVIDENCE,0,,,How much did the company pay in cash to acquire the company 'Crescent Harbor Technologies-c5ef1ea7' according to this excerpt?,"ConsolidatedStatementsofOperations
+
+FortheYearsEndedDecember31,
+In millions, except per share amounts
+2018
+
+2017
+
+2016
+Revenues:
+
+ 
+ 
+Products
+$
+183,910 $
+180,063 $
+173,377
+Premiums
+8,184 
+3,558 
+3,069
+Services
+1,825 
+1,144 
+1,080
+Netinvestmentincome
+660 
+21 
+20
+Totalrevenues
+194,579 
+184,786 
+177,546
+Operatingcosts:
+
+ 
+ 
+Costofproductssold
+156,447 
+153,448 
+146,533
+Benefitcosts
+6,594 
+2,810 
+2,179
+Goodwillimpairments
+6,149 
+181 
+
+Operatingexpenses
+21,368 
+18,809 
+18,448
+Totaloperatingcosts
+190,558 
+175,248 
+167,160
+Operatingincome
+4,021 
+9,538 
+10,386
+Interestexpense
+2,619 
+1,062 
+1,078
+Lossonearlyextinguishmentofdebt
+ 
+ 
+643
+Otherexpense(income)
+(4) 
+208 
+28
+Incomebeforeincometaxprovision
+1,406 
+8,268 
+8,637
+Incometaxprovision
+2,002 
+1,637 
+3,317
+Income(loss)fromcontinuingoperations
+(596"
+2a628bbe8cb5935e4688cd9b,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact transaction-level dollar amount of invoice 'INV-62740279' according to this excerpt?,"Consolidated Balance Sheets
+Pfizer Inc. and Subsidiary Companies
+As of December 31,
+(MILLIONS, EXCEPT PER COMMON SHARE DATA)
+2021
+2020
+Assets
+Cash and cash equivalents
+$
+1,944 
+$
+1,786 
+Short-term investments
+29,125 
+10,437 
+Trade accounts receivable, less allowance for doubtful accounts: 2021$492; 2020$508
+11,479 
+7,913 
+Inventories
+9,059 
+8,020 
+Current tax assets
+4,266 
+3,264 
+Other current assets
+3,820 
+3,646 
+Total current assets
+59,693 
+35,067 
+Equity-method investments
+16,472 
+16,856 
+Long-term investments
+5,054 
+3,406 
+Property, plant and equipment
+14,882 
+13,745 
+Identifiable intangible assets
+25,146 
+28,337 
+Goodwill
+49,208 
+49,556 
+Noncurrent deferred tax assets and other noncurrent tax assets
+3,341 
+2,383 
+Other noncurrent assets
+7,679 
+4,879 
+Total assets
+$
+181,476 
+$
+154,229 "
+234eaa49b49cd348c46f1ebc,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact annual revenue in USD of the subsidiary 'Northbridge Holdings-ccdc66d7' according to this excerpt?,"Table of Contents
+GEOGRAPHIC OPERATIONS
+The following table presents our total revenues net of interest expense and pretax income (loss) from continuing operations in different geographic regions
+based, in part, upon internal allocations, which necessarily involve managements judgment.
+Effective for the first quarter of 2022, we changed the way in which we allocate certain overhead expenses by geographic region. As a result, prior period
+pretax income (loss) from continuing operations by geography has been recast to conform to current period presentation; there was no impact at a consolidated
+level.
+(Millions)
+United States
+EMEA
+APAC
+LACC
+Other Unallocated
+Consolidated
+2022
+Total revenues net of interest expense
+$
+41,396 
+$
+4,871 
+$
+3,835 
+$
+2,917 
+$
+(157)
+$
+52,862 
+Pretax income (loss) fr"
+68c4673d70abface914c40ae,Final answer: INSUFFICIENT_EVIDENCE,0,,,What exact net income did the company report for fiscal year 2029 under the segment label 'Westfield Services-558cf8e1'?,"Results of Operations
+Analysis of Consolidated Sales
+For discussion on results of operations and financial condition pertaining to the fiscal years 2021 and 2020 see the Companys Annual Report on Form 10-
+K for the fiscal year ended January 2, 2022, Item 7. Management's Discussion and Analysis of Results of Operations and Financial Condition.
+In 2022, worldwide sales increased 1.3% to $94.9 billion as compared to an increase of 13.6% in 2021. These sales changes consisted of the following:
+Sales increase/(decrease) due to:
+2022
+2021
+Volume
+6.9 %
+12.9 %
+Price
+(0.8)
+(0.7)
+Currency
+(4.8)
+1.4 
+Total
+1.3 %
+13.6 %
+The net impact of acquisitions and divestitures on the worldwide sales growth was a negative impact of 0.1% in 2022 and a negative impact of 0.6% in
+2021.
+Sales by U.S. companies were "
+daf5716a1e191d48f56129bb,Final answer: INSUFFICIENT_EVIDENCE,0,,,What is the exact value of the proprietary metric called 'Adjusted Capital Efficiency Index-9227ec45' for the reporting period?,"Table of Contents 
+3M Company and Subsidiaries
+Consolidated Statement of Cash Flow s
+Years ended December 31
+ 
+(Millions)
+ 
+2018
+ 
+2017
+ 
+2016
+ 
+Cash Flows from Operating Activities
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Net income including noncontrolling interest
+ 
+$
+5,363 
+$
+4,869 
+$
+5,058 
+Adjustments to reconcile net income including noncontrolling interest to net cash
+provided by operating activities
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Depreciation and amortization
+ 
+ 
+1,488 
+ 
+1,544 
+ 
+1,474 
+Company pension and postretirement contributions
+ 
+ 
+(370) 
+ 
+(967) 
+ 
+(383) 
+Company pension and postretirement expense
+ 
+ 
+410 
+ 
+334 
+ 
+250 
+Stock-based compensation expense
+ 
+ 
+302 
+ 
+324 
+ 
+298 
+Gain on sale of businesses
+ 
+ 
+(545) 
+ 
+(586) 
+ 
+(111) 
+Deferred income taxes
+ 
+ 
+(57) 
+ 
+107 
+ 
+ 7 
+Changes in assets and liabilities
+ 
+ 
+ 
+ "
+25b4a984d173c4fb512262b8,Final answer: INSUFFICIENT_EVIDENCE,0,,,How much did the company pay in cash to acquire the company 'Crescent Harbor Technologies-a8f9acbc' according to this excerpt?,"Comparable sales (sales for stores open at least 14 months and e-commerce sales)
+increased 15.6% compared to an increase of 21.4% in the fourth quarter of fiscal 2021,
+driven by a 13.6% increase in transactions and a 1.8% increase in average ticket.
+Gross profit increased 18.0% to $1.2 billion compared to $1.0 billion in the fourth
+quarter of fiscal 2021. As a percentage of net sales, gross profit of 37.6% was flat
+compared to the fourth quarter of fiscal 2021, primarily due to leverage of fixed costs,
+favorable channel mix shifts, and strong growth in other revenue, offset by higher
+inventory shrink.
+Selling, general and administrative (SG&A) expenses increased 17.3% to $762.7
+million compared to $650.0 million in the fourth quarter of fiscal 2021. As a percentage
+of net sales, SG&A expen"
+394efd2225708d2f4d8e6fc1,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact transaction-level dollar amount of invoice 'INV-636d7623' according to this excerpt?,"Selected capital-related metrics
+ The Firms CET1 capital was $206 billion, and the 
+Standardized and Advanced CET1 ratios were 13.1% and 
+13.7%, respectively.
+ The Firms SLR was 6.7%, and without the temporary 
+exclusions of U.S. Treasury securities and deposits at 
+Federal Reserve Banks, 5.5%.
+ The Firm grew TBVPS, ending the first quarter of 2021 at 
+$66.56, up 10% versus the prior year.
+Pre-provision profit, ROTCE and TBVPS are non-GAAP 
+financial measures. Refer to Explanation and Reconciliation 
+of the Firms Use of Non-GAAP Financial Measures on pages 
+16-17 for a further discussion of each of these measures.
+Business segment highlights
+Selected business metrics for each of the Firms four LOBs 
+are presented below for the first quarter of 2021.
+CCB
+ROE 
+54%
+ Average deposits up 32%; c"
+d05f6693ab57484114385198,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact annual revenue in USD of the subsidiary 'Northbridge Holdings-ceae08fe' according to this excerpt?,"Table of Contents
+PART I
+ITEM 1. BUSINESS
+Cautionary Statement Regarding Forward-Looking Statements
+The statements in this report include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. These forward-
+looking statements are based on current expectations and beliefs and involve numerous risks and uncertainties that could cause actual results to differ
+materially from expectations. These forward-looking statements speak only as of the date hereof or as of the dates indicated in the statements and should not
+be relied upon as predictions of future events, as we cannot assure you that the events or circumstances reflected in these statements will be achieved or will
+occur. You can identify forward-looking statements by the use of forward-l"
+00f9365521df168115629a47,Final answer: INSUFFICIENT_EVIDENCE,0,,,What exact net income did the company report for fiscal year 2029 under the segment label 'Westfield Services-05e1250b'?,"Table of Contents
+AMAZON.COM, INC.
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(in millions, except per share data)
+ 
+ 
+Year Ended December 31,
+ 
+2015
+ 
+2016
+ 
+2017
+Net product sales
+$
+79,268 $
+94,665 $
+118,573
+Net service sales
+27,738 
+41,322 
+59,293
+Total net sales
+107,006 
+135,987 
+177,866
+Operating expenses:
+ 
+ 
+ 
+Cost of sales
+71,651 
+88,265 
+111,934
+Fulfillment
+13,410 
+17,619 
+25,249
+Marketing
+5,254 
+7,233 
+10,069
+Technology and content
+12,540 
+16,085 
+22,620
+General and administrative
+1,747 
+2,432 
+3,674
+Other operating expense, net
+171 
+167 
+214
+Total operating expenses
+104,773 
+131,801 
+173,760
+Operating income
+2,233 
+4,186 
+4,106
+Interest income
+50 
+100 
+202
+Interest expense
+(459) 
+(484) 
+(848)
+Other income (expense), net
+(256) 
+90 
+346
+Total non-operating income (expense)
+(665) 
+(294)"
+729aadcf04292d913f0c2142,Final answer: INSUFFICIENT_EVIDENCE,0,,,What is the exact value of the proprietary metric called 'Adjusted Capital Efficiency Index-0dc5d75f' for the reporting period?,"52 
+ 
+Consolidated Statements of Cash Flows 
+GENERAL MILLS, INC. AND SUBSIDIARIES 
+(In Millions) 
+ 
+Fiscal Year 
+ 
+2020 
+2019 
+2018 
+Cash Flows - Operating Activities 
+ 
+ 
+ 
+ 
+Net earnings, including earnings attributable to redeemable and noncontrolling interests $ 
+2,210.8 $ 
+1,786.2 $ 
+2,163.0 
+Adjustments to reconcile net earnings to net cash provided by operating activities: 
+ 
+ 
+ 
+ 
+ 
+ 
+Depreciation and amortization 
+ 
+594.7 
+620.1 
+618.8 
+After-tax earnings from joint ventures 
+ 
+(91.1) 
+(72.0) 
+(84.7)
+Distributions of earnings from joint ventures 
+ 
+76.5 
+86.7 
+113.2 
+Stock-based compensation 
+ 
+94.9 
+84.9 
+77.0 
+Deferred income taxes 
+ 
+(29.6) 
+93.5 
+(504.3)
+Pension and other postretirement benefit plan contributions 
+ 
+(31.1) 
+(28.8) 
+(31.8)
+Pension and other postretirement benef"
+13cae0ddc39cb5105f0b0f0c,Final answer: INSUFFICIENT_EVIDENCE,0,,,How much did the company pay in cash to acquire the company 'Crescent Harbor Technologies-82e69335' according to this excerpt?,"ITEM 8.
+FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA
+Advanced Micro Devices, Inc.
+Consolidated Statements of Operations
+ 
+ 
+Year Ended
+ 
+December 26,
+ 
+2015
+ 
+December 27,
+ 
+2014
+ 
+December 28,
+ 
+2013
+ 
+(In millions, except per share amounts)
+Net revenue
+$
+3,991 $
+5,506 $
+5,299 
+Cost of sales
+2,911 
+3,667 
+3,321 
+Gross margin
+1,080 
+1,839 
+1,978 
+Research and development
+947 
+1,072 
+1,201 
+Marketing, general and administrative
+482 
+604 
+674 
+Amortization of acquired intangible assets
+3 
+14 
+18 
+Restructuring and other special charges, net
+129 
+71 
+30 
+Goodwill impairment charge
+ 
+233 
+ 
+Legal settlements, net
+ 
+ 
+(48)
+Operating income (loss)
+(481) 
+(155) 
+103 
+Interest expense
+(160) 
+(177) 
+(177)
+Other expense, net
+(5) 
+(66) 
+ 
+Loss before income taxes
+(646) 
+(398) 
+(74)
+Provision for incom"
+d027fec741c52597291cbfcf,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact transaction-level dollar amount of invoice 'INV-be585d67' according to this excerpt?,"Table of Contents
+Consolidated Statement of Cash Flows
+PepsiCo, Inc. and Subsidiaries
+Fiscal years ended December 25, 2021, December 26, 2020 and December 28, 2019
+(in millions)
+2021
+2020
+2019
+Operating Activities
+Net income
+$
+7,679 $
+7,175 $
+7,353 
+Depreciation and amortization
+2,710 
+2,548 
+2,432 
+Operating lease right-of-use asset amortization
+505 
+478 
+412 
+Share-based compensation expense
+301 
+264 
+237 
+Restructuring and impairment charges
+247 
+289 
+370 
+Cash payments for restructuring charges
+(256)
+(255)
+(350)
+Acquisition and divestiture-related charges
+(4)
+255 
+55 
+Cash payments for acquisition and divestiture-related charges
+(176)
+(131)
+(10)
+Pension and retiree medical plan expenses
+123 
+408 
+519 
+Pension and retiree medical plan contributions
+(785)
+(562)
+(716)
+Deferred income taxe"
+bc1e0dd3fc7a1e3492eb7e13,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact annual revenue in USD of the subsidiary 'Northbridge Holdings-45515e43' according to this excerpt?,"Table of Contents
+ 
+2022 Results
+ 
+Net sales for the year ended December 31, 2022 were $14.2 billion, a net increase of $107 million, or 1%, when compared to the year ended December 31, 2021. This is
+driven by 15% growth in segment net sales in Optical Communications of $674 million and 34% growth in Hemlock and Emerging Growth Businesses of $419 million,
+which helped offset a $394 million decrease in Display Technologies. In addition, movements in foreign exchange rates adversely impacted Cornings consolidated net
+sales by $616 million for the year ended December 31, 2022, when compared to the same period in 2021.
+ 
+For the year ended December 31, 2022, we generated net income attributable to Corning Incorporated of $1,316 million, or $1.54 per diluted share, compared to net
+income attrib"
+6a1de554276d9be2f8b30768,Final answer: INSUFFICIENT_EVIDENCE,0,,,What exact net income did the company report for fiscal year 2029 under the segment label 'Westfield Services-6a3f191a'?,"Table of Contents
+Consolidated Statement of Income
+PepsiCo, Inc. and Subsidiaries
+Fiscal years ended December 31, 2022, December 25, 2021 and December 26, 2020
+(in millions except per share amounts)
+2022
+2021
+2020
+Net Revenue
+$
+86,392 $
+79,474 $
+70,372 
+Cost of sales
+40,576 
+37,075 
+31,797 
+Gross profit
+45,816 
+42,399 
+38,575 
+Selling, general and administrative expenses
+34,459 
+31,237 
+28,453 
+Gain associated with the Juice Transaction (see Note 13)
+(3,321)
+ 
+ 
+Impairment of intangible assets (see Notes 1 and 4)
+3,166 
+ 
+42 
+Operating Profit
+11,512 
+11,162 
+10,080 
+Other pension and retiree medical benefits income
+132 
+522 
+117 
+Net interest expense and other
+(939)
+(1,863)
+(1,128)
+Income before income taxes
+10,705 
+9,821 
+9,069 
+Provision for income taxes
+1,727 
+2,142 
+1,894 
+Net income
+8"
+a61a45121367169e391610b1,Final answer: INSUFFICIENT_EVIDENCE,0,,,What is the exact value of the proprietary metric called 'Adjusted Capital Efficiency Index-c892114c' for the reporting period?,"PepsiCo Reports First-Quarter 2023 Results; Raises Full-Year 
+Guidance
+Reported (GAAP) First-Quarter 2023 Results
+First-Quarter
+Net revenue growth
+10.2%
+Foreign exchange impact on net revenue
+(2.5)%
+Earnings per share (EPS)
+$1.40
+EPS change
+(54)%
+Foreign exchange impact on EPS
+(2)%
+Organic/Core (non-GAAP)1 First-Quarter 2023 Results
+First-Quarter
+Organic revenue growth
+14.3%
+Core EPS
+$1.50
+Core constant currency EPS change
+18%
+PURCHASE, N.Y. - April 25, 2023 - PepsiCo, Inc. (NASDAQ: PEP) today reported results for 
+the first quarter 2023. 
+We are very pleased with our performance and business momentum as our categories and 
+geographies remained resilient during the first quarter. Given our strong start to the year, we 
+now expect our full-year 2023 organic revenue to increase 8 percent (pr"
+4f671e0c3963d79e83bb8513,Final answer: INSUFFICIENT_EVIDENCE,0,,,How much did the company pay in cash to acquire the company 'Crescent Harbor Technologies-8f32aadb' according to this excerpt?,"Table of Contents
+UNITED STATES
+SECURITIES AND EXCHANGE COMMISSION
+Washington, DC 20549
+FORM 10-K
+ Annual Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934
+For the fiscal year ended January 28, 2023
+or
+ Transition Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934
+For the transition period from _____________ to _____________
+Commission File Number: 001-33764
+ULTA BEAUTY, INC.
+(Exact name of registrant as specified in its charter)
+Delaware
+(State or other jurisdiction of
+incorporation or organization)
+38-4022268
+(I.R.S. Employer
+Identification No.)
+1000 Remington Blvd., Suite 120
+Bolingbrook, Illinois
+(Address of principal executive offices)
+60440
+(Zip code)
+Registrants telephone number, including area code: (630) 410-4800
+Securities re"
+a460fba62d01a4bf38d1829d,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact transaction-level dollar amount of invoice 'INV-b68d86dd' according to this excerpt?,"Table of Contents
+RESULTS OF OPERATIONS
+Net Sales:
+Refer to the preceding Overview section and the Performance by Business Segment section later in MD&A for additional discussion of sales change.
+Operating Expenses:
+(Percent of net sales)
+2022
+2021
+Change
+Cost of sales
+56.2 %
+53.2 %
+3.0 %
+Selling, general and administrative expenses (SG&A)
+26.5 
+20.4 
+6.1 
+Research, development and related expenses (R&D)
+5.4 
+5.6 
+(0.2)
+Gain on business divestitures
+(8.0)
+ 
+(8.0)
+Goodwill impairment expense
+0.8 
+ 
+0.8 
+Operating income margin
+19.1 %
+20.8 %
+(1.7)%
+The Company is continuing the ongoing deployment of an enterprise resource planning (ERP) system on a worldwide basis, with these investments impacting cost of sales,
+SG&A, and R&D.
+Cost of Sales:
+Cost of sales, measured as a percent of sales, inc"
+49c15e7253a503173168b630,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact annual revenue in USD of the subsidiary 'Northbridge Holdings-75db19db' according to this excerpt?,"Table of Contents
+ 
+Consolidated Non-GAAP Financial Measures
+ 
+Reconciliations of operating income, effective tax rate and diluted EPS (GAAP financial measures) to non-GAAP operating income, non-GAAP effective tax rate 
+and non-GAAP diluted EPS (non-GAAP financial measures) were as follows ($ in millions, except per share amounts):
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Three Months Ended
+ 
+Six Months Ended
+ 
+July 29, 2023
+ 
+July 30, 2022
+ 
+July 29, 2023
+ 
+July 30, 2022
+Operating income
+$
+ 348 
+ $
+ 371 
+ $
+ 659 
+ $
+ 833 
+% of revenue
+ 
+ 3.6 % 
+ 3.6 % 
+ 3.5 % 
+ 4.0 %
+Intangible asset amortization(1)
+ 
+ 21 
+ 
+ 22 
+ 
+ 41 
+ 
+ 44 
+Restructuring charges(2)
+ 
+ (7) 
+ 
+ 34 
+ 
+ (16) 
+ 
+ 35 
+Non-GAAP operating income
+$
+ 362 
+ $
+ 427 
+ $
+ 684 
+ $
+ 912 
+% of revenue
+ 
+ 3.8 % 
+ 4."
+71f5d8300512be8142027247,Final answer: INSUFFICIENT_EVIDENCE,0,,,What exact net income did the company report for fiscal year 2029 under the segment label 'Westfield Services-19feee01'?,"Item 8.01.
+Other Events.
+
+Effective May 26, 2023, PepsiCo, Inc. (PepsiCo) terminated the $3,800,000,000 364 day unsecured revolving credit agreement, dated as of
+May 27, 2022, among PepsiCo, as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent (the 2022 364 Day Credit
+Agreement). There were no outstanding borrowings under the 2022 364 Day Credit Agreement at the time of its termination.
+
+On May 26, 2023, PepsiCo entered into a new $4,200,000,000 364 day unsecured revolving credit agreement (the 2023 364 Day Credit
+Agreement) among PepsiCo, as borrower, the lenders party thereto, and Citibank, N.A., as administrative agent. The 2023 364 Day Credit Agreement
+enables PepsiCo and its borrowing subsidiaries to borrow up to $4,200,000,000 in U.S. Dollars and/or Eur"
+d9bb508993e8c8a43dcc325d,Final answer: INSUFFICIENT_EVIDENCE,0,,,What is the exact value of the proprietary metric called 'Adjusted Capital Efficiency Index-ea2c4975' for the reporting period?,"Exhibit 99.1
+Johnson & Johnson Announces Updated Financials and 2023 Guidance Following Completion of the Kenvue
+Separation
+
+Company expects increased 2023 Reported Sales Growth of 7.0% - 8.0%, Operational Sales Growth of 7.5% - 8.5%, and
+Adjusted Operational Sales Growth of 6.2% - 7.2%; Figures exclude the COVID-19 Vaccine
+
+Company expects 2023 Adjusted Reported Earnings Per Share (EPS) of $10.00 - $10.10, reflecting increased growth of
+12.5% at the mid-point and Adjusted Operational EPS of $9.90 - $10.00, reflecting increased growth of 11.5% at the mid-
+point
+
+Company reduced outstanding share count by approximately 191 million; 2023 guidance reflects only a partial-year benefit
+of approximately 73.5 million shares or $0.28 benefit to EPS
+
+Company secured $13.2 billion in cash proceeds f"
+a4a0f1190c3a96d71517306d,Final answer: INSUFFICIENT_EVIDENCE,0,,,How much did the company pay in cash to acquire the company 'Crescent Harbor Technologies-be6d001f' according to this excerpt?,"THE COCA-COLA COMPANY AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF INCOME
+Year Ended December 31,
+2017
+ 
+2016
+ 
+2015
+(In millions except per share data)
+ 
+ 
+NET OPERATING REVENUES
+$
+35,410
+ $
+41,863
+ $
+44,294
+Cost of goods sold
+13,256
+ 
+16,465
+ 
+17,482
+GROSS PROFIT
+22,154
+ 
+25,398
+ 
+26,812
+Selling, general and administrative expenses
+12,496
+ 
+15,262
+ 
+16,427
+Other operating charges
+2,157
+ 
+1,510
+ 
+1,657
+OPERATING INCOME
+7,501
+ 
+8,626
+ 
+8,728
+Interest income
+677
+ 
+642
+ 
+613
+Interest expense
+841
+ 
+733
+ 
+856
+Equity income (loss) net
+1,071
+ 
+835
+ 
+489
+Other income (loss) net
+(1,666) 
+(1,234) 
+631
+INCOME FROM CONTINUING OPERATIONS BEFORE INCOME TAXES
+6,742
+ 
+8,136
+ 
+9,605
+Income taxes from continuing operations
+5,560
+ 
+1,586
+ 
+2,239
+NET INCOME FROM CONTINUING OPERATIONS
+1,182
+ 
+6,550
+ 
+7,366
+Inc"
+87ddf77461c25e41c951733d,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact transaction-level dollar amount of invoice 'INV-39f3eb67' according to this excerpt?,"Note 7. Debt 
+Outstanding long-term debt obligations as of December 31, 2022 and 2021 are as follows: 
+(dollars in millions) 
+At December 31,
+Maturities 
+Interest 
+Rates %
+2022
+2021 
+Verizon Communications
+< 5 Years
+0.75 - 5.82
+$ 
+23,929 
+$ 
+18,406 
+5-10 Years
+1.50 - 7.88
+42,637 
+43,225 
+> 10 Years
+1.13 - 8.95
+60,134 
+73,520 
+< 5 Years
+Floating
+(1) 
+2,992 
+4,086 
+5-10 Years
+Floating
+(1) 
+3,029 
+824 
+Alltel Corporation
+5-10 Years
+6.80 - 7.88
+94 
+38 
+> 10 Years
+N/A
+N/A 
+58 
+Operating telephone company subsidiariesdebentures
+< 5 Years
+N/A
+N/A 
+141 
+5-10 Years
+6.00 - 8.75
+475 
+375 
+> 10 Years
+5.13 - 7.38
+139 
+250 
+Other subsidiariesasset-backed debt
+< 5 Years
+0.41 - 5.72
+9,767 
+9,620 
+< 5 Years
+Floating
+(2) 
+10,271 
+4,610 
+Finance lease obligations (average rate of 2.5% and 2.2% in 
+2022 and 2"
+eeed14205bb8ebcb01d1c9b8,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact annual revenue in USD of the subsidiary 'Northbridge Holdings-cfb8f666' according to this excerpt?,"Table of Contents
+ 
+PART II
+Item 8
+ 
+ITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA
+INCOME STATEMENTS
+ 
+(In millions, except per share amounts)
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Year Ended June 30,
+ 
+2016 
+2015 
+2014 
+Revenue:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Product
+ 
+$ 61,502 
+$ 75,956 
+$ 72,948 
+Service and other
+ 
+ 
+23,818 
+ 
+17,624 
+ 
+13,885 
+ 
+ 
+Total revenue
+ 
+ 
+85,320 
+ 
+93,580 
+ 
+86,833 
+ 
+ 
+Cost of revenue:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Product
+ 
+ 
+17,880 
+ 
+21,410 
+ 
+16,681 
+Service and other
+ 
+ 
+14,900 
+ 
+11,628 
+ 
+10,397 
+ 
+ 
+Total cost of revenue
+ 
+ 
+32,780 
+ 
+33,038 
+ 
+27,078 
+ 
+ 
+Gross margin
+ 
+ 
+52,540 
+ 
+60,542 
+ 
+59,755 
+Research and development
+ 
+ 
+11,988 
+ 
+12,046 
+ 
+11,381 
+Sales and marketing
+ 
+ 
+14,697 
+ 
+15,713 
+ 
+15,811 
+General and administrative
+ 
+ 
+4,563 
+ 
+4,611 
+ 
+4,677 
+Impairment, integration, and restruct"
+23be451f6127e7f1c301d976,Final answer: INSUFFICIENT_EVIDENCE,0,,,What exact net income did the company report for fiscal year 2029 under the segment label 'Westfield Services-55f805a1'?,"Table of Contents
+PayPal Holdings, Inc.
+CONSOLIDATED BALANCE SHEETS
+ 
+As of December 31,
+2022
+2021
+ 
+(In millions, except par value)
+ASSETS
+Current assets:
+Cash and cash equivalents
+$
+7,776 
+$
+5,197 
+Short-term investments
+3,092 
+4,303 
+Accounts receivable, net
+963 
+800 
+Loans and interest receivable, net of allowances of $598 and $491 as of December 31, 2022 and 2021,
+respectively
+7,431 
+4,846 
+Funds receivable and customer accounts
+36,357 
+36,141 
+Prepaid expenses and other current assets
+1,898 
+1,287 
+Total current assets
+57,517 
+52,574 
+Long-term investments
+5,018 
+6,797 
+Property and equipment, net
+1,730 
+1,909 
+Goodwill
+11,209 
+11,454 
+Intangible assets, net
+788 
+1,332 
+Other assets
+2,455 
+1,737 
+Total assets
+$
+78,717 
+$
+75,803 
+LIABILITIES AND EQUITY
+Current liabilities:
+Accounts pa"
+bb1c7f0451d360724606351e,Final answer: INSUFFICIENT_EVIDENCE,0,,,What is the exact value of the proprietary metric called 'Adjusted Capital Efficiency Index-6d91e51a' for the reporting period?,"Table of Contents
+NIKE, INC.
+CONSOLIDATED STATEMENTS OF INCOME
+YEAR ENDED MAY 31,
+(In millions, except per share data)
+2021
+2020
+2019
+Revenues
+$
+44,538 $
+37,403 $
+39,117 
+Cost of sales
+24,576 
+21,162 
+21,643 
+Gross profit
+19,962 
+16,241 
+17,474 
+Demand creation expense
+3,114 
+3,592 
+3,753 
+Operating overhead expense
+9,911 
+9,534 
+8,949 
+Total selling and administrative expense
+13,025 
+13,126 
+12,702 
+Interest expense (income), net
+262 
+89 
+49 
+Other (income) expense, net
+14 
+139 
+(78)
+Income before income taxes
+6,661 
+2,887 
+4,801 
+Income tax expense
+934 
+348 
+772 
+NET INCOME
+$
+5,727 $
+2,539 $
+4,029 
+Earnings per common share:
+Basic
+$
+3.64 $
+1.63 $
+2.55 
+Diluted
+$
+3.56 $
+1.60 $
+2.49 
+Weighted average common shares outstanding:
+Basic
+1,573.0 
+1,558.8 
+1,579.7 
+Diluted
+1,609.4 
+1,591.6 
+1,61"
+d0dd778298727cf17c2fabde,Final answer: INSUFFICIENT_EVIDENCE,0,,,How much did the company pay in cash to acquire the company 'Crescent Harbor Technologies-14abe351' according to this excerpt?,"Table of Contents
+Consolidated Statements of Earnings
+GENERAL MILLS, INC. AND SUBSIDIARIES
+(In Millions, Except per Share Data)
+ 
+ 
+ 
+Fiscal Year
+ 
+ 
+ 
+2019
+ 
+2018
+ 
+2017
+ 
+Net sales
+ 
+ $ 16,865.2 
+ $ 15,740.4 
+ $ 15,619.8 
+Cost of sales
+ 
+ 
+11,108.4 
+ 
+10,304.8 
+ 
+10,052.0 
+Selling, general, and administrative expenses
+ 
+ 
+2,935.8 
+ 
+2,850.1 
+ 
+2,888.8 
+Divestitures loss
+ 
+ 
+30.0 
+ 
+- 
+ 
+6.5 
+Restructuring, impairment, and other exit costs
+ 
+ 
+275.1 
+ 
+165.6 
+ 
+180.4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Operating profit
+ 
+ 
+2,515.9 
+ 
+2,419.9 
+ 
+2,492.1 
+Benefit plan non-service income
+ 
+ 
+(87.9) 
+ 
+(89.4) 
+ 
+(74.3) 
+Interest, net
+ 
+ 
+521.8 
+ 
+373.7 
+ 
+295.1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Earnings before income taxes and after-tax earnings from joint ventures
+ 
+ 
+2,082.0 
+ 
+2,135.6 
+ 
+2,271.3 
+Income taxes"
+38c647849af6365d34b3529b,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact transaction-level dollar amount of invoice 'INV-bb0f80b7' according to this excerpt?,"Table of Contents
+Lockheed Martin Corporation
+Consolidated Balance Sheets
+(in millions, except par value)
+ 
+ 
+December 31,
+2021
+2020
+Assets
+Current assets
+Cash and cash equivalents
+$
+3,604 
+$
+3,160 
+Receivables, net
+1,963 
+1,978 
+Contract assets
+10,579 
+9,545 
+Inventories
+2,981 
+3,545 
+Other current assets
+688 
+1,150 
+Total current assets
+19,815 
+19,378 
+Property, plant and equipment, net
+7,597 
+7,213 
+Goodwill
+10,813 
+10,806 
+Intangible assets, net
+2,706 
+3,012 
+Deferred income taxes
+2,290 
+3,475 
+Other noncurrent assets
+7,652 
+6,826 
+Total assets
+$
+50,873 
+$
+50,710 
+Liabilities and equity
+Current liabilities
+Accounts payable
+$
+780 
+$
+880 
+Salaries, benefits and payroll taxes
+3,108 
+3,163 
+Contract liabilities
+8,107 
+7,545 
+Current maturities of long-term debt
+6 
+500 
+Other current liabil"
+18cb3e520334fa34280fbdbb,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact annual revenue in USD of the subsidiary 'Northbridge Holdings-57c6c0e4' according to this excerpt?,"128 
+Consolidated Balance Sheets
+December 31, 2022 and 2021
+2022
+2021
+(in millions, except share and per share data)
+ASSETS
+CURRENT ASSETS
+Cash and cash equivalents
+$
+1,374 
+$
+943 
+Restricted cash
+536 
+304 
+Short-term investments
+730 
+232 
+Accounts receivable, net of allowance for doubtful accounts of $5 and $5, respectively
+1,799 
+1,418 
+Inventory
+1,055 
+604 
+Prepaid expenses
+98 
+142 
+Other current assets, net of CECL allowance of $2 and $0, respectively
+1,533 
+897 
+Current held-for-sale assets
+518 
+816 
+Total current assets
+7,643 
+5,356 
+NONCURRENT ASSETS
+Property, Plant and Equipment:
+Land
+470 
+426 
+Electric generation, distribution assets and other
+26,599 
+25,552 
+Accumulated depreciation
+(8,651)
+(8,486)
+Construction in progress
+4,621 
+2,414 
+Property, plant and equipment, net
+23,039 
+"
+908703d9e2953009c2e9ada5,Final answer: INSUFFICIENT_EVIDENCE,0,,,What exact net income did the company report for fiscal year 2029 under the segment label 'Westfield Services-faa001bc'?,"MGM RESORTS INTERNATIONAL AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF OPERATIONS
+(In thousands, except per share data)
+
+
+ 
+Year Ended December 31,
+ 
+ 
+ 
+2020
+ 
+ 
+2019
+ 
+ 
+2018
+ 
+Revenues
+
+
+
+
+
+
+Casino
+$
+2,871,720
+$
+6,517,759
+$
+5,753,150
+Rooms
+
+830,382
+
+2,322,579
+
+2,212,573
+Foodandbeverage
+
+696,040
+
+2,145,247
+
+1,959,021
+Entertainment,retailandother
+
+518,991
+
+1,477,200
+
+1,412,860
+Reimbursedcosts
+
+244,949
+
+436,887
+
+425,492
+
+
+5,162,082
+
+12,899,672
+
+11,763,096
+Expenses
+
+
+
+
+
+
+Casino
+
+1,701,783
+
+3,623,899
+
+3,199,775
+Rooms
+
+419,156
+
+829,677
+
+791,761
+Foodandbeverage
+
+674,118
+
+1,661,626
+
+1,501,868
+Entertainment,retailandother
+
+412,705
+
+1,051,400
+
+999,979
+Reimbursedcosts
+
+244,949
+
+436,887
+
+425,492
+Generalandadministrative
+
+2,122,333
+
+2,101,217
+
+1,764,638
+Corporateexpense
+
+460,148
+
+464,642
+
+419,204
+Pre"
+12542573ccbca260a3695e6c,Final answer: INSUFFICIENT_EVIDENCE,0,,,What is the exact value of the proprietary metric called 'Adjusted Capital Efficiency Index-cde5d88e' for the reporting period?,"FOR IMMEDIATE RELEASE 
+ 
+ 2022 Fourth-Quarter reported sales decline of 4.4% to $23.7 Billion primarily driven by unfavorable 
+foreign exchange and reduced COVID-19 Vaccine sales vs. prior year. Operational growth excluding 
+COVID-19 Vaccine of 4.6%* 
+ 2022 Fourth-Quarter earnings per share (EPS) of $1.33 decreasing 24.9% and adjusted EPS of $2.35 
+increasing by 10.3%* 
+__________________________________________________________________________________________ 
+ 2022 Full-Year reported sales growth of 1.3% to $94.9 Billion primarily driven by strong commercial 
+execution partially offset by unfavorable foreign exchange. Operational growth of 6.1%* 
+ 2022 Full-Year earnings per share (EPS) of $6.73 decreasing 13.8% and adjusted EPS of $10.15 
+increasing by 3.6%* 
+____________________________"
+0ea6d6a22d07575fee60cbfb,Final answer: INSUFFICIENT_EVIDENCE,0,,,How much did the company pay in cash to acquire the company 'Crescent Harbor Technologies-00596933' according to this excerpt?,"Table of Contents
+Consolidated Balance Sheets
+$ in millions, except per share and share amounts
+
+
+February 2, 2019
+
+February 3, 2018
+Assets
+ 
+ 
+Current assets
+ 
+ 
+Cashandcashequivalents
+ $
+1,980 $
+1,101
+Short-terminvestments
+
+ 
+2,032
+Receivables,net
+
+1,015 
+1,049
+Merchandiseinventories
+
+5,409 
+5,209
+Othercurrentassets
+
+466 
+438
+Totalcurrentassets
+
+8,870 
+9,829
+Property and equipment
+ 
+ 
+Landandbuildings
+
+637 
+623
+Leaseholdimprovements
+
+2,119 
+2,327
+Fixturesandequipment
+
+5,865 
+5,410
+Propertyundercapitalandfinancingleases
+
+579 
+340
+Grosspropertyandequipment
+
+9,200 
+8,700
+Lessaccumulateddepreciation
+
+6,690 
+6,279
+Netpropertyandequipment
+
+2,510 
+2,421
+Goodwill
+
+915 
+425
+Other assets
+
+606 
+374
+Total assets
+ $
+12,901 $
+13,049
+
+ 
+ 
+Liabilities and equity
+ 
+ 
+Current liabilities
+ 
+ 
+Accountspayab"
+adaa4e97de4017c7f6d85694,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact transaction-level dollar amount of invoice 'INV-b8218878' according to this excerpt?,"The table below shows the results of the Firms Risk Management VaR measure using a 95% confidence level. VaR can vary 
+significantly as positions change, market volatility fluctuates, and diversification benefits change.
+Total VaR
+Three months ended
+June 30, 2023
+March 31, 2023
+June 30, 2022
+(in millions)
+ Avg.
+Min
+Max
+ Avg.
+Min
+Max
+ Avg.
+Min
+Max
+CIB trading VaR by risk type
+Fixed income
+$ 57 
+$ 50 
+$ 66 
+$ 56 
+$ 45 
+$ 71 
+$ 60 
+$ 48 
+$ 79 
+Foreign exchange
+ 
+12 
+ 
+7 
+ 24 
+ 
+10 
+ 
+6 
+ 
+17 
+ 
+8 
+ 
+4 
+ 13 
+Equities
+ 
+8 
+ 
+5 
+ 11 
+ 
+7 
+ 
+5 
+ 
+10 
+ 11 
+ 
+7 
+ 15 
+Commodities and other
+ 
+12 
+ 
+8 
+ 17 
+ 
+15 
+ 
+11 
+ 
+19 
+ 14 
+ 
+12 
+ 17 
+Diversification benefit to CIB trading VaR(a)
+ (48) 
+ NM
+ NM
+ (44) 
+NM
+NM
+ (43) 
+NM
+NM
+CIB trading VaR
+ 
+41 
+ 
+31 
+ 50 
+ 
+44 
+ 
+34 
+ 
+55 
+ 50 
+ 
+38 
+ 66 
+Credit Po"
+28432ae3bee80a777c481f01,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact annual revenue in USD of the subsidiary 'Northbridge Holdings-6f68004e' according to this excerpt?,"Item 1. Business.
+Overview
+JPMorgan Chase & Co. (JPMorgan Chase or the Firm, 
+NYSE: JPM), a financial holding company incorporated under 
+Delaware law in 1968, is a leading financial services firm 
+based in the United States of America (U.S.), with 
+operations worldwide. JPMorgan Chase had $3.7 trillion in 
+assets and $292.3 billion in stockholders equity as of 
+December 31, 2022. The Firm is a leader in investment 
+banking, financial services for consumers and small 
+businesses, commercial banking, financial transaction 
+processing and asset management. Under the J.P. Morgan 
+and Chase brands, the Firm serves millions of customers, 
+predominantly in the U.S., and many of the worlds most 
+prominent corporate, institutional and government clients 
+globally.
+JPMorgan Chases principal bank su"
+6d4f79f07e367342e8a56f5d,Final answer: INSUFFICIENT_EVIDENCE,0,,,What exact net income did the company report for fiscal year 2029 under the segment label 'Westfield Services-a2ddc213'?,"Index to Consolidated Financial Statements
+Consolidated Statements of Operations
+For the Years Ended December 31,
+In millions, except per share amounts
+2022
+2021
+2020
+Revenues:
+ 
+ 
+ 
+Products
+$
+226,616 $
+203,738 $
+190,688 
+Premiums
+85,330 
+76,132 
+69,364 
+Services
+9,683 
+11,042 
+7,856 
+Net investment income
+838 
+1,199 
+798 
+Total revenues
+322,467 
+292,111 
+268,706 
+Operating costs:
+Cost of products sold
+196,892 
+175,803 
+163,981 
+Benefit costs
+71,281 
+64,260 
+55,679 
+Opioid litigation charges
+5,803 
+ 
+ 
+Loss on assets held for sale
+2,533 
+ 
+ 
+Store impairments
+ 
+1,358 
+ 
+Goodwill impairment
+ 
+431 
+ 
+Operating expenses
+38,212 
+37,066 
+35,135 
+Total operating costs
+314,721 
+278,918 
+254,795 
+Operating income
+7,746 
+13,193 
+13,911 
+Interest expense
+2,287 
+2,503 
+2,907 
+Loss on early extinguis"
+baf83cff040fe11f18dc90fc,Final answer: INSUFFICIENT_EVIDENCE,0,,,What is the exact value of the proprietary metric called 'Adjusted Capital Efficiency Index-9936585f' for the reporting period?,"Table of Contents
+NIKE, INC.
+CONSOLIDATED BALANCE SHEETS
+ 
+MAY 31,
+(Dollars in millions)
+2019
+2018
+ASSETS
+ 
+ 
+Current assets:
+ 
+ 
+Cash and equivalents
+$
+4,466
+$
+4,249
+Short-term investments
+197
+996
+Accounts receivable, net
+4,272
+3,498
+Inventories
+5,622
+5,261
+Prepaid expenses and other current assets
+1,968
+1,130
+Total current assets
+16,525
+15,134
+Property, plant and equipment, net
+4,744
+4,454
+Identifiable intangible assets, net
+283
+285
+Goodwill
+154
+154
+Deferred income taxes and other assets
+2,011
+2,509
+TOTAL ASSETS
+$
+23,717
+$
+22,536
+LIABILITIES AND SHAREHOLDERS' EQUITY
+ 
+ 
+Current liabilities:
+ 
+ 
+Current portion of long-term debt
+$
+6
+$
+6
+Notes payable
+9
+336
+Accounts payable
+2,612
+2,279
+Accrued liabilities
+5,010
+3,269
+Income taxes payable
+229
+150
+Total current liabilities
+7,866
+6,040
+Long-t"
+dd62beb12b25ed81b0e1de3d,Final answer: INSUFFICIENT_EVIDENCE,0,,,How much did the company pay in cash to acquire the company 'Crescent Harbor Technologies-e73e884d' according to this excerpt?,"PART I
+Item 1. - Business
+The Company
+ Amcor plc (ARBN 630 385 278) is a public limited company incorporated under the Laws of the Bailiwick of Jersey. Our history dates back
+more than 150 years, with origins in both Australia and the USA. Today, we are a global leader in developing and producing responsible
+packaging for food, beverage, pharmaceutical, medical, home and personal-care, and other products. Our innovation excellence and global
+packaging expertise enables us to solve packaging challenges around the world every day, producing packaging that is more functional,
+appealing, and cost effective for our customers and their consumers and importantly, more sustainable for the environment.
+Sustainability
+ Sustainability is central to our business and one of our most exciting opportunit"
+3f75c4c49ce4150ca9cdece1,Final answer: INSUFFICIENT_EVIDENCE,0,,,What was the exact transaction-level dollar amount of invoice 'INV-b10e436d' according to this excerpt?,"THE COCA-COLA COMPANY AND SUBSIDIARIES
+CONSOLIDATED STATEMENTS OF INCOME
+(In millions except per share data)
+Year Ended December 31,
+2022
+2021
+2020
+Net Operating Revenues
+$
+43,004 $
+38,655 $
+33,014 
+Cost of goods sold
+18,000 
+15,357 
+13,433 
+Gross Profit
+25,004 
+23,298 
+19,581 
+Selling, general and administrative expenses
+12,880 
+12,144 
+9,731 
+Other operating charges
+1,215 
+846 
+853 
+Operating Income
+10,909 
+10,308 
+8,997 
+Interest income
+449 
+276 
+370 
+Interest expense
+882 
+1,597 
+1,437 
+Equity income (loss) net
+1,472 
+1,438 
+978 
+Other income (loss) net
+(262)
+2,000 
+841 
+Income Before Income Taxes
+11,686 
+12,425 
+9,749 
+Income taxes
+2,115 
+2,621 
+1,981 
+Consolidated Net Income
+9,571 
+9,804 
+7,768 
+Less: Net income (loss) attributable to noncontrolling interests
+29 
+33 
+21 
+Net Income At"

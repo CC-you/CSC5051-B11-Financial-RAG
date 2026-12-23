@@ -1,0 +1,901 @@
+﻿review_id,route,item_id,kind,document_id,gold_page_recall,automatic_score,is_refusal,ai_preaudit_label_0_or_1,ai_confidence,ai_reason
+283efc4465390606,best_rag,financebench_id_04980,numeric,financebench:PEPSICO_2021_10K,0.0,0.0,False,1,BORDERLINE_MUST_CHECK,"作答 4.625 为财报精确值($4,625M)，与 gold($4.60B) 误差仅 0.54%，但舍入位数与单位缺失建议复核。"
+1a7801ea98859a63,base_rag,financebench_id_01902,text_proxy,financebench:BESTBUY_2024Q2_10Q,1.0,0.0,False,0,BORDERLINE_MUST_CHECK,作答按营收绝对规模选 Computing and Mobile Phones(同比-6.4%)，而 gold 按增速选 Entertainment(+9%)，存在口径歧义。
+478087c150c49854,base_rag,financebench_id_00651,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,1.0,0.08695652173913043,False,1,BORDERLINE_MUST_CHECK,结论 NO 及 FY22(3.6%)、FY23中值($10.50)正确，但过程误述 Q4 同比 10.3% 且未明写 3.5% 中值增速，建议复核。
+c4e375a16942e677,best_rag,financebench_id_06272,numeric,financebench:COCACOLA_2022_10K,0.0,0.0,False,1,BORDERLINE_MUST_CHECK,"79.92% 等价于 0.7992(与 gold 0.8 误差 0.1%)，但 7,617/9,542 实为 79.83% 且格式为百分数，建议复核。"
+2d4592c90fe91583,base,financebench_id_01275,text_proxy,financebench:BESTBUY_2023_10K,,0.23529411764705882,False,0,BORDERLINE_MUST_CHECK,"最终结论 operating activities 正确，但文中三项现金流($4,500M/-$1,200M/-$700M)均系编造(实际经营现金流 $1,824M)。"
+b284d58753209a7d,best_rag,financebench_id_01290,text_proxy,financebench:BOEING_2022_10K,0.0,0.05405405405405406,False,0,BORDERLINE_MUST_CHECK,仅答出商业航空公司(commercial airline industry)，遗漏占波音总营收 40% 的美国政府这一核心客户。
+cc14d9b89ca7a18b,base,financebench_id_00995,text_proxy,financebench:AMD_2022_10K,,0.07792207792207792,False,0,BORDERLINE_MUST_CHECK,仅部分提及 CPU/GPU 和半定制产品，遗漏 FPGA、Adaptive SoC、DPU、嵌入式等 FY22 核心产品线且混入商业模式。
+dd7450994bf363a2,base_rag,financebench_id_01279,text_proxy,financebench:AMD_2022_10K,1.0,0.0,False,1,BORDERLINE_MUST_CHECK,"正文准确识别经营活动现金流最高且数值($3,565M)精确，但 Final answer 误写金额而非类别名，建议复核。"
+d3262d004993ab4a,sft_grpo,financebench_id_00215,text_proxy,financebench:VERIZON_2022_10K,,0.0625,False,1,BORDERLINE_MUST_CHECK,结论 Yes 与 gold 一致，但分析类是非题未给出 FY2022 资本密集度比率(2.77)等依据，建议人工确认。
+c0e3b40bf6889a23,sft_grpo,financebench_id_00464,text_proxy,financebench:BOEING_2022_10K,,0.09090909090909091,False,1,BORDERLINE_MUST_CHECK,结论 Yes 与 gold 一致，但未补充波音受航空业周期性影响的原因说明，建议人工确认。
+4d3a80b29a02823b,best_rag,financebench_id_01858,text_proxy,financebench:3M_2023Q2_10Q,1.0,0.07692307692307693,False,1,BORDERLINE_MUST_CHECK,Yes结论与gold一致且题干为是非问，但未给出连续65年增派股息等依据，属结论对但缺解释边界题。
+1ad4bac9ad13f7e8,base_rag,financebench_id_01912,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,0.0,0.13793103448275862,False,1,BORDERLINE_MUST_CHECK,结论MGM China与gold一致且引用营收数据准确，但理由基于绝对营收最低而非同比下降44%，建议复核。
+de50bf9afa66f7b8,base_rag,financebench_id_01107,text_proxy,financebench:CVSHEALTH_2022_10K,0.0,0.020833333333333332,False,1,BORDERLINE_MUST_CHECK,Yes结论与gold一致且题干为是非问，但缺少具体重大诉讼说明，属结论对但缺解释边界题。
+4e743bc59c31bb60,base,financebench_id_01328,text_proxy,financebench:PEPSICO_2022_10K,,0.0,False,0,BORDERLINE_MUST_CHECK,作答为0与gold的$411 million不符，但题干问利润表直接列示且无则答0而原文在Note 3，建议人工拍板。
+82d5a21c02a49149,sft,financebench_id_01009,text_proxy,financebench:PEPSICO_2022_10K,,0.5263157894736842,False,0,BORDERLINE_MUST_CHECK,仅列出五大洲际大区，遗漏gold及财报明确列出的South Asia、Australia、New Zealand和China，属部分正确边界题。
+0a07fb47e611e80e,sft_grpo,financebench_id_01290,text_proxy,financebench:BOEING_2022_10K,,0.058823529411764705,False,0,BORDERLINE_MUST_CHECK,仅答出airlines，遗漏占总营收40%的另一主要客户美国政府（US government），属部分正确但缺关键要素。
+b482017e572230b5,base_rag,financebench_id_01482,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-05,1.0,0.0,False,0,BORDERLINE_MUST_CHECK,"仅提取了对应提案的反对票行Against 977,228,788，未明确表述提案被否决（defeated）的最终结论，建议复核。"
+41cddef5b0c66ec2,best_rag,financebench_id_00956,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,1.0,0.09090909090909091,False,1,BORDERLINE_MUST_CHECK,No结论与gold一致且题干为是非问，但缺少营收仅增1.3%等依据说明，属结论对但缺解释边界题。
+9ec508045a856a9a,base_rag,financebench_id_02981,numeric,financebench:CORNING_2021_10K,1.0,0.0,False,0,BORDERLINE_MUST_CHECK,底数读取正确但用三年加总算加权平均得10.6（且缺%），与gold按逐年算术平均得10.3%偏差约2.9%。
+d81cd17fbbcb4bc3,base_rag,financebench_id_01328,text_proxy,financebench:PEPSICO_2022_10K,1.0,0.16666666666666666,False,0,BORDERLINE_MUST_CHECK,数字411与gold的$411 million对应，但题干未指定百万美元单位而作答遗漏单位导致量级不明。
+5c482511360e81fb,best_rag,financebench_id_00494,text_proxy,financebench:BOEING_2022_10K,1.0,0.3157894736842105,False,0,BORDERLINE_MUST_CHECK,仅答出787机型增产预期，遗漏了gold中包含的737与777X两个关键机型，属于部分正确。
+66bf9d02592386a0,best_rag,financebench_id_00941,text_proxy,financebench:3M_2023Q2_10Q,1.0,0.3508771929824561,False,0,BORDERLINE_MUST_CHECK,虽列全3项注册债务证券，但多答了属于权益证券的Common Stock，不符合debt securities限定。
+91696e6615fd20b2,cpt_sft,financebench_id_01009,text_proxy,financebench:PEPSICO_2022_10K,,0.4,False,0,BORDERLINE_MUST_CHECK,仅列出北美、欧洲、拉美、亚太4项，遗漏了gold中的Africa、Middle East、South Asia、Australia、New Zealand及China。
+119530d02a5b1c84,best_rag,financebench_id_00215,text_proxy,financebench:VERIZON_2022_10K,0.0,0.0625,False,1,BORDERLINE_MUST_CHECK,Yes结论与gold一致，但题干要求基于FY2022数据判断，作答仅摘录截断的4G/5G网络部署描述而未引用FY22财务数据。
+10fa7d89cc4c9a6b,sft_grpo,financebench_id_01028,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.14285714285714285,False,0,BORDERLINE_MUST_CHECK,将财报单列的United States与LACC笼统合并为Americas，未准确列出4个报告地理区域（US/EMEA/APAC/LACC）。
+077a9cde925bdd5b,best_rag,financebench_id_00995,text_proxy,financebench:AMD_2022_10K,0.0,0.2077922077922078,False,0,BORDERLINE_MUST_CHECK,仅列出数据中心产品，遗漏了PC客户端、游戏（独立GPU/半定制SoC）及嵌入式等主要产品线，缺少关键组成项。
+4970f657a1dd6bcd,base_rag,financebench_id_01163,text_proxy,financebench:NIKE_2023_10K,1.0,0.0,False,1,BORDERLINE_MUST_CHECK,"正文准确指出经营活动现金流最高($5,841M，与gold和财报一致)，但Final answer栏仅写了金额$5,841 million而非活动类别名称。"
+4ce23489d78bcfb9,base_rag,financebench_id_00859,text_proxy,financebench:VERIZON_2021_10K,1.0,0.36363636363636365,False,1,BORDERLINE_MUST_CHECK,"正文准确答出cross currency swaps名义本金最高且为$32,502 million(与gold完全一致)，但Final answer栏仅给出金额未写工具名。"
+d7563a4b1e56162a,best_rag,financebench_id_05718,numeric,financebench:AMERICANWATERWORKS_2020_10K,0.0,0.0,False,1,BORDERLINE_MUST_CHECK,答389 million($0.389B)，未按要求换算为USD billions且与gold $0.40B差2.75%；因gold疑按1位小数舍入且excerpt未含筹资段，需人工复核。
+e3ea7b8b61a4d736,base,financebench_id_01009,text_proxy,financebench:PEPSICO_2022_10K,,0.4444444444444444,False,0,BORDERLINE_MUST_CHECK,仅列出北美、欧洲、中东、非洲和拉美(且自相矛盾称three main geographies)，遗漏gold中的南亚、亚太、澳新及中国地区。
+4e042cfb58e7395d,base_rag,financebench_id_00603,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,1.0,0.0,False,1,BORDERLINE_MUST_CHECK,正文准确提取了财报全部4项驱动因素(含新开47家门店，与gold及excerpt一致)，但Final answer栏误填为增长金额104.2 million。
+0866a1f705a80175,best_rag,financebench_id_01107,text_proxy,financebench:CVSHEALTH_2022_10K,0.0,0.020833333333333332,False,1,BORDERLINE_MUST_CHECK,Yes/No结论为Yes，与gold结论一致且题干未显式要求展开，但完全缺少gold中列举的重大诉讼领域与和解细节。
+f3e010e55f895ca3,best_rag,financebench_id_01936,text_proxy,financebench:AMCOR_2023Q2_10Q,1.0,0.13793103448275862,False,0,BORDERLINE_MUST_CHECK,仅摘录了重组活动原因(俄乌冲突及2021年Bemis整合)，完全遗漏gold中重组负债性质构成(87%为员工相关负债)。
+cb2cb3e9d5163215,base_rag,financebench_id_01290,text_proxy,financebench:BOEING_2022_10K,0.0,0.1111111111111111,False,1,BORDERLINE_MUST_CHECK,"回答Commercial airlines, governments，涵盖两大客户类别，但泛称governments而非特指US government且未提40%占比。"
+85250abbe735a5c9,best_rag,financebench_id_00464,text_proxy,financebench:BOEING_2022_10K,0.0,0.13953488372093023,False,1,BORDERLINE_MUST_CHECK,通过摘录航太防务行业具周期性隐含肯定结论，但未明确答Yes且归因于政府国防支出而非gold所述的航空业周期性。
+b822610b7086c086,base_rag,financebench_id_00494,text_proxy,financebench:BOEING_2022_10K,1.0,0.0,False,0,BORDERLINE_MUST_CHECK,正文提到787与737增产方向正确，但遗漏gold中的777X机型，且Final answer仅输出5 per month不够完整。
+455e08b32b3366d4,best_rag,financebench_id_00735,text_proxy,financebench:PEPSICO_2022_10K,0.0,0.18181818181818182,False,0,BORDERLINE_MUST_CHECK,"对是非题仅回答Not applicable.，未明确给出No结论(gold为No, Pepsico is not involved in material legal battles)，属回避/模糊作答。"
+947742d469b0daef,base_rag,financebench_id_01476,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,1.0,0.1111111111111111,False,1,BORDERLINE_MUST_CHECK,所问核心恒定汇率EPS增速指引上调幅度(9%-8%=1个百分点)与gold完全一致，但正文误将未问及的原有机收入增速指引写为8%(实为6%)。
+66d1b5212afe2bc7,base_rag,financebench_id_00941,text_proxy,financebench:3M_2023Q2_10Q,1.0,0.3225806451612903,False,0,BORDERLINE_MUST_CHECK,虽包含全部3只正确债务票据(2026/2030/2031年到期)，但错误多列了Common Stock(普通股属权益而非债务证券)。
+184df6ed82d729ea,base_rag,financebench_id_00995,text_proxy,financebench:AMD_2022_10K,0.0,0.23529411764705882,False,0,BORDERLINE_MUST_CHECK,仅涵盖数据中心及FPGA/Adaptive SoC/DPU类产品，遗漏客户端CPU/APU/芯片组、独立GPU、半定制SoC及嵌入式CPU/GPU/APU等主营产品。
+0080f8b1abaf059b,base,financebench_id_01279,text_proxy,financebench:AMD_2022_10K,,0.0,False,1,BORDERLINE_MUST_CHECK,"最终结论operating activities与gold一致，但正文引用经营现金流$3,574M与财报分项之和$3,565M有偏差，且投资/筹资数字疑为编造。"
+7c8a8c3205b5bdd3,base_rag,financebench_id_05718,numeric,financebench:AMERICANWATERWORKS_2020_10K,0.0,0.0,False,1,BORDERLINE_MUST_CHECK,作答 0.389B（$389M）四舍五入至一位小数恰为 gold（$0.40B），但相对差 2.75% 且摘录未含筹资段，需人工复核。
+eff88aa4a57d8508,base_rag,financebench_id_00215,text_proxy,financebench:VERIZON_2022_10K,0.0,0.0625,False,1,BORDERLINE_MUST_CHECK,结论 YES 与 gold 一致，但仅凭 FY2022 资本投入表述而非资产/收入比（2.77）作证，属边界题需人工复核。
+52b10e51b15aea2a,base,financebench_id_01163,text_proxy,financebench:NIKE_2023_10K,,0.0,False,0,BORDERLINE_MUST_CHECK,"最终结论 operating activities 正确，但论证中完全编造了三项现金流数字（如经营现金流 14,856M 非原文 5,841M），需复核。"
+04a0ff21dc171acb,best_rag,financebench_id_01346,text_proxy,financebench:CORNING_2022_10K,0.0,0.0,False,1,BORDERLINE_MUST_CHECK,以未舍入税率 22.9%-20.2%=2.7% 作答，与 gold（20%升至23%）口径一致仅舍入精度不同，但摘录未含税率段需复核。
+c3214ecc61c83f88,best_rag,financebench_id_00563,text_proxy,financebench:AMD_2022_10K,1.0,1.0,False,1,BORDERLINE_MUST_CHECK,最终结论 Data Center 与 gold 一致且增幅 64%/21% 源于原文，但中间简写将 Client（-10%）漏负号且格式怪异，建议复核。
+4a28a928e9f82987,base_rag,financebench_id_01346,text_proxy,financebench:CORNING_2022_10K,0.0,0.0,False,1,BORDERLINE_MUST_CHECK,列出未舍入有效税率 20.2%→22.9% 并计算变动 +2.7%，与 gold（20%→23%）仅舍入精度不同，但摘录未含税率段需复核。
+75edd6ef7330afce,sft_grpo,financebench_id_00394,text_proxy,financebench:JPMORGAN_2022Q2_10Q,,0.18181818181818182,False,0,BORDERLINE_MUST_CHECK,原文及 gold 报告分部全称为 Corporate & Investment Bank，作答仅写 Investment Banking（遗漏 Corporate 且指向子业务），需拍板。
+9ba0d9c5a3b7d486,sft_grpo,financebench_id_01009,text_proxy,financebench:PEPSICO_2022_10K,,0.4,False,0,BORDERLINE_MUST_CHECK,仅列出北美、欧洲、拉美和亚太，遗漏了 gold 中的非洲、中东、南亚（AMESA分部）及澳新与中国，属部分正确需复核。
+bc48c58e1c345867,base_rag,financebench_id_01936,text_proxy,financebench:AMCOR_2023Q2_10Q,1.0,0.0,False,1,BORDERLINE_MUST_CHECK,准确依据 Note 6 说明重组负债性质与用途（员工、固定资产及其他成本及俄乌冲突重组），但未提 gold 强调的员工负债占 87%，需拍板。
+a87359694203111c,base_rag,financebench_id_00585,text_proxy,financebench:BOEING_2022_10K,0.0,0.0,False,0,BORDERLINE_MUST_CHECK,数值量级接近（0.6%与14.7%），但两年一为税费一为税收抵免，作答均写正号漏掉符号反转（gold 为 0.62% vs -14.76%），需复核。
+ff97af36c2831296,base_rag,financebench_id_04660,numeric,financebench:BLOCK_2016_10K,1.0,1.0,False,1,HIGH_CLEAR_1,"正确提取2016年流动资产$1,001,425千与流动负债$577,464千，计算得1.73，与gold完全一致。"
+78f4302ec0be9ae2,best_rag,financebench_id_01482,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-05,1.0,0.11764705882352941,False,1,HIGH_CLEAR_1,直接回答提案结果 defeated，与 gold 及原文投票结果完全一致。
+f3ca76a5f079faf3,base_rag,financebench_id_01490,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,1.0,0.2,False,1,HIGH_CLEAR_1,准确指出分拆 Consumer Health 业务产生约 $20 billion 收益，与 gold 完全一致。
+637bd799b409694c,base_rag,financebench_id_00288,text_proxy,financebench:BESTBUY_2024Q2_10Q,1.0,0.11764705882352941,False,1,HIGH_CLEAR_1,"准确给出期末现金由 $1,874M 降至 $1,093M(降幅约41.7%≈42%)，结论 Yes 与 gold 完全一致。"
+7af4aa6a5774a4f1,best_rag,financebench_id_00603,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,1.0,0.28125,False,1,HIGH_CLEAR_1,准确引用原文并指出新开47家门店及新品牌上市/成本上升等原因，完整涵盖 gold 要点。
+d1c95a3b8d9d80e6,best_rag,financebench_id_01474,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,1.0,0.18604651162790697,False,1,HIGH_CLEAR_1,准确引用 CEO 原话指出系因年初强劲开局(strong start to the year)上调指引，与 gold 一致。
+1f09b52e5e5414d9,best_rag,financebench_id_02049,text_proxy,financebench:JPMORGAN_2023Q2_10Q,1.0,0.5,False,1,HIGH_CLEAR_1,题干为是非题，作答 Yes 与 gold(Yes. It decreased.)完全一致。
+d3925d53a15fc8b5,best_rag,financebench_id_01077,text_proxy,financebench:BESTBUY_2023_10K,0.0,0.5217391304347826,False,1,HIGH_CLEAR_1,"准确列出 FY2022 两笔全资收购(Current Health Ltd. 与 Two Peaks, LLC d/b/a Yardbird Furniture)，与 gold 一致。"
+e2a348dd8a9e544c,base_rag,financebench_id_01858,text_proxy,financebench:3M_2023Q2_10Q,1.0,0.07692307692307693,False,1,HIGH_CLEAR_1,结论 yes 并准确引用连续65年上调股息($6.00/年)的事实，与 gold 完全一致。
+a89b2ccab49cbd08,best_rag,financebench_id_10285,numeric,financebench:BOEING_2018_10K,0.0,1.0,False,1,HIGH_CLEAR_1,"题干已指定单位为百万美元，作答 12,645 与原文及 gold($12645.00)精确一致。"
+66d2eae4f38a6881,best_rag,financebench_id_01244,text_proxy,financebench:CVSHEALTH_2022_10K,1.0,0.14285714285714285,False,1,HIGH_CLEAR_1,题干为事实是非题，作答 Yes 与原文每季派息($0.55/股)及 gold 结论完全一致。
+16d95229868ac735,base_rag,financebench_id_00407,text_proxy,financebench:MGMRESORTS_2023Q2_10Q,1.0,0.23529411764705882,False,1,HIGH_CLEAR_1,"准确提取四类短期债务投资金额并判断占比最高的为 Corporate bonds($416,420千)，与 gold 一致。"
+52f6a4bb8e05255c,best_rag,financebench_id_01319,numeric,financebench:AES_2022_10K,1.0,1.0,False,1,HIGH_CLEAR_1,AES 利润表未单列重组费用，按题干要求作答 0，与 gold 完全一致。
+d22552614c87a989,base_rag,financebench_id_01491,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,1.0,0.2857142857142857,False,1,HIGH_CLEAR_1,准确答出分拆 Kenvue 获得 $13.2 billion 现金收益，与原文及 gold 完全一致。
+b1506cce9ad96112,sft,financebench_id_01148,text_proxy,financebench:AMCOR_2023_10K,,0.15384615384615385,False,1,HIGH_CLEAR_1,直接准确答出主营行业 Packaging，与原文及 gold 一致。
+b15733fb27028876,base_rag,financebench_id_00839,text_proxy,financebench:FOOTLOCKER_2022_8K_dated_2022-08-19,0.0,0.04878048780487805,False,1,HIGH_CLEAR_1,结论 YES 并准确说明新任 CEO Mary N. Dillon 曾任类似零售企业 Ulta Beauty CEO，与 gold 一致。
+ee6430fcb151214a,best_rag,financebench_id_01487,text_proxy,financebench:JOHNSON_JOHNSON_2023Q2_EARNINGS,1.0,0.07692307692307693,False,1,HIGH_CLEAR_1,正确比较净利率由 20.0% 升至 20.1% 并给出结论 Yes，与 gold 完全一致。
+8c0ca508d50987d1,base_rag,financebench_id_01488,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,1.0,0.3,False,1,HIGH_CLEAR_1,准确答出 Consumer Health business 业务分部，与 gold 一致。
+78a8b2d47bff4bb7,base_rag,financebench_id_00601,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,1.0,0.0,False,1,HIGH_CLEAR_1,准确答出销售增长带来的营销费用和激励薪酬杠杆效应，与原文及 gold 核心动因完全一致。
+fe804114f2976935,best_rag,financebench_id_00601,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,1.0,0.3835616438356164,False,1,HIGH_CLEAR_1,准确指出降低营销费用及高销售额带来的激励薪酬杠杆效应，与gold核心驱动因素完全一致。
+8d2479d397b3c5a6,best_rag,financebench_id_00839,text_proxy,financebench:FOOTLOCKER_2022_8K_dated_2022-08-19,0.0,0.04878048780487805,False,1,HIGH_CLEAR_1,正确给出Yes结论并引用其曾任Ulta Beauty CEO的关键事实，与gold完全一致。
+2f4f4c27838d35f2,best_rag,financebench_id_07661,numeric,financebench:BLOCK_2020_10K,0.0,0.0,False,1,HIGH_CLEAR_1,作答381.6 million与gold的$382.00（百万美元）仅差0.1%，属合理舍入且单位一致。
+470f1db0114c7cd8,best_rag,financebench_id_03029,numeric,financebench:3M_2018_10K,0.0,1.0,False,1,HIGH_CLEAR_1,"作答1,577与题干要求单位（百万美元）及gold的$1577.00完全一致。"
+7ab0a6194a85b901,best_rag,financebench_id_04854,numeric,financebench:GENERALMILLS_2020_10K,0.0,0.0,False,1,HIGH_CLEAR_1,"作答3,215.4 million与gold的$3215.00（百万美元）仅差0.01%，属合理舍入且单位一致。"
+a61e85200cc806e5,base_rag,financebench_id_07661,numeric,financebench:BLOCK_2020_10K,0.0,0.0,False,1,HIGH_CLEAR_1,作答$381.6 million（381.6 M）与gold的$382.00（百万美元）仅差0.1%，属合理舍入且单位等价。
+d33c4a32f5ec290f,base_rag,financebench_id_04980,numeric,financebench:PEPSICO_2021_10K,0.0,0.0,False,1,HIGH_CLEAR_1,"作答$4,625 million即$4.625 billion，与gold的$4.60（十亿美元）仅差0.54%，系财报精确值且在舍入容差内。"
+72cb26b10e5ecd02,best_rag,financebench_id_00394,text_proxy,financebench:JPMORGAN_2022Q2_10Q,0.0,0.5,False,1,HIGH_CLEAR_1,准确答出净利润最高的业务部门Corporate & Investment Bank，完全符合题干与gold。
+b170411e30d0d774,base_rag,financebench_id_00563,text_proxy,financebench:AMD_2022_10K,1.0,1.0,False,1,HIGH_CLEAR_1,准确提取各部门营收并计算增幅，正确选出比例增幅最高的Data Center，与gold一致。
+9cd334326318c36a,best_rag,financebench_id_00288,text_proxy,financebench:BESTBUY_2024Q2_10Q,1.0,0.11764705882352941,False,1,HIGH_CLEAR_1,"正确给出Yes结论并列出准确对比数值1,093<1,874（降幅约41.7%），与gold完全一致。"
+b7afbdd0c415d517,best_rag,financebench_id_04660,numeric,financebench:BLOCK_2016_10K,1.0,1.0,False,1,HIGH_CLEAR_1,"计算式1,001,425/577,464及结果1.73均与资产负债表和gold完全一致。"
+c1d7441f561bbd76,base_rag,financebench_id_01148,text_proxy,financebench:AMCOR_2023_10K,0.0,0.15384615384615385,False,1,HIGH_CLEAR_1,准确答出主要所属行业Packaging，与gold及年报描述一致。
+3331f31f839b6155,best_rag,financebench_id_00705,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,1.0,0.6666666666666666,False,1,HIGH_CLEAR_1,"计算式4,200,000,000-3,800,000,000及结果400000000与gold的$400,000,000增加额完全一致。"
+cbec93da2473797c,best_rag,financebench_id_01488,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,1.0,0.21052631578947367,False,1,HIGH_CLEAR_1,准确答出Consumer Health业务部门，与gold完全一致。
+b370c9adc6dcb047,best_rag,financebench_id_01279,text_proxy,financebench:AMD_2022_10K,1.0,0.0,False,1,HIGH_CLEAR_1,结论Operating activities与gold（Operations）完全一致，且所列现金流比较正确。
+31d2acd58a9d4abf,base_rag,financebench_id_01319,numeric,financebench:AES_2022_10K,1.0,1.0,False,1,HIGH_CLEAR_1,损益表未单列重组费用，作答0与gold完全一致。
+8a90ed0a96eb7a35,best_rag,financebench_id_01491,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,1.0,0.2857142857142857,False,1,HIGH_CLEAR_1,金额与单位$13.2 billion与gold完全一致。
+8fcec4f4b3b9995d,best_rag,financebench_id_01148,text_proxy,financebench:AMCOR_2023_10K,0.0,0.15384615384615385,False,1,HIGH_CLEAR_1,作答packaging与gold（packaging production）核心行业一致。
+7098d05e7d309d79,base_rag,financebench_id_03029,numeric,financebench:3M_2018_10K,0.0,1.0,False,1,HIGH_CLEAR_1,数值1577与百万美元单位（题干已指定USD millions）与gold（$1577.00）完全一致。
+e2a35794c129fa55,best_rag,financebench_id_03031,numeric,financebench:LOCKHEEDMARTIN_2021_10K,1.0,0.0,False,1,HIGH_CLEAR_1,"计算19,815-13,997=5818 million与gold（$5818.00百万美元）完全一致。"
+6a51f4e04a051070,best_rag,financebench_id_01091,text_proxy,financebench:BOEING_2022_10K,0.0,0.09090909090909091,False,1,HIGH_CLEAR_1,题干为是非问句且未要求列举详情，作答Yes与gold结论一致。
+a760f480f7ea8377,best_rag,financebench_id_01254,text_proxy,financebench:MGMRESORTS_2022_10K,1.0,0.15384615384615385,False,1,HIGH_CLEAR_1,题干为是非问句且未要求列举金额，作答Yes与gold结论一致。
+19280c13e9697006,base_rag,financebench_id_03031,numeric,financebench:LOCKHEEDMARTIN_2021_10K,1.0,1.0,False,1,HIGH_CLEAR_1,过程及结果5818（USD millions）与gold（$5818.00）完全一致。
+c11ec7c2a04a01fb,base_rag,financebench_id_01244,text_proxy,financebench:CVSHEALTH_2022_10K,1.0,0.14285714285714285,False,1,HIGH_CLEAR_1,结论Yes及依据（2022年每季每股$0.55股息）与gold完全一致。
+6243bbd57a7dc57b,best_rag,financebench_id_00407,text_proxy,financebench:MGMRESORTS_2023Q2_10Q,1.0,0.23529411764705882,False,1,HIGH_CLEAR_1,结论Corporate bonds与gold及财报短期债务投资明细一致。
+7c4633a1b36d2013,best_rag,financebench_id_00382,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,0.0,0.375,False,1,HIGH_CLEAR_1,结论Las Vegas Strip Resorts与gold（Las Vegas resorts）完全一致。
+d8d8165c3feb3dba,base_rag,financebench_id_01254,text_proxy,financebench:MGMRESORTS_2022_10K,1.0,0.15384615384615385,False,1,HIGH_CLEAR_1,明确回答Yes并准确指出FY2022向普通股股东支付了每股$0.01股息，与gold及财报完全一致。
+03eaa8eec565d87e,base_rag,financebench_id_04854,numeric,financebench:GENERALMILLS_2020_10K,0.0,0.0,False,1,HIGH_CLEAR_1,"按3,676.2-460.8=3,215.4 Million USD计算，与gold $3215.00(百万美元)差异仅0.01%，单位与数值均实质一致。"
+69343e8cfeb7aef5,base_rag,financebench_id_04254,numeric,financebench:AMERICANWATERWORKS_2021_10K,1.0,1.0,False,1,HIGH_CLEAR_1,"准确计算1,196+636=$1,832 million，数值、单位与gold $1832.00及财报完全一致。"
+a801ffd1515b5f55,base_rag,financebench_id_10285,numeric,financebench:BOEING_2018_10K,0.0,1.0,False,1,HIGH_CLEAR_1,"准确计算31,213-18,568=12,645百万美元，与财报净PP&E 12,645及gold $12645.00完全一致。"
+5225dcda6abe401c,base_rag,financebench_id_01275,text_proxy,financebench:BESTBUY_2023_10K,1.0,0.23529411764705882,False,1,HIGH_CLEAR_1,"明确指出Operating Activities现金流最高($1,824M，对应$1.8B)，与gold及财报完全一致。"
+4275600e69355297,base,financebench_id_00464,text_proxy,financebench:BOEING_2022_10K,,0.09090909090909091,False,1,HIGH_CLEAR_1,结论为Yes，并准确说明受商用航空订单、经济环境等行业周期性影响，与gold实质一致。
+baa6131cce1a0cd2,best_rag,financebench_id_04254,numeric,financebench:AMERICANWATERWORKS_2021_10K,1.0,1.0,False,1,HIGH_CLEAR_1,"计算1,196+636=1832，与财报及gold $1832.00(百万美元)完全一致。"
+3e2fc44147aea5e9,base_rag,financebench_id_06272,numeric,financebench:COCACOLA_2022_10K,0.0,1.0,False,1,HIGH_CLEAR_1,"用7,617/9,542算得0.80，保留两位小数与gold 0.8及财报数据完全一致。"
+9833c75577753f66,base_rag,financebench_id_00882,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,1.0,0.15384615384615385,False,1,HIGH_CLEAR_1,"回答8400000000 USD，与gold $8,400,000,000完全一致。"
+dc38edcae35a6c92,best_rag,financebench_id_01275,text_proxy,financebench:BESTBUY_2023_10K,1.0,0.23529411764705882,False,1,HIGH_CLEAR_1,"正确比较三项现金流(1,824>-962>-1,806)并得出Operating activities，与gold及财报完全一致。"
+69bf75141f1eeaaa,best_rag,financebench_id_00882,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,1.0,0.16666666666666666,False,1,HIGH_CLEAR_1,"数值 8,400,000,000（4.2B+4.2B）与 gold（$8,400,000,000）完全一致。"
+9077a2d019e5bf5c,cpt_sft,financebench_id_01148,text_proxy,financebench:AMCOR_2023_10K,,0.15384615384615385,False,1,HIGH_CLEAR_1,准确指出核心行业为 Packaging，与 gold（packaging production）实质一致。
+b90586bf3facca7a,best_rag,financebench_id_01163,text_proxy,financebench:NIKE_2023_10K,1.0,0.125,False,1,HIGH_CLEAR_1,"结论 Operations 及经营现金流 5,841M 与 gold 和原文完全一致。"
+2d7a7bde49628bb4,best_rag,financebench_id_01490,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,1.0,0.2857142857142857,False,1,HIGH_CLEAR_1,回答 approximately $20 billion，与 gold 完全一致。
+feff829de9091c2e,base,financebench_id_01148,text_proxy,financebench:AMCOR_2023_10K,,0.14285714285714285,False,1,HIGH_CLEAR_1,准确回答核心行业为 packaging solutions，与 gold 和原文表述实质一致。
+a9d72a7b12434702,best_rag,financebench_id_01476,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,1.0,0.1111111111111111,False,1,HIGH_CLEAR_1,计算 9-8=1（个百分点），与原文及 gold（1 percentage point）完全一致。
+48f611fd96982a17,sft_grpo,financebench_id_01148,text_proxy,financebench:AMCOR_2023_10K,,0.15384615384615385,False,1,HIGH_CLEAR_1,准确指出核心行业为 Packaging，与 gold（packaging production）实质一致。
+9abc2b565575ca84,best_rag,financebench_id_00859,text_proxy,financebench:VERIZON_2021_10K,1.0,0.5,False,1,HIGH_CLEAR_1,"回答 Cross currency swaps 且列出名义金额 32,502，与 gold（$32,502 million）完全一致。"
+198736438cacf771,base_rag,financebench_id_02049,text_proxy,financebench:JPMORGAN_2023Q2_10Q,1.0,0.5,False,1,HIGH_CLEAR_1,回答 Yes，与 gold（Yes. It decreased.）完全一致。
+95f7f493ce5fb39e,base_rag,financebench_id_00705,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,1.0,0.6666666666666666,False,1,HIGH_CLEAR_1,"回答 $400,000,000（由 3.8B 增至 4.2B），与 gold（$400,000,000 increase）完全一致。"
+8dfe02f3b9b6d459,sft_grpo,financebench_id_10285,numeric,financebench:BOEING_2018_10K,,0.0,False,0,HIGH_CLEAR_0,"作答 34597 与 gold 及资产负债表 FY2018 净固定资产 $12,645 million 明显不符。"
+50d0e3f3ec2661f0,base,financebench_id_03473,numeric,financebench:COCACOLA_2017_10K,,0.0,False,0,HIGH_CLEAR_0,"编造净利润($8,354M，实际$1,248M)与资产数据，算出 ROA 10.35% 与 gold 0.01 严重不符。"
+1cf3cd7b09ba1770,best_rag,financebench_id_00702,text_proxy,financebench:PFIZER_2021_10K,0.0,0.1,False,0,HIGH_CLEAR_0,"未回答 Yes 且未提及 Consumer Healthcare JV 交易收益($8,107M)，错答商业转型成本项目。"
+14c8d54a38176737,sft_grpo,financebench_id_01163,text_proxy,financebench:NIKE_2023_10K,,0.0,False,0,HIGH_CLEAR_0,"错答 Investing，原文及 gold 显示 FY2023 现金流最高为经营活动(Operations，$5,841M)。"
+1b807da8a50e4ab8,base_rag,financebench_id_00460,text_proxy,financebench:BESTBUY_2024Q2_10Q,1.0,0.0,False,0,HIGH_CLEAR_0,错误引用局部门店数(127增至128)并得出增加1家，与 gold(982减至969、下降1.32%)方向与数值均相反。
+1ebe5181b27bf477,best_rag,financebench_id_00724,text_proxy,financebench:Pfizer_2023Q2_10Q,0.0,0.0,False,0,HIGH_CLEAR_0,未指出任何地理区域名称，给出了无关算式及结果 3.7%，与 gold(Developed Rest of the World)完全不符。
+d562e5b065e325bb,sft_grpo,financebench_id_06741,numeric,financebench:WALMART_2020_10K,,0.0,False,0,HIGH_CLEAR_0,使用错误数据算得 16.9%，与 gold(6.2%)差距极大。
+018e00892906627a,best_rag,financebench_id_00606,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,1.0,0.0,False,0,HIGH_CLEAR_0,作答 Decrease，与原文薪资去杠杆(deleverage)及 gold(Increase)结论完全相反。
+d53032475d132ac2,best_rag,financebench_id_01009,text_proxy,financebench:PEPSICO_2022_10K,0.0,0.42105263157894735,False,0,HIGH_CLEAR_0,仅列出亚太/澳新/中国区域，严重遗漏北美、拉美、欧洲、非洲、中东和南亚等核心经营地区。
+170b4a7a81cc7e93,sft_grpo,financebench_id_04302,numeric,financebench:NIKE_2018_10K,,0.0,False,0,HIGH_CLEAR_0,作答 94.7% 与 gold(55.1%)严重不符，所用算式数据错误。
+5e94e0cff7e500e4,base,financebench_id_08135,numeric,financebench:AMAZON_2017_10K,,0.0,False,0,HIGH_CLEAR_0,"FY2016 营收取错为 $136.85B(原文为 $135,987M)，致增速 30.0% 偏离 gold(30.8%)达 2.6%。"
+d563f0313cb4251d,best_rag,financebench_id_10136,numeric,financebench:GENERALMILLS_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,算式逻辑及数值均错，得出 78.4% 与 gold(0.54)明显不符。
+bb31c1f2a3c1b0c2,best_rag,financebench_id_03838,numeric,financebench:BLOCK_2020_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"作答 -21.4% 方向与数值全错，实际由 $4,713,500千 增至 $9,497,578千，gold 为 101.5%。"
+60bc44cae2dd1c6b,best_rag,financebench_id_01865,text_proxy,financebench:3M_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,错答 Transportation and Electronics，gold 为 Consumer 部门(有机下滑 0.9%)。
+b175f791461a1be2,base_rag,financebench_id_04458,numeric,financebench:NETFLIX_2015_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"编造净利润($1,463M，原文$122.6M)及 D&A 假设且输出截断无最终答案，与 gold(5.4%)不符。"
+20cd1a5c19286db8,sft_grpo,financebench_id_07966,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,,0.0,False,0,HIGH_CLEAR_0,作答 15.9% 与 gold(1.9%)差距极大，算式数据错误。
+77afe52514f75012,base_rag,financebench_id_00724,text_proxy,financebench:Pfizer_2023Q2_10Q,0.0,0.0,False,0,HIGH_CLEAR_0,误取单品 Inlyta 的 International(-16%)且最终输出 16%，未回答正确的地理区域 Developed Rest of the World。
+dcbcc9bfb919d1fc,sft_grpo,financebench_id_08286,numeric,financebench:AMAZON_2019_10K,,0.0,False,0,HIGH_CLEAR_0,"作答 35.6 与原文及 gold(FY2019 净利润 $11,588 million)完全不符。"
+b115d8359b8a89a6,best_rag,financebench_id_03882,numeric,financebench:AMCOR_2020_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"错取经营租赁资产(525.3)，而非应收账款净额 Trade receivables, net(1,615.9，gold $1616.00)。"
+c28a96c5f6621b76,best_rag,financebench_id_04784,numeric,financebench:WALMART_2019_10K,0.0,0.0,False,0,HIGH_CLEAR_0,作答 52.6% 与 gold(0.2%)严重不符，算式取数错误。
+0dd48fc3d26d6a9e,sft_grpo,financebench_id_08135,numeric,financebench:AMAZON_2017_10K,,0.0,False,0,HIGH_CLEAR_0,作答 23.4% 错误(疑似误用 FY2017 作分母)，与 gold(30.8%)不符。
+b0466d8e1a09b377,best_rag,financebench_id_02608,numeric,financebench:BESTBUY_2017_10K,0.0,0.0,False,0,HIGH_CLEAR_0,分母错用股本数而非营收，算得 10.1% 与 gold(2.8%)严重不符。
+ec2d2c0c0033ab16,sft_grpo,financebench_id_04481,numeric,financebench:PEPSICO_2022_10K,,0.0,False,0,HIGH_CLEAR_0,作答 34.5% 与 gold(16.5%)严重不符。
+a30f707c136602ec,best_rag,financebench_id_00651,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,1.0,0.0,False,0,HIGH_CLEAR_0,结论与gold相反：作答为Yes，而gold为No（调整后EPS增速预计从3.6%放缓至3.5%）。
+dc802673eaf85256,base,financebench_id_09724,numeric,financebench:COCACOLA_2021_10K,,0.0,False,0,HIGH_CLEAR_0,"编造营收与COGS数据得出63.4%，与利润表及gold的39.7%（15,357/38,655）严重不符。"
+3a19655a5d1c4924,best_rag,financebench_id_01484,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,0.0,0.0,False,0,HIGH_CLEAR_0,作答给出4.6%和6.1%且无比较结论，与gold（美国增长3.0%对比国际下降0.6%）完全不符。
+33a91155085bd84f,best_rag,financebench_id_04458,numeric,financebench:NETFLIX_2015_10K,0.0,0.0,False,0,HIGH_CLEAR_0,计算所用数值及结果42.6%均错误，与gold的5.4%相差悬殊。
+6650823535fe3bf7,sft_grpo,financebench_id_03029,numeric,financebench:3M_2018_10K,,0.0,False,0,HIGH_CLEAR_0,作答1456与gold的$1577.00（百万美元）不符，偏差约7.7%。
+09b1d61bfbf690b7,base_rag,financebench_id_00382,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,0.0,0.0,False,0,HIGH_CLEAR_0,误判Regional Operations高于Las Vegas Strip Resorts且给出错误金额$957 million，与gold（Las Vegas）不符。
+96d3902f7b761023,best_rag,financebench_id_09724,numeric,financebench:COCACOLA_2021_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"引用错误数值(47,847/79,934)算出59.85%，与gold的39.7%（15,357/38,655）严重不符。"
+085578111ed9a8e9,sft_grpo,financebench_id_02608,numeric,financebench:BESTBUY_2017_10K,,0.0,False,0,HIGH_CLEAR_0,各年净利率及均值1.6%均错误，与gold的2.8%明显不符。
+a85ee2399e86e5a2,sft_grpo,financebench_id_07661,numeric,financebench:BLOCK_2020_10K,,0.0,False,0,HIGH_CLEAR_0,作答3458与gold的$382.00（百万美元）严重不符。
+adb7fb70c480643d,base_rag,financebench_id_00822,text_proxy,financebench:FOOTLOCKER_2022_8K_dated-2022-05-20,1.0,0.0,False,0,HIGH_CLEAR_0,"虽列出Richard A. Johnson反对票16,105,005最高，但最终错误选定Alan D. Feldman，与gold不符。"
+1dd2ac9ed347c3f4,best_rag,financebench_id_00566,text_proxy,financebench:VERIZON_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"仅对比融资租赁义务(1,732>1,325)得出Yes，与gold结论No（总债务减少$229 million）相反。"
+18103571b263f83b,base,financebench_id_04080,numeric,financebench:NIKE_2021_10K,,0.0,False,0,HIGH_CLEAR_0,"编造COGS与存货数据得出4.03，与gold的3.46（24,576/7,110.5）严重不符。"
+0ff85970aec31a32,base_rag,financebench_id_09724,numeric,financebench:COCACOLA_2021_10K,0.0,0.0,False,0,HIGH_CLEAR_0,语义拒答（INSUFFICIENT_EVIDENCE），未能使用利润表中明确列示的COGS算出gold的39.7%。
+bebd59584fe0d6a0,best_rag,financebench_id_02981,numeric,financebench:CORNING_2021_10K,1.0,0.0,False,0,HIGH_CLEAR_0,采用求和比值而非三年利润率均值且该式算术结果亦错（实为10.6%），10.1%与gold的10.3%偏差近2%。
+64cd68d630d69827,base_rag,financebench_id_02608,numeric,financebench:BESTBUY_2017_10K,0.0,0.0,False,0,HIGH_CLEAR_0,误称缺营收数据、推理混乱并输出35.7，与gold的2.8%完全不符。
+eb9bc2c01c21ab9b,best_rag,financebench_id_03531,numeric,financebench:NIKE_2019_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"作答509与资产负债表及gold中的$16,525 million严重不符。"
+30a03744c36705df,sft_grpo,financebench_id_03849,numeric,financebench:MGMRESORTS_2020_10K,,0.0,False,0,HIGH_CLEAR_0,所用数值及计算结果54.5%均错误，与gold的7.9%相差悬殊。
+f6d8bd9fae55b91a,sft_grpo,financebench_id_01279,text_proxy,financebench:AMD_2022_10K,,0.0,False,0,HIGH_CLEAR_0,作答Investing，与gold的Operations不符。
+f10950aab0917a66,best_rag,financebench_id_00460,text_proxy,financebench:BESTBUY_2024Q2_10Q,1.0,0.0,False,0,HIGH_CLEAR_0,未给出Yes/No结论，且128-127=1与gold的门店数从982减至969（减少13家）不符。
+54edafd2313b1742,sft_grpo,financebench_id_03531,numeric,financebench:NIKE_2019_10K,,0.0,False,0,HIGH_CLEAR_0,"作答13456与资产负债表及gold中的$16,525 million明显不符。"
+2af7f24edc2355ea,base,financebench_id_10130,numeric,financebench:CORNING_2020_10K,,0.0,False,0,HIGH_CLEAR_0,编造应付账款、COGS及存货数据得出148.23，与gold的63.86严重不符。
+b169c26754c0cc2a,base_rag,financebench_id_01930,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,0.0,0.0,False,0,HIGH_CLEAR_0,误读Flexibles分部的1%为全公司数据，实际Total可比恒定汇率增速为0%（flat），与gold不符。
+ed39adc096fbeb11,best_rag,financebench_id_00711,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,作答100与gold的2.7 times严重不符。
+9133980cae8dac77,best_rag,financebench_id_01964,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,误将资产项（持卡人贷款与应收款）当作负债，与gold的最大负债项Customer deposits不符。
+7da0a9006cd59819,best_rag,financebench_id_03856,numeric,financebench:ADOBE_2017_10K,0.0,0.0,False,0,HIGH_CLEAR_0,作答2.1与gold的0.83严重不符（疑似误算为流动比率）。
+a9cc73978592b8d6,base,financebench_id_04854,numeric,financebench:GENERALMILLS_2020_10K,,0.0,False,0,HIGH_CLEAR_0,"编造经营现金流($8,354M)与资本支出($1,196M)得出7158，与gold的$3215.00（百万美元）严重不符。"
+23a53ed490855843,sft_grpo,financebench_id_02416,text_proxy,financebench:PFIZER_2021_10K,,0.0,False,0,HIGH_CLEAR_0,作答Medivation、Allergan、Viatris与gold（Trillium、Array、Therachon）完全不符。
+78b592556b0deb33,base,financebench_id_04302,numeric,financebench:NIKE_2018_10K,,0.0,False,0,HIGH_CLEAR_0,编造三年COGS与营收数据得出67.4%，与利润表数据及gold的55.1%严重不符。
+214b85f90b68dc39,best_rag,financebench_id_03849,numeric,financebench:MGMRESORTS_2020_10K,0.0,0.0,False,0,HIGH_CLEAR_0,所用数值及计算结果108.4%均错误，与gold的7.9%相差悬殊。
+8487521cb1dd8278,best_rag,financebench_id_04171,numeric,financebench:MGMRESORTS_2018_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"作答24,146与资产负债表（$302,578千）及gold的$303.00（百万美元）严重不符。"
+e9c6abefb79d3acf,best_rag,financebench_id_01912,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,0.0,0.0,False,0,HIGH_CLEAR_0,答非所问，题干询问营收表现最差的区域（gold为MGM China），作答仅给出错误百分比-30.1%。
+77a4aa09861866aa,base_rag,financebench_id_01865,text_proxy,financebench:3M_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,结论错误，gold为有机下降0.9%的Consumer分部，作答漏看Consumer而误选Safety and Industrial。
+02da0719619f8366,best_rag,financebench_id_00299,text_proxy,financebench:JPMORGAN_2021Q1_10Q,0.0,0.0,False,0,HIGH_CLEAR_0,结论错误，gold为净营收-$473M的Corporate，作答误判为Asset & Wealth Management。
+ebf16c4712e9905d,best_rag,financebench_id_00822,text_proxy,financebench:FOOTLOCKER_2022_8K_dated-2022-05-20,1.0,0.0,False,0,HIGH_CLEAR_0,人名错误，gold为Yes且指明Richard A. Johnson，作答误答为Alan D. Feldman。
+f91ac36038d2fd82,sft,financebench_id_04302,numeric,financebench:NIKE_2018_10K,,0.0,False,0,HIGH_CLEAR_0,数值错误，作答47.3%且计算数据有误，gold为55.1%。
+f2eed30c24c2833d,base_rag,financebench_id_03620,numeric,financebench:PEPSICO_2022_10K,0.5,0.0,False,0,HIGH_CLEAR_0,"计算错误，错用Net Income（$8,978M）替代Operating Profit（$11,512M），结果6534偏离gold $9,068M。"
+365ca396e745a0f1,base,financebench_id_03620,numeric,financebench:PEPSICO_2022_10K,,0.0,False,0,HIGH_CLEAR_0,"编造财报数据（营业利润误作$15,867M等），计算结果14718严重偏离gold $9,068M。"
+614e85dea9f42180,base,financebench_id_00799,text_proxy,financebench:AMCOR_2023_10K,,0.0,False,0,HIGH_CLEAR_0,语义拒答（INSUFFICIENT_EVIDENCE），而资产负债表已提供所需数据，gold结论为略有改善（0.67升至0.69）。
+70c580475869b77d,base_rag,financebench_id_03856,numeric,financebench:ADOBE_2017_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"数值错误，错误推算流动负债（2,099.4M vs 实际3,527.5M），算出1.39而gold为0.83。"
+0cbf35c95e1c0965,sft_grpo,financebench_id_04412,numeric,financebench:LOCKHEEDMARTIN_2020_10K,,0.0,False,0,HIGH_CLEAR_0,数值错误，作答0.74严重偏离gold 1.33。
+1822295b2bfa8efc,best_rag,financebench_id_06741,numeric,financebench:WALMART_2020_10K,0.0,0.0,False,0,HIGH_CLEAR_0,公式与数值均错误，作答10.4%严重偏离gold 6.2%。
+81cdad7c5741083f,sft_grpo,financebench_id_04417,numeric,financebench:BESTBUY_2019_10K,,0.0,False,0,HIGH_CLEAR_0,"数值错误，作答3456而gold为$5,409M。"
+0047dca9ab67181a,best_rag,financebench_id_01328,text_proxy,financebench:PEPSICO_2022_10K,1.0,0.15384615384615385,False,0,HIGH_CLEAR_0,"数值错误，作答11,162 million（实为FY21营业利润）而非gold的$411 million。"
+cc0a6737a305eaa4,best_rag,financebench_id_00669,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,0.0,0.24691358024691357,False,0,HIGH_CLEAR_0,答非所问，错误引用收购Abiomed导致的无形资产变动说明，未涉及gold的毛利率变动原因。
+2f9422f4d6843d23,best_rag,financebench_id_04417,numeric,financebench:BESTBUY_2019_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"数值错误，作答871而gold为$5,409M。"
+9a051a01c478a7cb,best_rag,financebench_id_01935,text_proxy,financebench:AMCOR_2022_8K_dated-2022-07-01,1.0,0.19047619047619047,False,0,HIGH_CLEAR_0,答非所问，仅摘录8-K文件结尾签字套话，未提及补充契约及债券发行人替换事项。
+6d1831f81cc5afd4,best_rag,financebench_id_00605,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,0.0,0.0,False,0,HIGH_CLEAR_0,数值及公式错误，作答61.6%，而实际为328.1/900.0≈36%（gold）。
+2cf1c99b8f8cdd79,best_rag,financebench_id_08135,numeric,financebench:AMAZON_2017_10K,0.0,0.0,False,0,HIGH_CLEAR_0,数值错误，误取非营收数字算出1.9%，gold为30.8%。
+b475a614ded6f109,base,financebench_id_03031,numeric,financebench:LOCKHEEDMARTIN_2021_10K,,0.0,False,0,HIGH_CLEAR_0,"编造假设数字（流动资产50,000M、流动负债35,000M），算出15000严重偏离gold $5,818M。"
+ef62c0de86ce4bd9,best_rag,financebench_id_01902,text_proxy,financebench:BESTBUY_2024Q2_10Q,1.0,0.0,False,0,HIGH_CLEAR_0,结论错误，gold为可比销售增长9%的Entertainment，作答误选同比下降6.4%的Computing and Mobile Phones。
+f2831ecaccd9ed5e,base_rag,financebench_id_00299,text_proxy,financebench:JPMORGAN_2021Q1_10Q,0.0,0.2,False,0,HIGH_CLEAR_0,数据读错且结论错误，错判为Corporate & Investment Bank，gold为净营收-$473M的Corporate。
+6d2a28768bc5c319,best_rag,financebench_id_10130,numeric,financebench:CORNING_2020_10K,0.0,0.0,False,0,HIGH_CLEAR_0,公式与数值错误，作答43.05（且所列算式分母为0），gold为63.86。
+44b7534f01301a7b,sft_grpo,financebench_id_00299,text_proxy,financebench:JPMORGAN_2021Q1_10Q,,0.0,False,0,HIGH_CLEAR_0,结论错误，作答Investment Banking而gold为Corporate（-$473M）。
+423d71ecace7fc2a,best_rag,financebench_id_01226,text_proxy,financebench:3M_2022_10K,0.0,0.15625,False,0,HIGH_CLEAR_0,答非所问，仅列举3M的四个业务分部，未回答FY2022营业利润率变动驱动因素。
+ba97a7d2b804819a,sft_grpo,financebench_id_07507,numeric,financebench:ADOBE_2016_10K,,0.0,False,0,HIGH_CLEAR_0,源数据及计算均错误，作答5.3%而gold为65.4%。
+a06e5531a72492cc,best_rag,financebench_id_00476,text_proxy,financebench:AMERICANEXPRESS_2022_10K,1.0,0.0,False,0,HIGH_CLEAR_0,结论错误，Common Shares是普通股而非债务证券，gold为There are none。
+fd0f854d7bb98afc,sft_grpo,financebench_id_00705,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,,0.0,False,0,HIGH_CLEAR_0,"数值错误，作答$1.5 billion而gold为$400,000,000。"
+144d1af9c66209d2,base_rag,financebench_id_00476,text_proxy,financebench:AMERICANEXPRESS_2022_10K,1.0,0.0,False,0,HIGH_CLEAR_0,结论错误，Common Shares为权益证券而非债务证券，gold为There are none。
+6469343c5e300e32,sft_grpo,financebench_id_04700,numeric,financebench:MICROSOFT_2016_10K,,0.0,False,0,HIGH_CLEAR_0,"数值错误，作答45,378而gold为$32,780M。"
+dac1098a193ea5c3,best_rag,financebench_id_01930,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,0.0,0.0,False,0,HIGH_CLEAR_0,时间范围与数值错误，-5%为Q4单季数据，而FY2023全年可比恒定汇率增长为flat（0%）。
+9ae909ebf178a1e2,base,financebench_id_10420,numeric,financebench:AES_2022_10K,,0.0,False,0,HIGH_CLEAR_0,编造财报数字且符号相反，作答+1.92%而gold为-0.02（约-2%）。
+80ed51f3cbec692b,base,financebench_id_04412,numeric,financebench:LOCKHEEDMARTIN_2020_10K,,0.0,False,0,HIGH_CLEAR_0,编造财报数据（营收误作$55.5B，实为$65.4B），算出1.08偏离gold 1.33。
+6d5aa18ac6fa5ac9,sft_grpo,financebench_id_00995,text_proxy,financebench:AMD_2022_10K,,0.10526315789473684,False,0,HIGH_CLEAR_0,遗漏FPGA、Adaptive SoC、DPU、APU、芯片组及嵌入式等核心产品线，且错误声称AMD出售晶圆代工服务(Fabless foundry services)。
+e4363333eacbca2b,base,financebench_id_04103,numeric,financebench:GENERALMILLS_2019_10K,,0.0,False,0,HIGH_CLEAR_0,仅列出含$X/$Y占位符的公式模板并在中途截断，未提取真实数据也未给出任何数值结果(gold为-3.7)。
+96d2c8b73667d253,sft_grpo,financebench_id_03718,numeric,financebench:LOCKHEEDMARTIN_2022_10K,,0.0,False,0,HIGH_CLEAR_0,"采用编造数据(693.8与654.7)且未按CAGR计算，得出6.0%，与gold的0.4%(基于65,984与65,398)严重不符。"
+da32cc09f9193856,base,financebench_id_04672,numeric,financebench:3M_2018_10K,,0.0,False,0,HIGH_CLEAR_0,"编造原值$16.4B与折旧$11.5B得出4.9 USD billions，与财报净PP&E $8,738M(gold $8.70B)严重不符。"
+95993a5276ce8398,best_rag,financebench_id_02119,text_proxy,financebench:JPMORGAN_2021Q1_10Q,0.0,0.0,False,0,HIGH_CLEAR_0,计算得出854.8，与gold的每股$66.56(2021 Q1 TBVPS)相差悬殊。
+55125b4397500ea6,sft_grpo,financebench_id_04171,numeric,financebench:MGMRESORTS_2018_10K,,0.0,False,0,HIGH_CLEAR_0,"回答3456，与资产负债表应付账款$302,578千(gold $303.00百万)完全错误。"
+ea7ce0c02e36dd7e,best_rag,financebench_id_00499,text_proxy,financebench:3M_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,结论为Yes，与gold结论No完全相反，且未提供任何指标分析。
+a8165f5bd4a7b373,sft_grpo,financebench_id_00563,text_proxy,financebench:AMD_2022_10K,,0.0,False,0,HIGH_CLEAR_0,回答Gaming(+21.4%)，错误；剔除Embedded后Data Center增速最高(+63.6%，与gold一致)。
+713071f5fbf1e85c,best_rag,financebench_id_01198,text_proxy,financebench:AMD_2022_10K,0.0,0.18181818181818182,False,0,HIGH_CLEAR_0,引用的是税务利息费用会计政策变更，完全答非所问，未提及EPYC、半定制及Xilinx嵌入业务等营收驱动因素。
+848f1917d9259830,sft_grpo,financebench_id_04672,numeric,financebench:3M_2018_10K,,0.0,False,0,HIGH_CLEAR_0,"回答45.7，与财报净PP&E $8,738M(gold $8.70B)严重不符。"
+2d4ee6c05c7b323e,best_rag,financebench_id_00746,text_proxy,financebench:ULTABEAUTY_2023_10K,1.0,0.0,False,0,HIGH_CLEAR_0,题目问注册交易的债务证券(gold为There are none)，作答给出的是普通股(权益证券)，分类错误。
+4ba474a04ca0428f,best_rag,financebench_id_01928,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,0.0,0.0,False,0,HIGH_CLEAR_0,"回答1,608 million(实为Adjusted EBIT)，与gold的Adjusted EBITDA $2,018mn明显不符。"
+a72b58205297e44d,best_rag,financebench_id_01028,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"仅笼统回答Global，未列出财报及gold明确指出的四大区域(United States, EMEA, APAC, LACC)。"
+5c4492da38d05c6c,sft_grpo,financebench_id_01275,text_proxy,financebench:BESTBUY_2023_10K,,0.0,False,0,HIGH_CLEAR_0,"回答Investing，错误；Best Buy FY2023现金流最高的是经营活动($1,824M，gold为operating activities)。"
+46eefcce8ae3a7fc,base,financebench_id_10136,numeric,financebench:GENERALMILLS_2022_10K,,0.0,False,0,HIGH_CLEAR_0,"编造净利润$6,354M(财报为$2,707.3M)与股息$1,789M，算得71.70，与gold 0.54严重不符。"
+45a7478614067e69,base,financebench_id_00585,text_proxy,financebench:BOEING_2022_10K,,0.0,False,0,HIGH_CLEAR_0,编造FY22和FY21有效税率为21%与30%并称2022更低，与gold的0.62%对比-14.76%在数值与方向上均完全错误。
+71e700843326068d,best_rag,financebench_id_02419,text_proxy,financebench:Pfizer_2023Q2_10Q,0.0,0.0,False,0,HIGH_CLEAR_0,回答No，与gold结论Yes(分拆Upjohn)完全相反。
+d7fa27d032db9573,sft_grpo,financebench_id_02981,numeric,financebench:CORNING_2021_10K,,0.0,False,0,HIGH_CLEAR_0,使用编造的各年利润率(14.5/16.7/18.1)得出16.7%，与财报实际三年均值gold 10.3%严重不符。
+a1b99ccd63b5fa82,base,financebench_id_05718,numeric,financebench:AMERICANWATERWORKS_2020_10K,,0.0,False,0,HIGH_CLEAR_0,得出0.354($354M，疑错取2019年数据)，与gold $0.40B相差11.5%，远超合理舍入误差范围。
+64ccac8766dea873,sft_grpo,financebench_id_04254,numeric,financebench:AMERICANWATERWORKS_2021_10K,,0.0,False,0,HIGH_CLEAR_0,"回答3456，与实际unadjusted EBITDA $1,832M(1,196+636，gold $1832.00)完全错误。"
+307ca8b318155537,sft_grpo,financebench_id_04458,numeric,financebench:NETFLIX_2015_10K,,0.0,False,0,HIGH_CLEAR_0,回答37.4%，与gold的5.4%严重不符(疑误计入内容资产摊销)。
+b519d1ecc7d99215,best_rag,financebench_id_03620,numeric,financebench:PEPSICO_2022_10K,0.5,0.0,False,0,HIGH_CLEAR_0,"按错误数字10,811-5,207算得5604 million，与gold $9068.00严重不符(财报营业利润为11,512)。"
+ba850ff4166e54bb,base,financebench_id_04481,numeric,financebench:PEPSICO_2022_10K,,0.0,False,0,HIGH_CLEAR_0,声称未提供具体数据并使用假设数字编造27.69%，与gold 16.5%完全不符。
+40d0a448fdb7a976,best_rag,financebench_id_01981,categorical,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,回答No，与gold结论Yes完全相反。
+9d601ab1d8fe9875,base_rag,financebench_id_04171,numeric,financebench:MGMRESORTS_2018_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"回答23.999，与资产负债表应付账款$302,578千(gold $303.00百万)严重不符。"
+cf1b6f537ac1ecf1,base,financebench_id_06655,numeric,financebench:AMAZON_2017_10K,,0.0,False,0,HIGH_CLEAR_0,"编造COGS $180,812M(财报为$111,934M)及应付账款/存货数值，算得88.54，与gold 93.86不符。"
+933981d8ce19d26e,sft_grpo,financebench_id_10136,numeric,financebench:GENERALMILLS_2022_10K,,0.0,False,0,HIGH_CLEAR_0,回答74.35%，与gold 0.54(54%)严重不符。
+553110118c327cdc,sft_grpo,financebench_id_00859,text_proxy,financebench:VERIZON_2021_10K,,0.16666666666666666,False,0,HIGH_CLEAR_0,回答 Interest rate swaps，与 gold（Cross currency swaps）不符。
+d1aecbe7bf5ee276,base,financebench_id_02987,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,,0.0,False,0,HIGH_CLEAR_0,回答 4.03 且编造了 PP&E 数据，与 gold（24.26）严重不符。
+a0a19b08b3604ce2,best_rag,financebench_id_00283,numeric,financebench:Pfizer_2023Q2_10Q,0.0,0.0,False,0,HIGH_CLEAR_0,回答 94 million，与 gold（77.78 USD million）数值不符。
+0a6e4b2b78865c7f,sft_grpo,financebench_id_04980,numeric,financebench:PEPSICO_2021_10K,,0.0,False,0,HIGH_CLEAR_0,回答 4.3（billion），与 gold（$4.60 billion）偏差约 6.5%，数值错误。
+78e864e72038c89f,sft_grpo,financebench_id_00882,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,,0.0,False,0,HIGH_CLEAR_0,"回答 $1,750 million，与 gold（$8,400,000,000）严重不符。"
+b997dc38136cd5b8,base_rag,financebench_id_00566,text_proxy,financebench:VERIZON_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,结论为 YES 与 gold（No，债务减少 $229M）相反，且引用了编造的债务数据。
+21cdb6ddafee54e1,sft_grpo,financebench_id_10130,numeric,financebench:CORNING_2020_10K,,0.0,False,0,HIGH_CLEAR_0,回答 47.83，与 gold（63.86）数值明显不符。
+3e692eb11bc5b124,best_rag,financebench_id_07966,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,0.0,0.0,False,0,HIGH_CLEAR_0,回答 14.4% 且计算式与输入均错误，与 gold（1.9%）严重不符。
+9c08b5c8a1b71586,sft_grpo,financebench_id_03620,numeric,financebench:PEPSICO_2022_10K,,0.0,False,0,HIGH_CLEAR_0,回答 13456，与 gold（$9068.00 million）数值严重不符。
+dbe36000ed90ed97,base_rag,financebench_id_00746,text_proxy,financebench:ULTABEAUTY_2023_10K,1.0,0.0,False,0,HIGH_CLEAR_0,回答了普通股（权益证券）而非债务证券，与 gold（There are none）不符。
+392c418fede5e863,best_rag,financebench_id_04103,numeric,financebench:GENERALMILLS_2019_10K,0.0,0.0,False,0,HIGH_CLEAR_0,回答 109.54，符号和数值均与 gold（-3.7）严重不符。
+443debb60b0f485a,sft_grpo,financebench_id_06655,numeric,financebench:AMAZON_2017_10K,,0.0,False,0,HIGH_CLEAR_0,回答 109.25 且引用数据错误，与 gold（93.86）不符。
+f782aa6ca9cc58fe,sft_grpo,financebench_id_06247,numeric,financebench:WALMART_2018_10K,,0.0,False,0,HIGH_CLEAR_0,回答 36.25 且引用数据错误，与 gold（42.69）不符。
+20a08579817754d7,best_rag,financebench_id_04209,numeric,financebench:COSTCO_2021_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"回答 111,600，与资产负债表及 gold（$59,268 million）不符。"
+b11bb48ffe4957bf,best_rag,financebench_id_04735,numeric,financebench:ADOBE_2015_10K,0.0,0.0,False,0,HIGH_CLEAR_0,回答 1.12 且分子分母错误，与 gold（0.66）不符。
+e98a2d548bf14170,base,financebench_id_04417,numeric,financebench:BESTBUY_2019_10K,,0.0,False,0,HIGH_CLEAR_0,"回答 3,057，与资产负债表存货及 gold（$5,409 million）不符。"
+aa567d42a5f4bb10,best_rag,financebench_id_04481,numeric,financebench:PEPSICO_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,回答 100.8% 且公式和数值均错，与 gold（16.5%）严重不符。
+bbf575404bdd07c3,base_rag,financebench_id_10136,numeric,financebench:GENERALMILLS_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"误用净利润 2,735M（应为 2,707.3M）及错误股利 1,200M，得出 56.00%（0.56），与 gold（0.54）偏差 3.7%。"
+4c68bf5b1840b603,sft_grpo,financebench_id_03838,numeric,financebench:BLOCK_2020_10K,,0.0,False,0,HIGH_CLEAR_0,回答 6.2% 且引用营收错误，与 gold（101.5%）严重不符。
+f1590a2891cf8334,best_rag,financebench_id_04672,numeric,financebench:3M_2018_10K,0.0,0.0,False,0,HIGH_CLEAR_0,"回答 146，与资产负债表净 PP&E（$8,738M）及 gold（$8.70B）严重不符。"
+4ef0d069a2de3826,sft_grpo,financebench_id_04209,numeric,financebench:COSTCO_2021_10K,,0.0,False,0,HIGH_CLEAR_0,"回答 75,346，与资产负债表及 gold（$59,268 million）不符。"
+21fa6945a98428ca,sft_grpo,financebench_id_05915,numeric,financebench:CVSHEALTH_2018_10K,,0.0,False,0,HIGH_CLEAR_0,回答 1.34，与 gold（17.98）严重不符。
+ba9727b3bf34773c,sft_grpo,financebench_id_04784,numeric,financebench:WALMART_2019_10K,,0.0,False,0,HIGH_CLEAR_0,回答 3.4%，与 gold（0.2%）明显不符。
+b4784abd6029d019,sft_grpo,financebench_id_03069,numeric,financebench:AMD_2015_10K,,0.0,False,0,HIGH_CLEAR_0,回答 18.2% 且计算式错误，与 gold（4.2%）严重不符。
+f14dde8b35c02832,base,financebench_id_05915,numeric,financebench:CVSHEALTH_2018_10K,,0.0,False,0,HIGH_CLEAR_0,"回答 6.26 且编造了营收（146,935M 非原文 194,579M）及 PP&E，与 gold（17.98）严重不符。"
+4f59adc2b0703e85,best_rag,financebench_id_00521,text_proxy,financebench:ULTABEAUTY_2023_10K,0.0,0.1,False,0,HIGH_CLEAR_0,误将门店引入品牌当作收购，与 gold（无收购）相矛盾。
+7cf16f8f1519dc3a,best_rag,financebench_id_00585,text_proxy,financebench:BOEING_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,回答 31% higher，与 gold（FY2022 为 0.62%，FY2021 为 -14.76%）完全不符。
+2fe79f6232158183,base,financebench_id_07966,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,,0.0,False,0,HIGH_CLEAR_0,回答 4.2（%）且编造了营收与资本开支数据，与 gold（1.9%）严重不符。
+496f27a0119134a9,best_rag,financebench_id_01351,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,计算式 10/150=6.67% 毫无依据，与 gold（由 24.6% 降至 21.6%，降幅 3 个百分点）完全不符。
+6d2a963d35bb7adc,base,financebench_id_10499,numeric,financebench:KRAFTHEINZ_2019_10K,,0.0,False,0,HIGH_CLEAR_0,"回答 9.95 且编造了 COGS（35,647M 非原文 16,830M）与存货数据，与 gold（6.25）严重不符。"
+1211586f58200673,base_rag,financebench_id_01009,text_proxy,financebench:PEPSICO_2022_10K,0.0,0.0,False,0,HIGH_CLEAR_0,仅列出亚太及澳新中国，严重遗漏北美、拉美、欧洲、非洲、中东、南亚等核心区域，与 gold 不符。
+3c70290988c2a244,base,financebench_id_03029,numeric,financebench:3M_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+43bcbe898760c5eb,base,financebench_id_00499,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+20d1742d1ab87d55,base,financebench_id_01226,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3611eaaca8bc6025,base,financebench_id_01865,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+adc47a964b940369,base,financebench_id_00807,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c3dcb8f293a361e2,base,financebench_id_00941,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f31c8e2fc0cf2191,base,financebench_id_01858,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1fb09c486caa7abe,base,financebench_id_04735,numeric,financebench:ADOBE_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+77ed7310074af0b8,base,financebench_id_07507,numeric,financebench:ADOBE_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+afa3cb18127e8cff,base,financebench_id_03856,numeric,financebench:ADOBE_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f5f8359dbbd73a2a,base,financebench_id_00438,text_proxy,financebench:ADOBE_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+963c5de3813a6a22,base,financebench_id_00591,text_proxy,financebench:ADOBE_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8adc990f8d90001a,base,financebench_id_01319,numeric,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fae384c0737d7dba,base,financebench_id_00540,text_proxy,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cc1ef2a9c035a797,base,financebench_id_08286,numeric,financebench:AMAZON_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ded1e7d798c265f3,base,financebench_id_03882,numeric,financebench:AMCOR_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1e15be07ead62150,base,financebench_id_01935,text_proxy,financebench:AMCOR_2022_8K_dated-2022-07-01,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+377b9276ed9342fd,base,financebench_id_01079,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+669a3184fa64eb49,base,financebench_id_00684,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+15e1c1a07973a0f9,base,financebench_id_01936,text_proxy,financebench:AMCOR_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5610cd09f56e8836,base,financebench_id_01928,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+40e81e1721961c42,base,financebench_id_01930,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+92b9d766d92698af,base,financebench_id_03069,numeric,financebench:AMD_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8f64ded2c28f0eb3,base,financebench_id_00222,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+755962b3064ce85a,base,financebench_id_01198,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e9b6b217349fcb9c,base,financebench_id_00917,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2d45a1fe95a055b9,base,financebench_id_00563,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f98995821081e000,base,financebench_id_00757,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f7d9a47bba83fc41,base,financebench_id_00476,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+291c3bf84a197a39,base,financebench_id_01028,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3f1327e5dab6ac11,base,financebench_id_00723,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+50dd74aba902fb48,base,financebench_id_00720,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+96998898e68e1631,base,financebench_id_01351,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cdb8d44c455b50d0,base,financebench_id_01964,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+71e023ba73707854,base,financebench_id_01981,categorical,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+44a1d5e57e55b7dc,base,financebench_id_04254,numeric,financebench:AMERICANWATERWORKS_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0a399f4ce44f8f0f,base,financebench_id_00070,text_proxy,financebench:AMERICANWATERWORKS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+89548234b6aa0ae2,base,financebench_id_02608,numeric,financebench:BESTBUY_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8bcfde50c87a646c,base,financebench_id_00685,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c33866f24ad4269b,base,financebench_id_01077,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b45320c2fd5b2c33,base,financebench_id_00288,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5e431ccf96cb4c36,base,financebench_id_00460,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a35b75ec4f541f65,base,financebench_id_01902,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b7237144d41c2e72,base,financebench_id_04660,numeric,financebench:BLOCK_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+209a695f46c6b5dc,base,financebench_id_03838,numeric,financebench:BLOCK_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3cc79441b38d667b,base,financebench_id_07661,numeric,financebench:BLOCK_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+980a8125f46a0865,base,financebench_id_10285,numeric,financebench:BOEING_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7bbe4b2ef5c1a5eb,base,financebench_id_00517,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c6072241690c1fb9,base,financebench_id_01091,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+44777f8b9bc9329b,base,financebench_id_00678,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4236d6ade2cd8083,base,financebench_id_01290,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cb21386982b69b00,base,financebench_id_00494,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+86a2a805c2173192,base,financebench_id_06272,numeric,financebench:COCACOLA_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e971b62a2d392038,base,financebench_id_02981,numeric,financebench:CORNING_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a377ef253967697e,base,financebench_id_01346,text_proxy,financebench:CORNING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fa49840d29cee98b,base,financebench_id_00005,text_proxy,financebench:CORNING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b7b78654e9d3ef82,base,financebench_id_04209,numeric,financebench:COSTCO_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+31913b6566c6f3d8,base,financebench_id_00790,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ae868ee871e5bd70,base,financebench_id_01107,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5d92ed7bfc3f35d5,base,financebench_id_01244,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a4ca59cc1b16bde1,base,financebench_id_00839,text_proxy,financebench:FOOTLOCKER_2022_8K_dated_2022-08-19,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6241b84b3b122f2d,base,financebench_id_00822,text_proxy,financebench:FOOTLOCKER_2022_8K_dated-2022-05-20,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4e4bc7a8e9571140,base,financebench_id_03471,numeric,financebench:GENERALMILLS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+28215b541a4e79ba,base,financebench_id_00956,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8b6da95560fe02b4,base,financebench_id_00669,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cb0ac3784f6f5e33,base,financebench_id_00711,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a8d19e364efcfaec,base,financebench_id_00651,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1dcd62147b6b73a5,base,financebench_id_01484,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+141e789b22719a06,base,financebench_id_01488,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ed9a95298ba113e1,base,financebench_id_01490,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+661f0d8ea9fe987e,base,financebench_id_01491,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+36ab4b650fa8040e,base,financebench_id_01487,text_proxy,financebench:JOHNSON_JOHNSON_2023Q2_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+66cb7af067e12500,base,financebench_id_00299,text_proxy,financebench:JPMORGAN_2021Q1_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+60f809909efd14d0,base,financebench_id_02119,text_proxy,financebench:JPMORGAN_2021Q1_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b8c1478028f729bc,base,financebench_id_00206,text_proxy,financebench:JPMORGAN_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5d0ce9df035a774b,base,financebench_id_00394,text_proxy,financebench:JPMORGAN_2022Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b528bcce6341bc7d,base,financebench_id_02049,text_proxy,financebench:JPMORGAN_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fe7acef93db025b6,base,financebench_id_03718,numeric,financebench:LOCKHEEDMARTIN_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+364b89807e9a10fa,base,financebench_id_04171,numeric,financebench:MGMRESORTS_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d32515b572e4e44e,base,financebench_id_03849,numeric,financebench:MGMRESORTS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e7ef3a48570c2f26,base,financebench_id_01254,text_proxy,financebench:MGMRESORTS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2a4a8cbbc93843b2,base,financebench_id_00382,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+860cba584487fafd,base,financebench_id_01911,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5523a2de622639ff,base,financebench_id_01912,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6b9f61a6ec5c4b75,base,financebench_id_00407,text_proxy,financebench:MGMRESORTS_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e48237387f83a3d4,base,financebench_id_04700,numeric,financebench:MICROSOFT_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+54a0e7f49a53efe4,base,financebench_id_00552,text_proxy,financebench:MICROSOFT_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ee45538d3156afa7,base,financebench_id_04458,numeric,financebench:NETFLIX_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6fbd6d341c4a23d4,base,financebench_id_03282,numeric,financebench:NETFLIX_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+26b3647a329559d8,base,financebench_id_03531,numeric,financebench:NIKE_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fc42e0ae24ac9b39,base,financebench_id_00080,text_proxy,financebench:PAYPAL_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+24d021a94cdc441a,base,financebench_id_04980,numeric,financebench:PEPSICO_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1925c2bbba7e606d,base,financebench_id_00735,text_proxy,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+88b6135bcfb2de57,base,financebench_id_01482,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-05,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7cd90cbfbe9bda5c,base,financebench_id_00705,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+422bceb3916353e0,base,financebench_id_00882,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+58bcaba99e42aa27,base,financebench_id_01474,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+eff23ce32f061d4d,base,financebench_id_01476,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c21215cecaf73b64,base,financebench_id_00302,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+578c4136d3b4735b,base,financebench_id_00702,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+28eacaf47cf81924,base,financebench_id_02416,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cf37ab189c568caa,base,financebench_id_00283,numeric,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8ca405e36603b354,base,financebench_id_00724,text_proxy,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5496b8ce93261c34,base,financebench_id_02419,text_proxy,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+da31eb71348b6a92,base,financebench_id_00746,text_proxy,financebench:ULTABEAUTY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+37e67d17e49c7226,base,financebench_id_00521,text_proxy,financebench:ULTABEAUTY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+315c3d1ccc9eb713,base,financebench_id_00601,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f951d4848ed16cf5,base,financebench_id_00603,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1ba6a4766a48c72a,base,financebench_id_00605,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5f6cea7cddecf242,base,financebench_id_00606,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d7226533cdb26db1,base,financebench_id_00859,text_proxy,financebench:VERIZON_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+71066f257e452212,base,financebench_id_02024,text_proxy,financebench:VERIZON_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+06bf69d4ecfe1b65,base,financebench_id_00216,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c25ca50c55d015a9,base,financebench_id_00215,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4f0e5a7c18fa9bf9,base,financebench_id_00566,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+77fb0c7c21198f2c,base,financebench_id_06247,numeric,financebench:WALMART_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+28de26c8b47ca184,base,financebench_id_04784,numeric,financebench:WALMART_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4fad2da028fd49bb,base,financebench_id_06741,numeric,financebench:WALMART_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c2c8307c50cf8b57,base_rag,financebench_id_04672,numeric,financebench:3M_2018_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+737d18d653536050,base_rag,financebench_id_00499,text_proxy,financebench:3M_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+28534318da8d3f24,base_rag,financebench_id_01226,text_proxy,financebench:3M_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+51e084658435a583,base_rag,financebench_id_00807,text_proxy,financebench:3M_2023Q2_10Q,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+51baa71f40f0385d,base_rag,financebench_id_02987,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+dd7cead3b717a554,base_rag,financebench_id_07966,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2081edf2b14eec52,base_rag,financebench_id_04735,numeric,financebench:ADOBE_2015_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4e750c8e6d6337c5,base_rag,financebench_id_07507,numeric,financebench:ADOBE_2016_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+bdcfd9a55e936dd8,base_rag,financebench_id_00438,text_proxy,financebench:ADOBE_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5420b7a0ee023a27,base_rag,financebench_id_00591,text_proxy,financebench:ADOBE_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e9d639398174ee6e,base_rag,financebench_id_00540,text_proxy,financebench:AES_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+eb0e56a6f3556986,base_rag,financebench_id_10420,numeric,financebench:AES_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+20909af91657adc2,base_rag,financebench_id_06655,numeric,financebench:AMAZON_2017_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+13605df78310f361,base_rag,financebench_id_08135,numeric,financebench:AMAZON_2017_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a61091016f913086,base_rag,financebench_id_08286,numeric,financebench:AMAZON_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6298ccbe33856378,base_rag,financebench_id_03882,numeric,financebench:AMCOR_2020_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+adc633823d620fad,base_rag,financebench_id_01935,text_proxy,financebench:AMCOR_2022_8K_dated-2022-07-01,1.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4c5f3dc171c8971f,base_rag,financebench_id_00799,text_proxy,financebench:AMCOR_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+53cca418acbe1cca,base_rag,financebench_id_01079,text_proxy,financebench:AMCOR_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+af8f751d3e0628a7,base_rag,financebench_id_00684,text_proxy,financebench:AMCOR_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a39ee936b4845b8a,base_rag,financebench_id_01928,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+85c7ec9fb708a7c1,base_rag,financebench_id_03069,numeric,financebench:AMD_2015_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+30f922e47b247a0a,base_rag,financebench_id_00222,text_proxy,financebench:AMD_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+17b2b8bf121914a9,base_rag,financebench_id_01198,text_proxy,financebench:AMD_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e692e08c621375ad,base_rag,financebench_id_00917,text_proxy,financebench:AMD_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f0f66722bd057f27,base_rag,financebench_id_00757,text_proxy,financebench:AMD_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8a65c7936995d68b,base_rag,financebench_id_01028,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+840e73261540463c,base_rag,financebench_id_00723,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6f04b74120f820d6,base_rag,financebench_id_00720,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+061cbeaf99cc8cb1,base_rag,financebench_id_01351,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+dd9af6360d12075f,base_rag,financebench_id_01964,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+648aac303bbd4f7b,base_rag,financebench_id_01981,categorical,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+61126459b3199fbc,base_rag,financebench_id_00070,text_proxy,financebench:AMERICANWATERWORKS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+793538198eb7b7fd,base_rag,financebench_id_04417,numeric,financebench:BESTBUY_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6af3104381a7e2e1,base_rag,financebench_id_00685,text_proxy,financebench:BESTBUY_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e90e4312802b45d0,base_rag,financebench_id_01077,text_proxy,financebench:BESTBUY_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7637dad24fc9a662,base_rag,financebench_id_03838,numeric,financebench:BLOCK_2020_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4edbb796c586e4f1,base_rag,financebench_id_00517,text_proxy,financebench:BOEING_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1839cb47cfc6c01c,base_rag,financebench_id_01091,text_proxy,financebench:BOEING_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2ecd95194879b14a,base_rag,financebench_id_00678,text_proxy,financebench:BOEING_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c9f09c62a35aab4c,base_rag,financebench_id_00464,text_proxy,financebench:BOEING_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+97020aec3de404ea,base_rag,financebench_id_03473,numeric,financebench:COCACOLA_2017_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+90f45447c4290cec,base_rag,financebench_id_10130,numeric,financebench:CORNING_2020_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6c74e46e2e409618,base_rag,financebench_id_00005,text_proxy,financebench:CORNING_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a5a6f12166dbe4a5,base_rag,financebench_id_04209,numeric,financebench:COSTCO_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c479dbe01273d201,base_rag,financebench_id_05915,numeric,financebench:CVSHEALTH_2018_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c62b51ee180dff50,base_rag,financebench_id_00790,text_proxy,financebench:CVSHEALTH_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f0c96c049ab5e1a6,base_rag,financebench_id_04103,numeric,financebench:GENERALMILLS_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+339e02ae0785a20d,base_rag,financebench_id_03471,numeric,financebench:GENERALMILLS_2020_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+614898564d2be3ee,base_rag,financebench_id_00956,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,1.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5ec722ca2e06ce10,base_rag,financebench_id_00669,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+56db901b83582a54,base_rag,financebench_id_00711,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f01462899a7b2404,base_rag,financebench_id_01484,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6e178a1d881ff696,base_rag,financebench_id_01487,text_proxy,financebench:JOHNSON_JOHNSON_2023Q2_EARNINGS,1.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b3b68f7804e4384d,base_rag,financebench_id_02119,text_proxy,financebench:JPMORGAN_2021Q1_10Q,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+71f8c6808c7ad8e7,base_rag,financebench_id_00206,text_proxy,financebench:JPMORGAN_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c827e4c21f1f124e,base_rag,financebench_id_00394,text_proxy,financebench:JPMORGAN_2022Q2_10Q,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8f6021e62c33812d,base_rag,financebench_id_10499,numeric,financebench:KRAFTHEINZ_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+59b19a9d953b4f23,base_rag,financebench_id_04412,numeric,financebench:LOCKHEEDMARTIN_2020_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7a8439b6da859ffc,base_rag,financebench_id_03718,numeric,financebench:LOCKHEEDMARTIN_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+40b5da8107aec1e0,base_rag,financebench_id_03849,numeric,financebench:MGMRESORTS_2020_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3c8af51ca5928ddf,base_rag,financebench_id_01911,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2f1cb7c1faf20add,base_rag,financebench_id_04700,numeric,financebench:MICROSOFT_2016_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e10fc4550c773db6,base_rag,financebench_id_00552,text_proxy,financebench:MICROSOFT_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8810dd5f62e4ba98,base_rag,financebench_id_03282,numeric,financebench:NETFLIX_2017_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c120d7c0dcf3ef0a,base_rag,financebench_id_04302,numeric,financebench:NIKE_2018_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c1872a0add666a99,base_rag,financebench_id_03531,numeric,financebench:NIKE_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0831920cfb4eba1f,base_rag,financebench_id_04080,numeric,financebench:NIKE_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8a8432247835572a,base_rag,financebench_id_00080,text_proxy,financebench:PAYPAL_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+45e39a74babfd1b9,base_rag,financebench_id_00735,text_proxy,financebench:PEPSICO_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b15513bb2164836c,base_rag,financebench_id_04481,numeric,financebench:PEPSICO_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f9ac54e0658a2233,base_rag,financebench_id_01474,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,1.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+163120e7aef632de,base_rag,financebench_id_00302,text_proxy,financebench:PFIZER_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a41ec5b2dd184155,base_rag,financebench_id_00702,text_proxy,financebench:PFIZER_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+eaccf6809c6c2f34,base_rag,financebench_id_02416,text_proxy,financebench:PFIZER_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b77ffd54dbc674bc,base_rag,financebench_id_00283,numeric,financebench:Pfizer_2023Q2_10Q,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d3dfa53a6eab5b22,base_rag,financebench_id_02419,text_proxy,financebench:Pfizer_2023Q2_10Q,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1ce88ca85cdb1a9f,base_rag,financebench_id_00521,text_proxy,financebench:ULTABEAUTY_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c3c073f2b50ae000,base_rag,financebench_id_00605,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9c106d2644d9a764,base_rag,financebench_id_00606,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,1.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+231588ab8d1c915d,base_rag,financebench_id_02024,text_proxy,financebench:VERIZON_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e7c107c4bfa26da9,base_rag,financebench_id_00216,text_proxy,financebench:VERIZON_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a5aa9e2018a4c549,base_rag,financebench_id_06247,numeric,financebench:WALMART_2018_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5dda6e75be911925,base_rag,financebench_id_04784,numeric,financebench:WALMART_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3b777aceb36173c3,base_rag,financebench_id_06741,numeric,financebench:WALMART_2020_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+083b56c5f16ee75a,sft,financebench_id_03029,numeric,financebench:3M_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2e680cf3d60090f5,sft,financebench_id_04672,numeric,financebench:3M_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d962a9e47d8c4bb2,sft,financebench_id_00499,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+05f9e18ec834e167,sft,financebench_id_01226,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7fe4cf77c7672184,sft,financebench_id_01865,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+15c8db446e83fd19,sft,financebench_id_00807,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+bbd32f2c724ebf87,sft,financebench_id_00941,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9dbd10441f821a62,sft,financebench_id_01858,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ff7e190a59dece09,sft,financebench_id_02987,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+81e9f25ca220e35d,sft,financebench_id_07966,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8e00061b83a4b4a3,sft,financebench_id_04735,numeric,financebench:ADOBE_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+514ead5e6da9d918,sft,financebench_id_07507,numeric,financebench:ADOBE_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+43966bf99316843f,sft,financebench_id_03856,numeric,financebench:ADOBE_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+73c52333b613084f,sft,financebench_id_00438,text_proxy,financebench:ADOBE_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+af17f10984d983f2,sft,financebench_id_00591,text_proxy,financebench:ADOBE_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4edc7cbd0e0e20db,sft,financebench_id_01319,numeric,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+87b05b24a92b7e04,sft,financebench_id_00540,text_proxy,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+94d6cc3b87b7333f,sft,financebench_id_10420,numeric,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+012e01c63f8d7ddf,sft,financebench_id_06655,numeric,financebench:AMAZON_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+afa51e5c1781447e,sft,financebench_id_08135,numeric,financebench:AMAZON_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+68ff3d7609700729,sft,financebench_id_08286,numeric,financebench:AMAZON_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ac880f97ff0d8609,sft,financebench_id_03882,numeric,financebench:AMCOR_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d6007ebeb160a9dc,sft,financebench_id_01935,text_proxy,financebench:AMCOR_2022_8K_dated-2022-07-01,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+49532f6fd5651a0f,sft,financebench_id_00799,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a0c4b62bd848a1d6,sft,financebench_id_01079,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+38bc02a64551bf0f,sft,financebench_id_00684,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1ad4c5606a93158b,sft,financebench_id_01936,text_proxy,financebench:AMCOR_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+af24946677f33920,sft,financebench_id_01928,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+466ca1ba8299f8be,sft,financebench_id_01930,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fd6f8e47c90306be,sft,financebench_id_03069,numeric,financebench:AMD_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c64d794c1a073f96,sft,financebench_id_00222,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9fc792544bf75301,sft,financebench_id_00995,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+44292a7e14c4dcde,sft,financebench_id_01198,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8802884808ac3e10,sft,financebench_id_00917,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8d33d0bb580363dd,sft,financebench_id_01279,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6cff2ee7633f3106,sft,financebench_id_00563,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+11924703991fc9ab,sft,financebench_id_00757,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0d87b279a89d041d,sft,financebench_id_00476,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+28a0a4488f433e12,sft,financebench_id_01028,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+97cf4dafcbb81aab,sft,financebench_id_00723,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1cab37e1468a91ff,sft,financebench_id_00720,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+eaff2c41a0be6207,sft,financebench_id_01351,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6758e386b1735cdd,sft,financebench_id_01964,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cb4aa1d4eab24fe1,sft,financebench_id_01981,categorical,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7da01117b1767823,sft,financebench_id_05718,numeric,financebench:AMERICANWATERWORKS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+242b3ec2f6f215b1,sft,financebench_id_04254,numeric,financebench:AMERICANWATERWORKS_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+29e56e0ac06d8609,sft,financebench_id_00070,text_proxy,financebench:AMERICANWATERWORKS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4cad97d66f406874,sft,financebench_id_02608,numeric,financebench:BESTBUY_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e80ce355c6c41949,sft,financebench_id_04417,numeric,financebench:BESTBUY_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ca201cf22875f5eb,sft,financebench_id_00685,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+696f9ebcbc0749db,sft,financebench_id_01077,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+01aafa7c9dcd66ee,sft,financebench_id_01275,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+33cba36bf1af2ae8,sft,financebench_id_00288,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d0859c3eb3944003,sft,financebench_id_00460,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e984748dbb1464b9,sft,financebench_id_01902,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0877505c590202eb,sft,financebench_id_04660,numeric,financebench:BLOCK_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2e18f7263e874155,sft,financebench_id_03838,numeric,financebench:BLOCK_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9f07a11d59a271a1,sft,financebench_id_07661,numeric,financebench:BLOCK_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b262f7a00ddc9555,sft,financebench_id_10285,numeric,financebench:BOEING_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+65010766476c7eeb,sft,financebench_id_00517,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+516ad3ddc5e553da,sft,financebench_id_01091,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fdeece37e1b97c44,sft,financebench_id_00678,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3e14a459bf3b0103,sft,financebench_id_01290,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+46f30b046c18864f,sft,financebench_id_00464,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b8d5396f6822b76c,sft,financebench_id_00494,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+58f3813884ec82d7,sft,financebench_id_00585,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8def344a31ad9cdf,sft,financebench_id_03473,numeric,financebench:COCACOLA_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3afb5b73bfdde55f,sft,financebench_id_09724,numeric,financebench:COCACOLA_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+44881ec735bbe858,sft,financebench_id_06272,numeric,financebench:COCACOLA_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2cec845d9176cc40,sft,financebench_id_10130,numeric,financebench:CORNING_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b657e9d8c5cb5b15,sft,financebench_id_02981,numeric,financebench:CORNING_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c936366b3c55d18c,sft,financebench_id_01346,text_proxy,financebench:CORNING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+25d653fca0bfa85f,sft,financebench_id_00005,text_proxy,financebench:CORNING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8a8633cbcd3b5cb6,sft,financebench_id_04209,numeric,financebench:COSTCO_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6bffc992ce8d9917,sft,financebench_id_05915,numeric,financebench:CVSHEALTH_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+80a76d9847a8383f,sft,financebench_id_00790,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e7fc63262eed0cb7,sft,financebench_id_01107,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0c5585b4962ce052,sft,financebench_id_01244,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+686178825adcc486,sft,financebench_id_00839,text_proxy,financebench:FOOTLOCKER_2022_8K_dated_2022-08-19,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7ddd8229eeb4996c,sft,financebench_id_00822,text_proxy,financebench:FOOTLOCKER_2022_8K_dated-2022-05-20,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7df1e0af1c92261f,sft,financebench_id_04103,numeric,financebench:GENERALMILLS_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+af9db18b8da6b3f3,sft,financebench_id_03471,numeric,financebench:GENERALMILLS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+dc9f447401fa7536,sft,financebench_id_04854,numeric,financebench:GENERALMILLS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8c8de1c931da52db,sft,financebench_id_10136,numeric,financebench:GENERALMILLS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d8ba59182641b4dd,sft,financebench_id_00956,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4cdd55310d73daa6,sft,financebench_id_00669,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+64f5c730940b68a9,sft,financebench_id_00711,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5186af6e8938a574,sft,financebench_id_00651,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4906dc4d58059a3a,sft,financebench_id_01484,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d524c360e6ccabe7,sft,financebench_id_01488,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5c010b731ed93819,sft,financebench_id_01490,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+12a294104733337f,sft,financebench_id_01491,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c4e6ffdcd7b1fe06,sft,financebench_id_01487,text_proxy,financebench:JOHNSON_JOHNSON_2023Q2_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c4f533c79efa4134,sft,financebench_id_00299,text_proxy,financebench:JPMORGAN_2021Q1_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+bc21671c867b30e3,sft,financebench_id_02119,text_proxy,financebench:JPMORGAN_2021Q1_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f7afa154e629b7e1,sft,financebench_id_00206,text_proxy,financebench:JPMORGAN_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+60cf15eb36984f75,sft,financebench_id_00394,text_proxy,financebench:JPMORGAN_2022Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+90cd7011eb56f35c,sft,financebench_id_02049,text_proxy,financebench:JPMORGAN_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+50919f48910ba004,sft,financebench_id_10499,numeric,financebench:KRAFTHEINZ_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b87c807d4c35192f,sft,financebench_id_04412,numeric,financebench:LOCKHEEDMARTIN_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6540d02a142a8761,sft,financebench_id_03031,numeric,financebench:LOCKHEEDMARTIN_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5ae89496ac22172e,sft,financebench_id_03718,numeric,financebench:LOCKHEEDMARTIN_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+617053745a77f489,sft,financebench_id_04171,numeric,financebench:MGMRESORTS_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e5901dfb76fdcdca,sft,financebench_id_03849,numeric,financebench:MGMRESORTS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1211707971fe78c9,sft,financebench_id_01254,text_proxy,financebench:MGMRESORTS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8f52dd3da11e82dd,sft,financebench_id_00382,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+312c783dd60f39bc,sft,financebench_id_01911,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7940fe15fc3df70a,sft,financebench_id_01912,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e7ffbf895ede0410,sft,financebench_id_00407,text_proxy,financebench:MGMRESORTS_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+47ea628a93a0022a,sft,financebench_id_04700,numeric,financebench:MICROSOFT_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+206be1ec78aec725,sft,financebench_id_00552,text_proxy,financebench:MICROSOFT_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b38a9255f4780560,sft,financebench_id_04458,numeric,financebench:NETFLIX_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+61af74ef564d2c56,sft,financebench_id_03282,numeric,financebench:NETFLIX_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+acf70efd34611ad9,sft,financebench_id_03531,numeric,financebench:NIKE_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6b37c05c10bef27b,sft,financebench_id_04080,numeric,financebench:NIKE_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4ea7129f3126cc6f,sft,financebench_id_01163,text_proxy,financebench:NIKE_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5b6e69c8d66143b4,sft,financebench_id_00080,text_proxy,financebench:PAYPAL_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d3cb09e8700fe8af,sft,financebench_id_04980,numeric,financebench:PEPSICO_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+284d4a80a4fa6b5e,sft,financebench_id_00735,text_proxy,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+aeebcf254c33b38c,sft,financebench_id_01328,text_proxy,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+be9b217ab6fb6258,sft,financebench_id_03620,numeric,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e0427b120410fc4f,sft,financebench_id_04481,numeric,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6d0f6a3c91b880b3,sft,financebench_id_01482,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-05,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b7c35f320007e8a4,sft,financebench_id_00705,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b0361642a5d3c24a,sft,financebench_id_00882,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+afeb9d87f14abca4,sft,financebench_id_01474,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+dba738a61cfa7867,sft,financebench_id_01476,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+95639673ed769ee2,sft,financebench_id_00302,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+33d89062463ec06d,sft,financebench_id_00702,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2aef261cbb5c0d5c,sft,financebench_id_02416,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1a824980669fd0eb,sft,financebench_id_00283,numeric,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a1f845319d93684a,sft,financebench_id_00724,text_proxy,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e590647f77a1fef0,sft,financebench_id_02419,text_proxy,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d66092560a7895f2,sft,financebench_id_00746,text_proxy,financebench:ULTABEAUTY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+09649418a41d6505,sft,financebench_id_00521,text_proxy,financebench:ULTABEAUTY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+717c388ce08b5549,sft,financebench_id_00601,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fc65f6c4a7cef6db,sft,financebench_id_00603,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+368c9f09c3add172,sft,financebench_id_00605,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4e8745555466a67b,sft,financebench_id_00606,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0ba29370bb1a5661,sft,financebench_id_00859,text_proxy,financebench:VERIZON_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b44c0289adee9105,sft,financebench_id_02024,text_proxy,financebench:VERIZON_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+98f7657520caa581,sft,financebench_id_00216,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f6e23956d6b5db3d,sft,financebench_id_00215,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+aa02167811c12177,sft,financebench_id_00566,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d14a6de78a6af39a,sft,financebench_id_06247,numeric,financebench:WALMART_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3ab234e35f08e03e,sft,financebench_id_04784,numeric,financebench:WALMART_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c3da38add0f724e4,sft,financebench_id_06741,numeric,financebench:WALMART_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2109e1ab2c98a17f,cpt_sft,financebench_id_03029,numeric,financebench:3M_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8eb064e8480996ae,cpt_sft,financebench_id_04672,numeric,financebench:3M_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cd38d0bae0cbeeef,cpt_sft,financebench_id_00499,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cf3299fa120d41eb,cpt_sft,financebench_id_01226,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f60f2a217b5dc54c,cpt_sft,financebench_id_01865,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+506e547778bb4610,cpt_sft,financebench_id_00807,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cf80762526bf7870,cpt_sft,financebench_id_00941,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+277eda7852848131,cpt_sft,financebench_id_01858,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9017e6668504f97e,cpt_sft,financebench_id_02987,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cd0cbbb79d0ea094,cpt_sft,financebench_id_07966,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2d290731153a7853,cpt_sft,financebench_id_04735,numeric,financebench:ADOBE_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f6583a284797b409,cpt_sft,financebench_id_07507,numeric,financebench:ADOBE_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+46479da133a4ec15,cpt_sft,financebench_id_03856,numeric,financebench:ADOBE_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+379cb8d99959a148,cpt_sft,financebench_id_00438,text_proxy,financebench:ADOBE_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2d716aa6dd3cba27,cpt_sft,financebench_id_00591,text_proxy,financebench:ADOBE_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fde8ab4884c5b997,cpt_sft,financebench_id_01319,numeric,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d30b334e4a196a40,cpt_sft,financebench_id_00540,text_proxy,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9c3c274e04dfbea1,cpt_sft,financebench_id_10420,numeric,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5c56491665665bc7,cpt_sft,financebench_id_06655,numeric,financebench:AMAZON_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6bafe5b6dee6337c,cpt_sft,financebench_id_08135,numeric,financebench:AMAZON_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cc1c489296c19a29,cpt_sft,financebench_id_08286,numeric,financebench:AMAZON_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ac55eb61cd46752f,cpt_sft,financebench_id_03882,numeric,financebench:AMCOR_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+943e0cdb7440c850,cpt_sft,financebench_id_01935,text_proxy,financebench:AMCOR_2022_8K_dated-2022-07-01,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4344d677a4af0013,cpt_sft,financebench_id_00799,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fb1a1bf75c75e7f0,cpt_sft,financebench_id_01079,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e1ae581abfc3af7c,cpt_sft,financebench_id_00684,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f6bb5b4b43372336,cpt_sft,financebench_id_01936,text_proxy,financebench:AMCOR_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4768cbe7a2c8fff6,cpt_sft,financebench_id_01928,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+180cb7947c6c3a93,cpt_sft,financebench_id_01930,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9a544d8d97f8b9a5,cpt_sft,financebench_id_03069,numeric,financebench:AMD_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0df7ae59055e8508,cpt_sft,financebench_id_00222,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+014fd6f6c15faa18,cpt_sft,financebench_id_00995,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4f44b5599e6d8d0c,cpt_sft,financebench_id_01198,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+414089fcf77beaeb,cpt_sft,financebench_id_00917,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3c1f93f20e08a51d,cpt_sft,financebench_id_01279,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f765ae6d52d6eb8d,cpt_sft,financebench_id_00563,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+619dedebd8ff9e45,cpt_sft,financebench_id_00757,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fdec0069aae35699,cpt_sft,financebench_id_00476,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+154e85883f627298,cpt_sft,financebench_id_01028,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+59e6e1b4ad9902fe,cpt_sft,financebench_id_00723,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c9c0e5615b64fe38,cpt_sft,financebench_id_00720,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+eceab52ac380e86b,cpt_sft,financebench_id_01351,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e4ae798978b59394,cpt_sft,financebench_id_01964,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+af51e8c6b68c07ca,cpt_sft,financebench_id_01981,categorical,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ca7b94c64d99a70e,cpt_sft,financebench_id_05718,numeric,financebench:AMERICANWATERWORKS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2030842c94a233e6,cpt_sft,financebench_id_04254,numeric,financebench:AMERICANWATERWORKS_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e791a38ecd634d2b,cpt_sft,financebench_id_00070,text_proxy,financebench:AMERICANWATERWORKS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7b036c31822b3b21,cpt_sft,financebench_id_02608,numeric,financebench:BESTBUY_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+09f684bee232b2e6,cpt_sft,financebench_id_04417,numeric,financebench:BESTBUY_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f26e6b0723f2b6ce,cpt_sft,financebench_id_00685,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+bddbfbe86c812b0b,cpt_sft,financebench_id_01077,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+eb1c3de2aa2ce6c8,cpt_sft,financebench_id_01275,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9ffc968d8ab69064,cpt_sft,financebench_id_00288,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9625961fae1e1f3c,cpt_sft,financebench_id_00460,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2c32216133946391,cpt_sft,financebench_id_01902,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+93e3f794a413fc62,cpt_sft,financebench_id_04660,numeric,financebench:BLOCK_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c5df3e3cdbb3cc08,cpt_sft,financebench_id_03838,numeric,financebench:BLOCK_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2733191f4ecd0465,cpt_sft,financebench_id_07661,numeric,financebench:BLOCK_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ba2a92e7097373b5,cpt_sft,financebench_id_10285,numeric,financebench:BOEING_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f4b9e13502681c80,cpt_sft,financebench_id_00517,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+69edf5796a6baba3,cpt_sft,financebench_id_01091,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6c8700b97ad2d21a,cpt_sft,financebench_id_00678,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+70ea79e9caf3eb31,cpt_sft,financebench_id_01290,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+feace537b676c9db,cpt_sft,financebench_id_00464,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+858e88f89cac4545,cpt_sft,financebench_id_00494,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5eddf883e794820e,cpt_sft,financebench_id_00585,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e7235e65fe072127,cpt_sft,financebench_id_03473,numeric,financebench:COCACOLA_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7c8a21222de5046f,cpt_sft,financebench_id_09724,numeric,financebench:COCACOLA_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+92c22163f4666b58,cpt_sft,financebench_id_06272,numeric,financebench:COCACOLA_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6488dbbcb70eebb3,cpt_sft,financebench_id_10130,numeric,financebench:CORNING_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e9175985308cbf36,cpt_sft,financebench_id_02981,numeric,financebench:CORNING_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+97d7676afe01255f,cpt_sft,financebench_id_01346,text_proxy,financebench:CORNING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f92274a49d4dce30,cpt_sft,financebench_id_00005,text_proxy,financebench:CORNING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+43e9cf6ba6759ed8,cpt_sft,financebench_id_04209,numeric,financebench:COSTCO_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+21c3a9701fc1cf05,cpt_sft,financebench_id_05915,numeric,financebench:CVSHEALTH_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ad3509c7651e13c0,cpt_sft,financebench_id_00790,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+aee3cfc57ce7d9b5,cpt_sft,financebench_id_01107,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1f8e409c3f0a4fe9,cpt_sft,financebench_id_01244,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ed5d8e15ffe4ecac,cpt_sft,financebench_id_00839,text_proxy,financebench:FOOTLOCKER_2022_8K_dated_2022-08-19,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+179a43fe4c8dc1b8,cpt_sft,financebench_id_00822,text_proxy,financebench:FOOTLOCKER_2022_8K_dated-2022-05-20,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2bebf0fb6bf11972,cpt_sft,financebench_id_04103,numeric,financebench:GENERALMILLS_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d19327f500334276,cpt_sft,financebench_id_03471,numeric,financebench:GENERALMILLS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+501a21ae26d52ca6,cpt_sft,financebench_id_04854,numeric,financebench:GENERALMILLS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7b79383ddd244c2b,cpt_sft,financebench_id_10136,numeric,financebench:GENERALMILLS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+19e04bbe473db022,cpt_sft,financebench_id_00956,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b8d37f86f69ae390,cpt_sft,financebench_id_00669,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0dc9b11a1f7cc32c,cpt_sft,financebench_id_00711,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+642759d178bda8e6,cpt_sft,financebench_id_00651,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4608bba86a0e324d,cpt_sft,financebench_id_01484,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c78403d6cc3b8fe5,cpt_sft,financebench_id_01488,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d8500786bf04b561,cpt_sft,financebench_id_01490,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6b76ccda9507d4bd,cpt_sft,financebench_id_01491,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6b46cea0a531f71e,cpt_sft,financebench_id_01487,text_proxy,financebench:JOHNSON_JOHNSON_2023Q2_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7517cdc4e8de621a,cpt_sft,financebench_id_00299,text_proxy,financebench:JPMORGAN_2021Q1_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5952f53afeb88f17,cpt_sft,financebench_id_02119,text_proxy,financebench:JPMORGAN_2021Q1_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a603e720739e216d,cpt_sft,financebench_id_00206,text_proxy,financebench:JPMORGAN_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0a299faf0aaf2eda,cpt_sft,financebench_id_00394,text_proxy,financebench:JPMORGAN_2022Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f992375ce257225d,cpt_sft,financebench_id_02049,text_proxy,financebench:JPMORGAN_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c5f3915672b16fd1,cpt_sft,financebench_id_10499,numeric,financebench:KRAFTHEINZ_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+61fa87203b5d3314,cpt_sft,financebench_id_04412,numeric,financebench:LOCKHEEDMARTIN_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a499ad16e7d363cd,cpt_sft,financebench_id_03031,numeric,financebench:LOCKHEEDMARTIN_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6b45d3b0a4a48c69,cpt_sft,financebench_id_03718,numeric,financebench:LOCKHEEDMARTIN_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+77fc8a7bf4b2efad,cpt_sft,financebench_id_04171,numeric,financebench:MGMRESORTS_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2364470e1511f9a1,cpt_sft,financebench_id_03849,numeric,financebench:MGMRESORTS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2fedfa84f46ce37a,cpt_sft,financebench_id_01254,text_proxy,financebench:MGMRESORTS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a80a83afc603c0f6,cpt_sft,financebench_id_00382,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+bbce46de6a2d7714,cpt_sft,financebench_id_01911,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a598a4ce0ac61932,cpt_sft,financebench_id_01912,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e1b6bb3fd5b48ff3,cpt_sft,financebench_id_00407,text_proxy,financebench:MGMRESORTS_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cb46cd66be0a9578,cpt_sft,financebench_id_04700,numeric,financebench:MICROSOFT_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5943fd5326aa3cd4,cpt_sft,financebench_id_00552,text_proxy,financebench:MICROSOFT_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0bfefcc09bd58246,cpt_sft,financebench_id_04458,numeric,financebench:NETFLIX_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+47278ea694650251,cpt_sft,financebench_id_03282,numeric,financebench:NETFLIX_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+58c7d8af03a7b8eb,cpt_sft,financebench_id_04302,numeric,financebench:NIKE_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+93bb080a1bc42f4a,cpt_sft,financebench_id_03531,numeric,financebench:NIKE_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+72cb1be6443805fd,cpt_sft,financebench_id_04080,numeric,financebench:NIKE_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f539291cd6716a9a,cpt_sft,financebench_id_01163,text_proxy,financebench:NIKE_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a28a4db50d3091b2,cpt_sft,financebench_id_00080,text_proxy,financebench:PAYPAL_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8ed66b2a9f56d78c,cpt_sft,financebench_id_04980,numeric,financebench:PEPSICO_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1ab30a02c45ec7ea,cpt_sft,financebench_id_00735,text_proxy,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b49cdfeb6c93669e,cpt_sft,financebench_id_01328,text_proxy,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b1ec7fe44cd6cf51,cpt_sft,financebench_id_03620,numeric,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ab1936ef7d1e3c79,cpt_sft,financebench_id_04481,numeric,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ef0d27a76549c718,cpt_sft,financebench_id_01482,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-05,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+af120c57b6526175,cpt_sft,financebench_id_00705,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b5aff619d5c1cb56,cpt_sft,financebench_id_00882,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+91a78da02f38eef8,cpt_sft,financebench_id_01474,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9837b4e864ea28bd,cpt_sft,financebench_id_01476,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f9ccaeeb2d2076ae,cpt_sft,financebench_id_00302,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+10c180c897a54aed,cpt_sft,financebench_id_00702,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9cc3b41f9a9a6fa6,cpt_sft,financebench_id_02416,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+26e80428c6835104,cpt_sft,financebench_id_00283,numeric,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8bfbfc11ad471195,cpt_sft,financebench_id_00724,text_proxy,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6c8a4bebc8b66097,cpt_sft,financebench_id_02419,text_proxy,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f10ab8af85c7cffd,cpt_sft,financebench_id_00746,text_proxy,financebench:ULTABEAUTY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5547958b1e00216f,cpt_sft,financebench_id_00521,text_proxy,financebench:ULTABEAUTY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b6cb2693cf6534f8,cpt_sft,financebench_id_00601,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d4c4054c2a420720,cpt_sft,financebench_id_00603,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+603c41784412ba50,cpt_sft,financebench_id_00605,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+00d4b348933ca3f3,cpt_sft,financebench_id_00606,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+dfdb3d313ce9afad,cpt_sft,financebench_id_00859,text_proxy,financebench:VERIZON_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c9388bfd0424f729,cpt_sft,financebench_id_02024,text_proxy,financebench:VERIZON_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+182300d423a44346,cpt_sft,financebench_id_00216,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+05428fb7825948a5,cpt_sft,financebench_id_00215,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+27e67795217ca6ae,cpt_sft,financebench_id_00566,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+44ede3581c0e7c40,cpt_sft,financebench_id_06247,numeric,financebench:WALMART_2018_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3fbb5030da3719a5,cpt_sft,financebench_id_04784,numeric,financebench:WALMART_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+813a1b4b75e3d102,cpt_sft,financebench_id_06741,numeric,financebench:WALMART_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c3b91b082c9a6655,sft_grpo,financebench_id_00499,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+601ac3727135bb42,sft_grpo,financebench_id_01226,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4a7b6ea4d3bd79e6,sft_grpo,financebench_id_01865,text_proxy,financebench:3M_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0c037e3a2ec4c3ca,sft_grpo,financebench_id_00807,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4675951a00527e7d,sft_grpo,financebench_id_00941,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c700666a77178a81,sft_grpo,financebench_id_01858,text_proxy,financebench:3M_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+58427443e7c5b0f8,sft_grpo,financebench_id_02987,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+315d302451a6cee7,sft_grpo,financebench_id_04735,numeric,financebench:ADOBE_2015_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+83878be08abc1a5d,sft_grpo,financebench_id_03856,numeric,financebench:ADOBE_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d7999d430c3f13ea,sft_grpo,financebench_id_00438,text_proxy,financebench:ADOBE_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c5f2722c92d014dd,sft_grpo,financebench_id_00591,text_proxy,financebench:ADOBE_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+175fdaed91052d0d,sft_grpo,financebench_id_01319,numeric,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2fb9d9fe84d219cc,sft_grpo,financebench_id_00540,text_proxy,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1f81198c8fc42b75,sft_grpo,financebench_id_10420,numeric,financebench:AES_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+11b78fd04ca14161,sft_grpo,financebench_id_03882,numeric,financebench:AMCOR_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8aa63923b95cb03a,sft_grpo,financebench_id_01935,text_proxy,financebench:AMCOR_2022_8K_dated-2022-07-01,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+bd4a21354ab059dc,sft_grpo,financebench_id_00799,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e21c22e5dc143f81,sft_grpo,financebench_id_01079,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+756c204c75140f2c,sft_grpo,financebench_id_00684,text_proxy,financebench:AMCOR_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+19062f18b134466d,sft_grpo,financebench_id_01936,text_proxy,financebench:AMCOR_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f11086fbe868a077,sft_grpo,financebench_id_01928,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4c15283cb3eaeaf7,sft_grpo,financebench_id_01930,text_proxy,financebench:AMCOR_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+14645b74f3188f7a,sft_grpo,financebench_id_00222,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+253ba4328f1d8405,sft_grpo,financebench_id_01198,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2628e7eec4891280,sft_grpo,financebench_id_00917,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ad4deaf0be424f2a,sft_grpo,financebench_id_00757,text_proxy,financebench:AMD_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cd3188d71c597a19,sft_grpo,financebench_id_00476,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0605b91e403fb7e8,sft_grpo,financebench_id_00723,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+348264d8e33eb36b,sft_grpo,financebench_id_00720,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2f37e5e51599029d,sft_grpo,financebench_id_01351,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+8123f6feac765107,sft_grpo,financebench_id_01964,text_proxy,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c2e265f41552c649,sft_grpo,financebench_id_01981,categorical,financebench:AMERICANEXPRESS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+41b6e1aff1123b18,sft_grpo,financebench_id_05718,numeric,financebench:AMERICANWATERWORKS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f091ca7e2f95978d,sft_grpo,financebench_id_00070,text_proxy,financebench:AMERICANWATERWORKS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+692f188a3dee03bd,sft_grpo,financebench_id_00685,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3dcf8198a4a13097,sft_grpo,financebench_id_01077,text_proxy,financebench:BESTBUY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b70b5fda0a9d0ed9,sft_grpo,financebench_id_00288,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+64654a54eb23697d,sft_grpo,financebench_id_00460,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+786e51f05c4b55e0,sft_grpo,financebench_id_01902,text_proxy,financebench:BESTBUY_2024Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+38fd3be71f279176,sft_grpo,financebench_id_04660,numeric,financebench:BLOCK_2016_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+36a1c91cb17c2d2c,sft_grpo,financebench_id_00517,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0e94895e33ad490d,sft_grpo,financebench_id_01091,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+918c45cf2896cbf5,sft_grpo,financebench_id_00678,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4fb6eda67bfcd0c9,sft_grpo,financebench_id_00494,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f63d8cbbbfcdbafe,sft_grpo,financebench_id_00585,text_proxy,financebench:BOEING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a9d3eb0f553a3590,sft_grpo,financebench_id_03473,numeric,financebench:COCACOLA_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ba097fe054494674,sft_grpo,financebench_id_09724,numeric,financebench:COCACOLA_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+96a6bb92b9abe273,sft_grpo,financebench_id_06272,numeric,financebench:COCACOLA_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a1e85049ebbe0eff,sft_grpo,financebench_id_01346,text_proxy,financebench:CORNING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9711c70fcb75735b,sft_grpo,financebench_id_00005,text_proxy,financebench:CORNING_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4134508c92a4c743,sft_grpo,financebench_id_00790,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+70cc918fe604c01c,sft_grpo,financebench_id_01107,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+49a3232da2b6c35f,sft_grpo,financebench_id_01244,text_proxy,financebench:CVSHEALTH_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3be6da417a17e398,sft_grpo,financebench_id_00839,text_proxy,financebench:FOOTLOCKER_2022_8K_dated_2022-08-19,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7184ae4925c0f572,sft_grpo,financebench_id_00822,text_proxy,financebench:FOOTLOCKER_2022_8K_dated-2022-05-20,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+673a6866f5a75acc,sft_grpo,financebench_id_04103,numeric,financebench:GENERALMILLS_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+69cde7f41aee9020,sft_grpo,financebench_id_03471,numeric,financebench:GENERALMILLS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5e2c28e13dfafcfc,sft_grpo,financebench_id_04854,numeric,financebench:GENERALMILLS_2020_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2d2b53729277285f,sft_grpo,financebench_id_00956,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+cb9bc499c52cfe2b,sft_grpo,financebench_id_00669,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5fd2d272cca3b218,sft_grpo,financebench_id_00711,text_proxy,financebench:JOHNSON_JOHNSON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+88ecab540f9f1592,sft_grpo,financebench_id_00651,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+75a16ed3a416e224,sft_grpo,financebench_id_01484,text_proxy,financebench:JOHNSON_JOHNSON_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9a06cb52f8fb5941,sft_grpo,financebench_id_01488,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4831eab12bd1e055,sft_grpo,financebench_id_01490,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e3d9eb6795c47f0b,sft_grpo,financebench_id_01491,text_proxy,financebench:JOHNSON_JOHNSON_2023_8K_dated-2023-08-30,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3a4edd022f45c2bc,sft_grpo,financebench_id_01487,text_proxy,financebench:JOHNSON_JOHNSON_2023Q2_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f6676e06ea94bb3d,sft_grpo,financebench_id_02119,text_proxy,financebench:JPMORGAN_2021Q1_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a116d9462efc180a,sft_grpo,financebench_id_00206,text_proxy,financebench:JPMORGAN_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ff89a19c360a83a4,sft_grpo,financebench_id_02049,text_proxy,financebench:JPMORGAN_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+93034a13a7a29552,sft_grpo,financebench_id_10499,numeric,financebench:KRAFTHEINZ_2019_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4c5c29da1b71417f,sft_grpo,financebench_id_03031,numeric,financebench:LOCKHEEDMARTIN_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ee032ee6e75d9ccf,sft_grpo,financebench_id_01254,text_proxy,financebench:MGMRESORTS_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7cfc00404274c346,sft_grpo,financebench_id_00382,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d04c6348b9b9cb54,sft_grpo,financebench_id_01911,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0aa7b24cff0de760,sft_grpo,financebench_id_01912,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+06af1874732f31b1,sft_grpo,financebench_id_00407,text_proxy,financebench:MGMRESORTS_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3b86f48152bc4e43,sft_grpo,financebench_id_00552,text_proxy,financebench:MICROSOFT_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2570fee9f85f5d6f,sft_grpo,financebench_id_03282,numeric,financebench:NETFLIX_2017_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1dc7eacbe843dcb8,sft_grpo,financebench_id_04080,numeric,financebench:NIKE_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+637e1d3acf30ea9c,sft_grpo,financebench_id_00080,text_proxy,financebench:PAYPAL_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5992408d35e14ee0,sft_grpo,financebench_id_00735,text_proxy,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0445fce28e8b7b8f,sft_grpo,financebench_id_01328,text_proxy,financebench:PEPSICO_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+86b5fd87d78b53e7,sft_grpo,financebench_id_01482,text_proxy,financebench:PEPSICO_2023_8K_dated-2023-05-05,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+94d4facb2d6f05bf,sft_grpo,financebench_id_01474,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+70646949f0bd560c,sft_grpo,financebench_id_01476,text_proxy,financebench:PEPSICO_2023Q1_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e233aea665ff5268,sft_grpo,financebench_id_00302,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7ea11ff0ea6894cc,sft_grpo,financebench_id_00702,text_proxy,financebench:PFIZER_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+31a36975c458720a,sft_grpo,financebench_id_00283,numeric,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7d7a80343c77deb6,sft_grpo,financebench_id_00724,text_proxy,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3a780e725e5e88a8,sft_grpo,financebench_id_02419,text_proxy,financebench:Pfizer_2023Q2_10Q,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+01817085edbff7f7,sft_grpo,financebench_id_00746,text_proxy,financebench:ULTABEAUTY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+49ec37edd7546d1e,sft_grpo,financebench_id_00521,text_proxy,financebench:ULTABEAUTY_2023_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3561f35aebb940e2,sft_grpo,financebench_id_00601,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+878884c6d72f91de,sft_grpo,financebench_id_00603,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+693b1091084e7426,sft_grpo,financebench_id_00605,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+47c6db39ba41b46f,sft_grpo,financebench_id_00606,text_proxy,financebench:ULTABEAUTY_2023Q4_EARNINGS,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+137d3cba4863c72d,sft_grpo,financebench_id_02024,text_proxy,financebench:VERIZON_2021_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5fd9a77a22fc69e8,sft_grpo,financebench_id_00216,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+af87bfb40c2b3c5b,sft_grpo,financebench_id_00566,text_proxy,financebench:VERIZON_2022_10K,,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+1693efd0dc95021d,best_rag,financebench_id_00807,text_proxy,financebench:3M_2023Q2_10Q,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7bff8851e83ecf59,best_rag,financebench_id_02987,numeric,financebench:ACTIVISIONBLIZZARD_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4b03df6c44d60600,best_rag,financebench_id_07507,numeric,financebench:ADOBE_2016_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a85e9d0b6f008a0c,best_rag,financebench_id_00438,text_proxy,financebench:ADOBE_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e46faf6ce5b9f5e9,best_rag,financebench_id_00591,text_proxy,financebench:ADOBE_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2aaf4b303acc5d21,best_rag,financebench_id_00540,text_proxy,financebench:AES_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+26cda2d22dce8d65,best_rag,financebench_id_10420,numeric,financebench:AES_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4d452a0c12c8341b,best_rag,financebench_id_06655,numeric,financebench:AMAZON_2017_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+5038924134bc39f3,best_rag,financebench_id_08286,numeric,financebench:AMAZON_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+933858435acff3d9,best_rag,financebench_id_00799,text_proxy,financebench:AMCOR_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+9bcb6e396c5f6fad,best_rag,financebench_id_01079,text_proxy,financebench:AMCOR_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+27e518565e17fc7d,best_rag,financebench_id_00684,text_proxy,financebench:AMCOR_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+a5cc948ba1be753b,best_rag,financebench_id_03069,numeric,financebench:AMD_2015_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+daa18ae0789158f4,best_rag,financebench_id_00222,text_proxy,financebench:AMD_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+aa129594ec9054ea,best_rag,financebench_id_00917,text_proxy,financebench:AMD_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c5272dbb5ef9246d,best_rag,financebench_id_00757,text_proxy,financebench:AMD_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+70a96df7308f2e3e,best_rag,financebench_id_00723,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d2a54b432679c832,best_rag,financebench_id_00720,text_proxy,financebench:AMERICANEXPRESS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+03b1ab0746355827,best_rag,financebench_id_00070,text_proxy,financebench:AMERICANWATERWORKS_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d39b695273cdcbc8,best_rag,financebench_id_00685,text_proxy,financebench:BESTBUY_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+ba3d53911db95388,best_rag,financebench_id_00517,text_proxy,financebench:BOEING_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+47df3f2797574cc0,best_rag,financebench_id_00678,text_proxy,financebench:BOEING_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+0fae84cea2b918e9,best_rag,financebench_id_03473,numeric,financebench:COCACOLA_2017_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+6c1a1b6fb3f89ae1,best_rag,financebench_id_00005,text_proxy,financebench:CORNING_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+3c70057a89987dc6,best_rag,financebench_id_05915,numeric,financebench:CVSHEALTH_2018_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4f7acaf59365c8f6,best_rag,financebench_id_00790,text_proxy,financebench:CVSHEALTH_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b3e4aea25bb0e3e7,best_rag,financebench_id_03471,numeric,financebench:GENERALMILLS_2020_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+04c4a8dbd59b0489,best_rag,financebench_id_00206,text_proxy,financebench:JPMORGAN_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4a3c046b33abd619,best_rag,financebench_id_10499,numeric,financebench:KRAFTHEINZ_2019_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b75e22439f05a154,best_rag,financebench_id_04412,numeric,financebench:LOCKHEEDMARTIN_2020_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+f0fcfa87d165122d,best_rag,financebench_id_03718,numeric,financebench:LOCKHEEDMARTIN_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c12d79d8c88c358d,best_rag,financebench_id_01911,text_proxy,financebench:MGMRESORTS_2022Q4_EARNINGS,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+fff1cffd1f495b2a,best_rag,financebench_id_04700,numeric,financebench:MICROSOFT_2016_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+d663a679b5487a40,best_rag,financebench_id_00552,text_proxy,financebench:MICROSOFT_2023_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+70b28b216afd960d,best_rag,financebench_id_03282,numeric,financebench:NETFLIX_2017_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+4952d0cd7d9743ff,best_rag,financebench_id_04302,numeric,financebench:NIKE_2018_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+e046ec353865c5d4,best_rag,financebench_id_04080,numeric,financebench:NIKE_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+b37ad898d06500ae,best_rag,financebench_id_00080,text_proxy,financebench:PAYPAL_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+28c611e25cd7b63f,best_rag,financebench_id_00302,text_proxy,financebench:PFIZER_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+c1a77c8b348017e7,best_rag,financebench_id_02416,text_proxy,financebench:PFIZER_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+2e8ba110ddf7bc17,best_rag,financebench_id_02024,text_proxy,financebench:VERIZON_2021_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+878f783263071649,best_rag,financebench_id_00216,text_proxy,financebench:VERIZON_2022_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).
+7ddd0a98158d40b7,best_rag,financebench_id_06247,numeric,financebench:WALMART_2018_10K,0.0,0.0,True,0,AUTO_DIRECT_REFUSAL,Model emitted INSUFFICIENT_EVIDENCE (direct refusal -> 0).

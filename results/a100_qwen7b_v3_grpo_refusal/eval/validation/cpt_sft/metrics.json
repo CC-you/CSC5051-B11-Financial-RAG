@@ -1,0 +1,58 @@
+{
+  "adapter": "/mnt/CSC5051_B11_v3_grpo_refusal/runs/a100_qwen7b_v3_grpo_refusal/cpt_sft/02_sft/adapter",
+  "adapter_signature": {
+    "adapter_config.json": "6a6f25c28003827bdc62cca99fe6e867b84e7f48aa827a564df9530f914ebd71",
+    "adapter_model.safetensors": "c4743fe4419cce8957c27e203fcc57708c8fa11a817a9304ac19045389577cfb"
+  },
+  "answerable_refusal_rate": 0.9966666666666667,
+  "answerable_semantic_refusal_rate": 0.9966666666666667,
+  "by_dataset": {
+    "FinQA": {
+      "count": 120,
+      "exact_accuracy": 0.0,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.0,
+      "refusal_rate": 0.9916666666666667,
+      "relaxed_numeric_accuracy": 0.0,
+      "relaxed_numeric_count": 119,
+      "score": 0.0,
+      "truncated_contexts": 0
+    },
+    "TAT-QA": {
+      "count": 180,
+      "exact_accuracy": 0.0,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.0,
+      "refusal_rate": 1.0,
+      "score": 0.0,
+      "truncated_contexts": 0
+    }
+  },
+  "count": 300,
+  "domain_exact_accuracy": 0.0,
+  "domain_score": 0.0,
+  "general_accuracy": null,
+  "generated_tokens": 3019,
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "gpu_hours_inference": 0.017960828633772002,
+  "hallucinated_numeric_rate": null,
+  "hallucination_rate": null,
+  "index_load_seconds": 1.087784767150879e-06,
+  "inference_seconds": 64.65898308157921,
+  "input_sha256": {
+    "finance_validation.jsonl": "f14a5f55c8eec69be4be5dfa21aaa9c0452c3b3af00f6b6d85a1118f067bb3c6"
+  },
+  "mode": "closed",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_load_seconds": 18.944319937378168,
+  "peak_allocated_bytes": 5984835584,
+  "prompt_tokens": 45614,
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "scoring_version": "financial-v3",
+  "semantic_refusal_rate": null,
+  "session_inference_wall_seconds": 67.4646507203579,
+  "smoke": false,
+  "split": "validation",
+  "strict_refusal_rate": null,
+  "unsupported_final_number_rate": null
+}

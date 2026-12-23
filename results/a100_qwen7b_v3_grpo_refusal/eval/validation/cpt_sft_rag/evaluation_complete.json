@@ -1,0 +1,8 @@
+{
+  "count": 300,
+  "financebench_review_count": 0,
+  "metrics_sha256": "75953a95fb9ce6051c664d2311a0226df7a880bbe4c9da48576a25131f8bec0c",
+  "prediction_sha256": "5d641bb767da1d5c21e3da7b783e5152095eafe5863ee1a8d27b7b3bd25ea6ad",
+  "scoring_version": "financial-v3",
+  "unanswerable_review_count": 0
+}

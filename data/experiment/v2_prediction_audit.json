@@ -1,0 +1,376 @@
+{
+  "base_vs_base_rag_general": {
+    "changed_score": 7,
+    "changed_text": 113,
+    "n": 500
+  },
+  "grpo": {
+    "logged_intervals": 40,
+    "logged_zero_grad_norm": 35,
+    "mean_frac_reward_zero_std": 0.8025
+  },
+  "overlapping_grpo_rows": 1898,
+  "predictions": {
+    "oracle_test/base": {
+      "changed_scores": [
+        "52f219fd4aaa26ddd70eb876",
+        "f040ae7a2dc40a33378505e5",
+        "c3f3a7e76452d268f7c85d78"
+      ],
+      "n": 1540,
+      "numeric_claims": 0,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 393,
+          "relaxed_correct": 124,
+          "strict_correct": 35
+        },
+        "GSM8K": {
+          "n": 250,
+          "relaxed_correct": 43,
+          "strict_correct": 6
+        }
+      },
+      "refusal_n": 40,
+      "semantic": 40,
+      "sha256": "ee9ce1cbf7869a7785cd345b64ec7099a956ea74b4afa35d42c2c67a1b14976d",
+      "strict": 33,
+      "v2_domain_score": 0.3069348138672862,
+      "v3_rescored_domain": 0.3039348138672862
+    },
+    "test/base": {
+      "changed_scores": [],
+      "n": 1540,
+      "numeric_claims": 0,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 393,
+          "relaxed_correct": 0,
+          "strict_correct": 0
+        },
+        "GSM8K": {
+          "n": 250,
+          "relaxed_correct": 44,
+          "strict_correct": 7
+        }
+      },
+      "refusal_n": 40,
+      "semantic": 40,
+      "sha256": "6add4ee5f9283a1e72825a449e5c18a9539057842f02e9b1cc50609800a1ea76",
+      "strict": 34,
+      "v2_domain_score": 0.005153217037856626,
+      "v3_rescored_domain": 0.005153217037856626
+    },
+    "test/base_rag": {
+      "changed_scores": [
+        "52f219fd4aaa26ddd70eb876",
+        "f040ae7a2dc40a33378505e5"
+      ],
+      "n": 1540,
+      "numeric_claims": 0,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 393,
+          "relaxed_correct": 122,
+          "strict_correct": 33
+        },
+        "GSM8K": {
+          "n": 250,
+          "relaxed_correct": 43,
+          "strict_correct": 6
+        }
+      },
+      "refusal_n": 40,
+      "semantic": 40,
+      "sha256": "ff689d4bcf15b08fb525ea0c500442fdd35a87f865076913e44a9025e2fd8ae7",
+      "strict": 33,
+      "v2_domain_score": 0.26821520229724183,
+      "v3_rescored_domain": 0.2662152022972419
+    },
+    "test/best_rag": {
+      "changed_scores": [
+        "0d1c11740e5b7d24067b61e4",
+        "c46a0f9fdd446bd14f847acc"
+      ],
+      "n": 1540,
+      "numeric_claims": 40,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 393,
+          "relaxed_correct": 210,
+          "strict_correct": 157
+        },
+        "GSM8K": {
+          "n": 250,
+          "relaxed_correct": 104,
+          "strict_correct": 101
+        }
+      },
+      "refusal_n": 40,
+      "semantic": 0,
+      "sha256": "f3d9de5f18fbb038431a26270817489fde824f9fbe107ae3eddb14ff2dd138e9",
+      "strict": 0,
+      "v2_domain_score": 0.5102473920134329,
+      "v3_rescored_domain": 0.5082473920134329
+    },
+    "test/cpt_sft": {
+      "changed_scores": [
+        "c4843efe62c83fe0b13d9d6f",
+        "30c0600fd9a9580fde816303",
+        "d9fa3730ae0bba03987ba0e2",
+        "c486a6f6790e1f1482d005c2",
+        "a32e0e2a33e7502dc5c59821",
+        "72a52a6cbaf8bc059107b705",
+        "735ff90d7d08a01737ed94c4",
+        "beeb303ab9dd8ed342fe4a2f",
+        "4bc809dea153ada571432a01",
+        "92d7dea3cfa9d834ffdc5b53",
+        "d925cc062ca5e3fa61419f08",
+        "350312a80ce2a9f090b1e216",
+        "2f9c324590841674fe02f152",
+        "64fb34125c8a1d325e1e98f7",
+        "36486b4f9653433eecafa5cc",
+        "0d1c11740e5b7d24067b61e4",
+        "d680748274d3183097cc77d3",
+        "48b0e82d71ffebb781324005",
+        "a91ae5652b001276e5ead4e8",
+        "b68be6d03d642a64abcd5a63"
+      ],
+      "n": 1540,
+      "numeric_claims": 39,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 393,
+          "relaxed_correct": 1,
+          "strict_correct": 0
+        },
+        "GSM8K": {
+          "n": 250,
+          "relaxed_correct": 104,
+          "strict_correct": 102
+        }
+      },
+      "refusal_n": 40,
+      "semantic": 0,
+      "sha256": "55e0b61ffaec307c7bcfab90fd25f554b85622417089a29edb796174b82bc663",
+      "strict": 0,
+      "v2_domain_score": 0.0640061790652409,
+      "v3_rescored_domain": 0.04730617906524091
+    },
+    "test/sft": {
+      "changed_scores": [
+        "c4843efe62c83fe0b13d9d6f",
+        "4bc809dea153ada571432a01",
+        "92d7dea3cfa9d834ffdc5b53",
+        "da9e780855c5e704be952937",
+        "d925cc062ca5e3fa61419f08",
+        "350312a80ce2a9f090b1e216",
+        "64fb34125c8a1d325e1e98f7",
+        "a85954a22eb17c1ecb1ee74e",
+        "0d1c11740e5b7d24067b61e4",
+        "d680748274d3183097cc77d3",
+        "48b0e82d71ffebb781324005",
+        "777a28a894bc1a70ed490e7d",
+        "f945023ecd0ec8917c7c7403",
+        "b68be6d03d642a64abcd5a63",
+        "bf76218b08634a9cd532ad0e"
+      ],
+      "n": 1540,
+      "numeric_claims": 40,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 393,
+          "relaxed_correct": 3,
+          "strict_correct": 0
+        },
+        "GSM8K": {
+          "n": 250,
+          "relaxed_correct": 100,
+          "strict_correct": 100
+        }
+      },
+      "refusal_n": 40,
+      "semantic": 0,
+      "sha256": "414efbf7314dc961efc4b4a269e6321c6f12ea7331891c1052a420b7316ec8fa",
+      "strict": 0,
+      "v2_domain_score": 0.05050175853946172,
+      "v3_rescored_domain": 0.03962556806327124
+    },
+    "test/sft_grpo": {
+      "changed_scores": [
+        "d9fa3730ae0bba03987ba0e2",
+        "f74b13cc73c7cc593fc6ec6d",
+        "4bc809dea153ada571432a01",
+        "92d7dea3cfa9d834ffdc5b53",
+        "da9e780855c5e704be952937",
+        "d925cc062ca5e3fa61419f08",
+        "350312a80ce2a9f090b1e216",
+        "64fb34125c8a1d325e1e98f7",
+        "a85954a22eb17c1ecb1ee74e",
+        "0d1c11740e5b7d24067b61e4",
+        "d680748274d3183097cc77d3",
+        "48b0e82d71ffebb781324005",
+        "777a28a894bc1a70ed490e7d",
+        "b68be6d03d642a64abcd5a63",
+        "bf76218b08634a9cd532ad0e"
+      ],
+      "n": 1540,
+      "numeric_claims": 40,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 393,
+          "relaxed_correct": 2,
+          "strict_correct": 2
+        },
+        "GSM8K": {
+          "n": 250,
+          "relaxed_correct": 99,
+          "strict_correct": 99
+        }
+      },
+      "refusal_n": 40,
+      "semantic": 0,
+      "sha256": "6f958e042afce447db3cf09290144ea73cd4734c5e10441e787255bbf97d8aa5",
+      "strict": 0,
+      "v2_domain_score": 0.049457611844727405,
+      "v3_rescored_domain": 0.03749094517806074
+    },
+    "validation/base": {
+      "changed_scores": [],
+      "n": 300,
+      "numeric_claims": 0,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 119,
+          "relaxed_correct": 0,
+          "strict_correct": 0
+        }
+      },
+      "refusal_n": 0,
+      "semantic": 0,
+      "sha256": "eca329c097f6368dc1fa0c65f68faa894fb988eddb88b63ede85b8883fb66f49",
+      "strict": 0,
+      "v2_domain_score": 0.0004761904761904762,
+      "v3_rescored_domain": 0.0004761904761904762
+    },
+    "validation/base_rag": {
+      "changed_scores": [],
+      "n": 300,
+      "numeric_claims": 0,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 119,
+          "relaxed_correct": 34,
+          "strict_correct": 10
+        }
+      },
+      "refusal_n": 0,
+      "semantic": 0,
+      "sha256": "124031fb952e63714289d205e09e7d3053410114039dc284fceeca6d98ffc7b3",
+      "strict": 0,
+      "v2_domain_score": 0.3604555655329903,
+      "v3_rescored_domain": 0.3604555655329903
+    },
+    "validation/best_rag": {
+      "changed_scores": [
+        "08576d3bed02c4710a2759b3",
+        "14e515d36523f1ff270a62e1"
+      ],
+      "n": 300,
+      "numeric_claims": 0,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 119,
+          "relaxed_correct": 67,
+          "strict_correct": 46
+        }
+      },
+      "refusal_n": 0,
+      "semantic": 0,
+      "sha256": "a8da97ea0c01e9a9366c29f8a344ac9e72d9bbf4bcab6cfb2d1b5c3808d78d8c",
+      "strict": 0,
+      "v2_domain_score": 0.6297463821908157,
+      "v3_rescored_domain": 0.623079715524149
+    },
+    "validation/cpt_sft": {
+      "changed_scores": [
+        "044c219d0939bf8fd881775c",
+        "b35a29f0889976a70dd8555f",
+        "06fbe69e7a6ad55ce9038769",
+        "fd9d46bdcdd0680eee3ba63f",
+        "c830bbc9b2cf33e2838f8bee",
+        "8f3786119edf556abc71223b",
+        "cb37cf9afe7cb61bb408fd5c"
+      ],
+      "n": 300,
+      "numeric_claims": 0,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 119,
+          "relaxed_correct": 0,
+          "strict_correct": 0
+        }
+      },
+      "refusal_n": 0,
+      "semantic": 0,
+      "sha256": "e2570863a0b6677c07345043a8dd9c9cc5207fe13aaeab980a440771bd6efab7",
+      "strict": 0,
+      "v2_domain_score": 0.0553208948969837,
+      "v3_rescored_domain": 0.036749466325555126
+    },
+    "validation/sft": {
+      "changed_scores": [
+        "4a709d0478d4b0deb015ede2",
+        "06fbe69e7a6ad55ce9038769",
+        "c830bbc9b2cf33e2838f8bee",
+        "8f3786119edf556abc71223b",
+        "cb37cf9afe7cb61bb408fd5c"
+      ],
+      "n": 300,
+      "numeric_claims": 0,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 119,
+          "relaxed_correct": 1,
+          "strict_correct": 1
+        }
+      },
+      "refusal_n": 0,
+      "semantic": 0,
+      "sha256": "7c65ca62a1cf073e1fa1e100888a60338e5e0da60afccf2b8417286713263416",
+      "strict": 0,
+      "v2_domain_score": 0.04010333347195365,
+      "v3_rescored_domain": 0.029031904900525075
+    },
+    "validation/sft_grpo": {
+      "changed_scores": [
+        "b35a29f0889976a70dd8555f",
+        "4a709d0478d4b0deb015ede2",
+        "06fbe69e7a6ad55ce9038769",
+        "c830bbc9b2cf33e2838f8bee",
+        "8f3786119edf556abc71223b"
+      ],
+      "n": 300,
+      "numeric_claims": 0,
+      "numeric_diagnostic": {
+        "FinQA": {
+          "n": 119,
+          "relaxed_correct": 0,
+          "strict_correct": 0
+        }
+      },
+      "refusal_n": 0,
+      "semantic": 0,
+      "sha256": "27387aed01f54b84be251de422cc7e0a212c24b57a698a21689845822b599e73",
+      "strict": 0,
+      "v2_domain_score": 0.039112024726316696,
+      "v3_rescored_domain": 0.02533424694853892
+    }
+  },
+  "sft_final_render_mismatch": 321,
+  "sft_refusal_targets": 0,
+  "v2_sft": {
+    "FinQA": 1427,
+    "TAT-QA": 8573
+  }
+}

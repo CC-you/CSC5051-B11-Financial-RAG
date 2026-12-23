@@ -1,0 +1,15 @@
+{
+  "chunks": 124100,
+  "documents_in_index": 1108,
+  "financebench_gold_pages": 168,
+  "financebench_gold_pages_with_text": 168,
+  "financebench_test_documents": 84,
+  "financebench_test_documents_covered": 84,
+  "missing_gold_pages": [],
+  "missing_test_or_validation_questions": [],
+  "note": "Gold page numbers are used only to audit presence of extracted text. Retrieval never reads gold labels. Presence is not recall.",
+  "pdf_failures": [],
+  "pdf_pages": 54120,
+  "pdfs_present": 368,
+  "pdfs_read": 368
+}

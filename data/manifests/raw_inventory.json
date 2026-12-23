@@ -1,0 +1,82 @@
+{
+  "core_files": [
+    {
+      "bytes": 78216616,
+      "exists": true,
+      "path": "finqa/dataset/train.json",
+      "sha256": "49f237eb9779b569473b26b08048867d04635a7cc39ad6a7a5664c55bb428db6"
+    },
+    {
+      "bytes": 10954658,
+      "exists": true,
+      "path": "finqa/dataset/dev.json",
+      "sha256": "a847fb7e0d61a3125a1e2909852df6b89f1ee64d2c5ff1bf689e332214deee51"
+    },
+    {
+      "bytes": 14395143,
+      "exists": true,
+      "path": "finqa/dataset/test.json",
+      "sha256": "831dbfb2e785dbc227f895ce3f24046433467aec67b09db2bd6ac7692a8a30dc"
+    },
+    {
+      "bytes": 12845647,
+      "exists": true,
+      "path": "tatqa/dataset_raw/tatqa_dataset_train.json",
+      "sha256": "2df6e722cdbaaa37efcbfb280f5c9a15be29a6ec18f618ef936fe63cc6d07c69"
+    },
+    {
+      "bytes": 1637431,
+      "exists": true,
+      "path": "tatqa/dataset_raw/tatqa_dataset_dev.json",
+      "sha256": "8da095a819af6db3c14877c6df2d4d29960e41d1a63dd1fa853507bd2a616af5"
+    },
+    {
+      "bytes": 2167546,
+      "exists": true,
+      "path": "tatqa/dataset_raw/tatqa_dataset_test_gold.json",
+      "sha256": "c4d08418359c1d76468dec420ee748a37f48c06b63cb8ec2766f19d5d314b597"
+    },
+    {
+      "bytes": 929848,
+      "exists": true,
+      "path": "financebench/data/financebench_open_source.jsonl",
+      "sha256": "a5a2aa673e573e55675fc3c0f9aa38c1cf59d2abc91edb077534f71f10a71877"
+    },
+    {
+      "bytes": 88781,
+      "exists": true,
+      "path": "financebench/data/financebench_document_information.jsonl",
+      "sha256": "1c69127783879de8cdadb159d2181f39bc3123b8e0ebf74031c3969d69189575"
+    },
+    {
+      "bytes": 4166206,
+      "exists": true,
+      "path": "gsm8k/grade_school_math/data/train.jsonl",
+      "sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+    },
+    {
+      "bytes": 749738,
+      "exists": true,
+      "path": "gsm8k/grade_school_math/data/test.jsonl",
+      "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+    },
+    {
+      "bytes": 166184960,
+      "exists": true,
+      "path": "mmlu_data.tar",
+      "sha256": "bec563ba4bac1d6aaf04141cd7d1605d7a5ca833e38f994051e818489592989b"
+    }
+  ],
+  "financebench_pdfs": {
+    "count": 368,
+    "total_bytes": 705172379
+  },
+  "mmlu_test_subject_files": 57,
+  "source_revisions": {
+    "financebench": "cc39aeb4afdf33909ee1412188bf89035950c2eb",
+    "finqa": "0f16e2867befa6840783e58be38c9efb9229d742",
+    "gsm8k": "3101c7d5072418e28b9008a6636bde82a006892c",
+    "mmlu": "4450500f923c49f1fb1dd3d99108a0bd9717b660",
+    "tatqa": "870accc41953dcde885aabeb963d94aabdc0fbc3"
+  }
+}

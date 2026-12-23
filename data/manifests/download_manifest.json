@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-01",
+  "seed": 20261201,
+  "sources": [
+    {
+      "name": "FinQA",
+      "url": "https://github.com/czyssrs/FinQA",
+      "status": "downloaded",
+      "license": "MIT"
+    },
+    {
+      "name": "TAT-QA",
+      "url": "https://github.com/NExTplusplus/TAT-QA",
+      "status": "downloaded",
+      "license": "MIT"
+    },
+    {
+      "name": "FinanceBench",
+      "url": "https://github.com/patronus-ai/financebench",
+      "status": "open sample downloaded",
+      "license": "No standalone LICENSE in cloned repository; verify before training or redistribution"
+    },
+    {
+      "name": "GSM8K",
+      "url": "https://github.com/openai/grade-school-math",
+      "status": "downloaded",
+      "license": "MIT"
+    },
+    {
+      "name": "MMLU",
+      "url": "https://people.eecs.berkeley.edu/~hendrycks/data.tar",
+      "status": "downloaded",
+      "license": "MIT repository; verify individual source obligations"
+    },
+    {
+      "name": "SEC EDGAR filings + company facts",
+      "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "status": "pending truthful SEC_USER_AGENT",
+      "license": "US government/public filings; issuer content rights may vary"
+    }
+  ]
+}

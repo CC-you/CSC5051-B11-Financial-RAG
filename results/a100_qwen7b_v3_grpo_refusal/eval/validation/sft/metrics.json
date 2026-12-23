@@ -1,0 +1,58 @@
+{
+  "adapter": "/mnt/CSC5051_B11_v3_grpo_refusal/runs/a100_qwen7b_v3_grpo_refusal/sft/01_sft/adapter",
+  "adapter_signature": {
+    "adapter_config.json": "825ad256d39c8a90f73890d5704ebabe3a443377134e47317535197503abfb10",
+    "adapter_model.safetensors": "2544c46ac08f0f2015d3802a116bc75d586727b9cecec083abe7157d0dcc3c89"
+  },
+  "answerable_refusal_rate": 0.9933333333333333,
+  "answerable_semantic_refusal_rate": 0.9933333333333333,
+  "by_dataset": {
+    "FinQA": {
+      "count": 120,
+      "exact_accuracy": 0.0,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.0,
+      "refusal_rate": 0.9916666666666667,
+      "relaxed_numeric_accuracy": 0.0,
+      "relaxed_numeric_count": 119,
+      "score": 0.0,
+      "truncated_contexts": 0
+    },
+    "TAT-QA": {
+      "count": 180,
+      "exact_accuracy": 0.0,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.0,
+      "refusal_rate": 0.9944444444444445,
+      "score": 0.0015325670498084292,
+      "truncated_contexts": 0
+    }
+  },
+  "count": 300,
+  "domain_exact_accuracy": 0.0,
+  "domain_score": 0.0009195402298850574,
+  "general_accuracy": null,
+  "generated_tokens": 3039,
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "gpu_hours_inference": 0.018069135391463837,
+  "hallucinated_numeric_rate": null,
+  "hallucination_rate": null,
+  "index_load_seconds": 1.0207295417785645e-06,
+  "inference_seconds": 65.04888740926981,
+  "input_sha256": {
+    "finance_validation.jsonl": "f14a5f55c8eec69be4be5dfa21aaa9c0452c3b3af00f6b6d85a1118f067bb3c6"
+  },
+  "mode": "closed",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_load_seconds": 19.165972087532282,
+  "peak_allocated_bytes": 5984835584,
+  "prompt_tokens": 45614,
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "scoring_version": "financial-v3",
+  "semantic_refusal_rate": null,
+  "session_inference_wall_seconds": 67.56147832795978,
+  "smoke": false,
+  "split": "validation",
+  "strict_refusal_rate": null,
+  "unsupported_final_number_rate": null
+}

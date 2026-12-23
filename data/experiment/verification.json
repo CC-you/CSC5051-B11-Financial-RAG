@@ -1,0 +1,47 @@
+{
+  "checks": [
+    "SFT/GRPO disjoint documents, contexts, questions",
+    "message rendering and refusal construction",
+    "sha256",
+    "unique ids",
+    "cross-split group, doc, question and context isolation",
+    "CPT group/text isolation",
+    "SFT/GRPO example disjointness",
+    "GRPO 90% numeric + 10% refusal mix and reward sanity",
+    "controlled unanswerable identifiers absent",
+    "all held-out retrieval docs and gold pages present"
+  ],
+  "financebench_question_count": 150,
+  "grpo_recipe": {
+    "FinQA": 270,
+    "TAT-QA": 1530,
+    "refusal": 200
+  },
+  "grpo_refusal_types": {
+    "absent_period": 100,
+    "withheld_figures": 100
+  },
+  "rag_chunks": 124100,
+  "rag_documents": 1108,
+  "refusal_types": {
+    "absent_period": 375,
+    "withheld_figures": 375
+  },
+  "row_counts": {
+    "cpt": 2992,
+    "finance_test": 1000,
+    "finance_validation": 300,
+    "general_test": 500,
+    "grpo": 2000,
+    "sft": 10000,
+    "unanswerable_test": 40
+  },
+  "sft_recipe": {
+    "FinQA": 1866,
+    "TAT-QA": 5434,
+    "evidence_text": 1200,
+    "general_cot": 750,
+    "refusal": 750
+  },
+  "status": "PASS"
+}

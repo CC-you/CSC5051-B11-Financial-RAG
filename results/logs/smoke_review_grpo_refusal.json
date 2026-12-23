@@ -1,0 +1,80 @@
+{
+  "grpo_logged_intervals": 8,
+  "interpretation": "Short-run directional diagnostics; not a significance test or a formal evaluation.",
+  "mean_zero_std_fraction": 0.625,
+  "metric_warnings": [],
+  "nonzero_gradient_intervals": 8,
+  "observed_improvement_screen": true,
+  "oracle_row_counts": [
+    20,
+    20,
+    20,
+    20
+  ],
+  "sft_refusal_probes": 12,
+  "sft_semantic_refusal_rate": 1.0,
+  "stage_diagnostics": {
+    "cpt_sft/01_cpt": {
+      "complete": true,
+      "global_steps": 2,
+      "kl_reference": null,
+      "loss_finite": true,
+      "peak_allocated_gib": 11.0,
+      "peak_reserved_gib": 12.1,
+      "sec_per_step": 4.407,
+      "stage": "cpt",
+      "train_seconds": 8.81,
+      "training_loss": 1.5737298727035522
+    },
+    "cpt_sft/02_sft": {
+      "complete": true,
+      "global_steps": 8,
+      "kl_reference": null,
+      "loss_finite": true,
+      "peak_allocated_gib": 12.3,
+      "peak_reserved_gib": 14.27,
+      "sec_per_step": 5.046,
+      "stage": "sft",
+      "train_seconds": 40.37,
+      "training_loss": 0.8069722577929497
+    },
+    "sft/01_sft": {
+      "complete": true,
+      "global_steps": 8,
+      "kl_reference": null,
+      "loss_finite": true,
+      "peak_allocated_gib": 12.3,
+      "peak_reserved_gib": 14.27,
+      "sec_per_step": 5.035,
+      "stage": "sft",
+      "train_seconds": 40.28,
+      "training_loss": 0.8917693495750427
+    },
+    "sft_grpo/01_sft": {
+      "complete": true,
+      "global_steps": 8,
+      "kl_reference": null,
+      "loss_finite": true,
+      "peak_allocated_gib": 12.3,
+      "peak_reserved_gib": 14.27,
+      "sec_per_step": 5.042,
+      "stage": "sft",
+      "train_seconds": 40.34,
+      "training_loss": 0.8917346708476543
+    },
+    "sft_grpo/02_grpo": {
+      "complete": true,
+      "global_steps": 8,
+      "kl_reference": "/root/CSC5051_B11_v3_grpo_refusal/runs/a100_qwen7b_v3_grpo_refusal_smoke/sft_grpo/01_sft/adapter",
+      "loss_finite": true,
+      "peak_allocated_gib": 16.47,
+      "peak_reserved_gib": 18.73,
+      "sec_per_step": 20.77,
+      "stage": "grpo",
+      "train_seconds": 166.16,
+      "training_loss": 0.0009967354582040011
+    }
+  },
+  "technical_checks_passed": true,
+  "technical_failures": []
+}

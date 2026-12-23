@@ -1,0 +1,174 @@
+{
+  "cpt_documents": 2992,
+  "cpt_estimated_tokens": 1750679,
+  "dev_rows_removed_by_isolation": 398,
+  "eligible_training_qa": 15080,
+  "files": {
+    "cpt.jsonl": {
+      "bytes": 7694509,
+      "sha256": "b21bafc4a54736219cbbe72e08c159edaf5bcbbc6015980277fe9c2e1620d52b"
+    },
+    "discrete_counts.jsonl": {
+      "bytes": 7735,
+      "sha256": "81c3422101cf1af82d91422f81f3b8a9885992433cbef29470dc92980fd0148f"
+    },
+    "finance_test.jsonl": {
+      "bytes": 4543691,
+      "sha256": "27181f6710b0e481239bb97327900a936ccbfed6b838b34ddeee54fec6462cd7"
+    },
+    "finance_validation.jsonl": {
+      "bytes": 1110545,
+      "sha256": "f14a5f55c8eec69be4be5dfa21aaa9c0452c3b3af00f6b6d85a1118f067bb3c6"
+    },
+    "general_test.jsonl": {
+      "bytes": 337142,
+      "sha256": "5c206ee05e372591a7f04f3eff1f15cb14aa6bbb3ca2d4af0ac6da6bf9aff9e2"
+    },
+    "grpo.jsonl": {
+      "bytes": 11240107,
+      "sha256": "863d9dae7ef6d57b8248e7c7dfa4a748ac493310e1e55fcca9fbb9c5501d7ae6"
+    },
+    "rag_corpus.jsonl": {
+      "bytes": 243619053,
+      "sha256": "8fc75ab6e018abdb5516107f2f642d73a440c867443e671690a44c4300fd2383"
+    },
+    "sft.jsonl": {
+      "bytes": 57605169,
+      "sha256": "f169793d22380823c27366965c674782dda5bd0e2b6b87f761ff617eaf4f332b"
+    },
+    "smoke_general.jsonl": {
+      "bytes": 7518,
+      "sha256": "56599924dff755dda4919858e99a86306f5822330f925b3ea72d69723f0c74ee"
+    },
+    "smoke_unanswerable.jsonl": {
+      "bytes": 37033,
+      "sha256": "ba66baaa0dee3dc39e2f94dcb6d45f2e724cfd568c0263384efa94222be25bed"
+    },
+    "unanswerable_test.jsonl": {
+      "bytes": 180707,
+      "sha256": "a926666c900773bf17c9de88544806ead4b98e8a7dfbc8c6a4d8691f85eae6ba"
+    }
+  },
+  "finqa_financebench_company_map": {
+    "3M": "MMM",
+    "AES Corporation": "AES",
+    "AMD": "AMD",
+    "Activision Blizzard": "ATVI",
+    "Adobe": "ADBE",
+    "Amazon": "AMZN",
+    "Amcor": "AMCR",
+    "American Express": "AXP",
+    "American Water Works": "AWK",
+    "Apple": "AAPL",
+    "Best Buy": "BBY",
+    "Block": "SQ",
+    "Boeing": "BA",
+    "CVS Health": "CVS",
+    "Coca-Cola": "KO",
+    "Corning": "GLW",
+    "Costco": "COST",
+    "FedEx": "FDX",
+    "Foot Locker": "FL",
+    "General Mills": "GIS",
+    "Intel": "INTC",
+    "JPMorgan": "JPM",
+    "Johnson & Johnson": "JNJ",
+    "Kraft Heinz": "KHC",
+    "Lockheed Martin": "LMT",
+    "MGM Resorts": "MGM",
+    "McDonalds": "MCD",
+    "Microsoft": "MSFT",
+    "Netflix": "NFLX",
+    "Nike": "NKE",
+    "Oracle": "ORCL",
+    "PG&E Corporation": "PCG",
+    "Paypal": "PYPL",
+    "PepsiCo": "PEP",
+    "Pfizer": "PFE",
+    "Salesforce": "CRM",
+    "Ulta Beauty": "ULTA",
+    "Verizon": "VZ",
+    "Walmart": "WMT",
+    "eBay": "EBAY"
+  },
+  "general_counts": {
+    "GSM8K": 250,
+    "MMLU": 250
+  },
+  "grpo": 2000,
+  "grpo_answerable": 1800,
+  "grpo_moderate_proxy": 1407,
+  "grpo_recipe": {
+    "FinQA": 270,
+    "TAT-QA": 1530,
+    "refusal": 200
+  },
+  "grpo_refusal_types": {
+    "absent_period": 100,
+    "withheld_figures": 100
+  },
+  "grpo_unanswerable": 200,
+  "limitations": [
+    "TAT-QA lacks company/year; UID and normalized passage hash used.",
+    "Exact questions and contexts screened; semantic near-duplicates and prior base-model exposure cannot be ruled out.",
+    "FinanceBench is evaluation only. Its PDF text is available only for retrieval."
+  ],
+  "quality": {
+    "dev": {
+      "conflict_rows": 2,
+      "exact_duplicate_rows": 11
+    },
+    "test": {
+      "conflict_rows": 0,
+      "exact_duplicate_rows": 10
+    },
+    "train": {
+      "conflict_rows": 24,
+      "exact_duplicate_rows": 153
+    }
+  },
+  "rag": {
+    "chunks": 124100,
+    "documents_in_index": 1108,
+    "financebench_gold_pages": 168,
+    "financebench_gold_pages_with_text": 168,
+    "financebench_test_documents": 84,
+    "financebench_test_documents_covered": 84,
+    "missing_gold_pages": [],
+    "missing_test_or_validation_questions": [],
+    "note": "Gold page numbers are used only to audit presence of extracted text. Retrieval never reads gold labels. Presence is not recall.",
+    "pdf_failures": [],
+    "pdf_pages": 54120,
+    "pdfs_present": 368,
+    "pdfs_read": 368
+  },
+  "raw_qa_counts": {
+    "dev": 2551,
+    "test": 2810,
+    "train": 19466
+  },
+  "refusal_types": {
+    "absent_period": 375,
+    "withheld_figures": 375
+  },
+  "seed": 42,
+  "sft": 10000,
+  "sft_recipe": {
+    "FinQA": 1866,
+    "TAT-QA": 5434,
+    "evidence_text": 1200,
+    "general_cot": 750,
+    "refusal": 750
+  },
+  "test_counts": {
+    "FinQA": 400,
+    "FinanceBench": 150,
+    "TAT-QA": 450
+  },
+  "train_rows_removed_by_isolation": 4161,
+  "training_group_count": 2590,
+  "val_counts": {
+    "FinQA": 120,
+    "TAT-QA": 180
+  }
+}

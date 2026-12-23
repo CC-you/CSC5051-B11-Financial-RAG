@@ -1,0 +1,83 @@
+{
+  "configuration": {
+    "budget_minutes": {
+      "cpt+sft": {
+        "cpt": 30,
+        "sft": 60
+      },
+      "sft": 90,
+      "sft+grpo": {
+        "grpo": 45,
+        "sft": 45
+      }
+    },
+    "eval": {
+      "batch_size": 4,
+      "include_unit_hint": false,
+      "max_new_tokens": 512,
+      "max_prompt_tokens": 3072,
+      "rag_top_k": 4,
+      "retrieval_scope": "document"
+    },
+    "lora": {
+      "alpha": 32,
+      "dropout": 0,
+      "r": 16,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "quantization": {
+      "bits": 4,
+      "double_quant": true,
+      "type": "nf4"
+    },
+    "seed": 42,
+    "train": {
+      "batch_size": 1,
+      "cpt_block_size": 1024,
+      "grad_accum": 8,
+      "grpo_beta": 0.04,
+      "grpo_completion_length": 192,
+      "grpo_generations": 8,
+      "grpo_grad_accum": 8,
+      "grpo_prompt_length": 2048,
+      "grpo_samples": 800,
+      "learning_rates": {
+        "cpt": 0.0001,
+        "grpo": 1e-05,
+        "sft": 0.0001
+      },
+      "max_length": 2048,
+      "max_steps": 100000,
+      "sft_lr_scheduler": "budget_cosine",
+      "sft_samples": 4000,
+      "validation_examples": 12,
+      "validation_steps": 50,
+      "warmup_ratio": 0.05
+    }
+  },
+  "data_manifest_sha256": "1bbee115fa90acbb5b0d8486ee76d3cfdee803dc88a9213f73d412eb79784e98",
+  "implementation": {
+    "answers": "e77bb3a46b0a5ad160c02a4fe381da125411e78b36c9826fc38d708fec9a7752",
+    "artifacts": "8d62450185d7475d170eac521d30d0c8dbd459818ee7d10a245b3ec9142fd06a",
+    "common": "693c4226a3d878a07427bbdace84013f41ccca11a82a18a8beb97e5773a4610f",
+    "eval_progress": "96ef395e26688b797a42d2aec8867354f7602dffce678cd9a62d93edc52ca155",
+    "evaluate": "6acb6a81f446b7dce58c316204f8fc239c460dfab2bdd2c01623cc2eca107f50",
+    "metrics": "9f190e72c9c153370ead4638a72768f358c05e305bf611272c9b9a598e97671d",
+    "modeling": "0834bf624792c5ef13d02552cb3388288f491918af785c769c8a3f15aec0dbcd",
+    "retrieval": "699a0f22d9b44717d39f01f456aa007779082d5a6c52b6cca38fe3a5784c58d0",
+    "run": "9116515da3d72ffd0b78a691cd828266ed8deef2681bab2994b76181ce185e51",
+    "train": "2e4445d47cfffe8673077479582b363ad2a48c2d35d7168658400977b7fd816e"
+  },
+  "scoring_version": "financial-v3",
+  "smoke": false
+}

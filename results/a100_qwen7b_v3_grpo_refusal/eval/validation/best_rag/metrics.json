@@ -1,0 +1,58 @@
+{
+  "adapter": "/mnt/CSC5051_B11_v3_grpo_refusal/runs/a100_qwen7b_v3_grpo_refusal/cpt_sft/02_sft/adapter",
+  "adapter_signature": {
+    "adapter_config.json": "6a6f25c28003827bdc62cca99fe6e867b84e7f48aa827a564df9530f914ebd71",
+    "adapter_model.safetensors": "c4743fe4419cce8957c27e203fcc57708c8fa11a817a9304ac19045389577cfb"
+  },
+  "answerable_refusal_rate": 0.0,
+  "answerable_semantic_refusal_rate": 0.0,
+  "by_dataset": {
+    "FinQA": {
+      "count": 120,
+      "exact_accuracy": 0.39166666666666666,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.3865546218487395,
+      "refusal_rate": 0.0,
+      "relaxed_numeric_accuracy": 0.5294117647058824,
+      "relaxed_numeric_count": 119,
+      "score": 0.39166666666666666,
+      "truncated_contexts": 0
+    },
+    "TAT-QA": {
+      "count": 180,
+      "exact_accuracy": 0.6666666666666666,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.7153846153846154,
+      "refusal_rate": 0.0,
+      "score": 0.7450098953341252,
+      "truncated_contexts": 0
+    }
+  },
+  "count": 300,
+  "domain_exact_accuracy": 0.5566666666666666,
+  "domain_score": 0.6036726038671418,
+  "general_accuracy": null,
+  "generated_tokens": 9577,
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "gpu_hours_inference": 0.10761477158818808,
+  "hallucinated_numeric_rate": null,
+  "hallucination_rate": null,
+  "index_load_seconds": 1.4521931447088718,
+  "inference_seconds": 387.4131777174771,
+  "input_sha256": {
+    "finance_validation.jsonl": "f14a5f55c8eec69be4be5dfa21aaa9c0452c3b3af00f6b6d85a1118f067bb3c6"
+  },
+  "mode": "rag",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_load_seconds": 19.404335513710976,
+  "peak_allocated_bytes": 8884298752,
+  "prompt_tokens": 309398,
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "scoring_version": "financial-v3",
+  "semantic_refusal_rate": null,
+  "session_inference_wall_seconds": 391.38547594845295,
+  "smoke": false,
+  "split": "validation",
+  "strict_refusal_rate": null,
+  "unsupported_final_number_rate": null
+}

@@ -1,0 +1,55 @@
+{
+  "adapter": null,
+  "adapter_signature": null,
+  "answerable_refusal_rate": 0.9833333333333333,
+  "answerable_semantic_refusal_rate": 0.9833333333333333,
+  "by_dataset": {
+    "FinQA": {
+      "count": 120,
+      "exact_accuracy": 0.0,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.0,
+      "refusal_rate": 0.9916666666666667,
+      "relaxed_numeric_accuracy": 0.0,
+      "relaxed_numeric_count": 119,
+      "score": 0.0,
+      "truncated_contexts": 0
+    },
+    "TAT-QA": {
+      "count": 180,
+      "exact_accuracy": 0.0,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.0,
+      "refusal_rate": 0.9777777777777777,
+      "score": 0.0,
+      "truncated_contexts": 0
+    }
+  },
+  "count": 300,
+  "domain_exact_accuracy": 0.0,
+  "domain_score": 0.0,
+  "general_accuracy": null,
+  "generated_tokens": 4485,
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "gpu_hours_inference": 0.030122061831255754,
+  "hallucinated_numeric_rate": null,
+  "hallucination_rate": null,
+  "index_load_seconds": 1.0728836059570312e-06,
+  "inference_seconds": 108.43942259252071,
+  "input_sha256": {
+    "finance_validation.jsonl": "f14a5f55c8eec69be4be5dfa21aaa9c0452c3b3af00f6b6d85a1118f067bb3c6"
+  },
+  "mode": "closed",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_load_seconds": 18.764860402792692,
+  "peak_allocated_bytes": 5819002368,
+  "prompt_tokens": 45614,
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "scoring_version": "financial-v3",
+  "semantic_refusal_rate": null,
+  "session_inference_wall_seconds": 114.26809142157435,
+  "smoke": false,
+  "split": "validation",
+  "strict_refusal_rate": null,
+  "unsupported_final_number_rate": null
+}

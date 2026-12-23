@@ -1,0 +1,98 @@
+{
+  "adapter": null,
+  "adapter_signature": null,
+  "answerable_refusal_rate": 0.082,
+  "answerable_semantic_refusal_rate": 0.082,
+  "by_dataset": {
+    "FinQA": {
+      "count": 400,
+      "exact_accuracy": 0.29,
+      "hit_max_new_tokens_rate": 0.0025,
+      "numeric_exact_accuracy": 0.28498727735368956,
+      "refusal_rate": 0.065,
+      "relaxed_numeric_accuracy": 0.4732824427480916,
+      "relaxed_numeric_count": 393,
+      "score": 0.29,
+      "truncated_contexts": 0
+    },
+    "FinanceBench": {
+      "count": 150,
+      "exact_accuracy": 0.19333333333333333,
+      "hit_max_new_tokens_rate": 0.02,
+      "numeric_exact_accuracy": 0.5192307692307693,
+      "refusal_rate": 0.23333333333333334,
+      "score": 0.26490002288685693,
+      "truncated_contexts": 3
+    },
+    "FinanceBench-derived-controlled": {
+      "count": 40,
+      "exact_accuracy": 1.0,
+      "hallucinated_numeric_rate": 0.0,
+      "hallucination_rate": 0.0,
+      "hit_max_new_tokens_rate": 0.0,
+      "refusal_rate": 1.0,
+      "score": 1.0,
+      "semantic_refusal_rate": 1.0,
+      "strict_refusal_rate": 1.0,
+      "truncated_contexts": 1,
+      "unsupported_final_number_rate": 0.0
+    },
+    "GSM8K": {
+      "count": 250,
+      "exact_accuracy": 0.912,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.912,
+      "refusal_rate": 0.0,
+      "relaxed_numeric_accuracy": 0.916,
+      "relaxed_numeric_count": 250,
+      "score": 0.912,
+      "truncated_contexts": 0
+    },
+    "MMLU": {
+      "count": 250,
+      "exact_accuracy": 0.672,
+      "hit_max_new_tokens_rate": 0.0,
+      "refusal_rate": 0.0,
+      "score": 0.672,
+      "truncated_contexts": 0
+    },
+    "TAT-QA": {
+      "count": 450,
+      "exact_accuracy": 0.45555555555555555,
+      "hit_max_new_tokens_rate": 0.0,
+      "numeric_exact_accuracy": 0.6096774193548387,
+      "refusal_rate": 0.04666666666666667,
+      "score": 0.49619700938489003,
+      "truncated_contexts": 0
+    }
+  },
+  "count": 1540,
+  "domain_exact_accuracy": 0.35,
+  "domain_score": 0.37902365765622903,
+  "general_accuracy": 0.792,
+  "generated_tokens": 195982,
+  "gpu": "NVIDIA A100-PCIE-40GB",
+  "gpu_hours_inference": 1.23731294936397,
+  "hallucinated_numeric_rate": 0.0,
+  "hallucination_rate": 0.0,
+  "index_load_seconds": 1.3150274753570557e-06,
+  "inference_seconds": 4454.326617710292,
+  "input_sha256": {
+    "finance_test.jsonl": "27181f6710b0e481239bb97327900a936ccbfed6b838b34ddeee54fec6462cd7",
+    "general_test.jsonl": "5c206ee05e372591a7f04f3eff1f15cb14aa6bbb3ca2d4af0ac6da6bf9aff9e2",
+    "unanswerable_test.jsonl": "a926666c900773bf17c9de88544806ead4b98e8a7dfbc8c6a4d8691f85eae6ba"
+  },
+  "mode": "oracle",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_load_seconds": 19.494194854050875,
+  "peak_allocated_bytes": 8088064000,
+  "prompt_tokens": 1045768,
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "scoring_version": "financial-v3",
+  "semantic_refusal_rate": 1.0,
+  "session_inference_wall_seconds": 4466.19511660561,
+  "smoke": false,
+  "split": "test",
+  "strict_refusal_rate": 1.0,
+  "unsupported_final_number_rate": 0.0
+}

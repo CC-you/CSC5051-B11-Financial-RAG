@@ -1,0 +1,15 @@
+{
+  "best_route": "cpt_sft",
+  "scoring_version": "financial-v3",
+  "selection_metric": "validation rag domain_score",
+  "tie_break_order": [
+    "sft",
+    "cpt_sft",
+    "sft_grpo"
+  ],
+  "validation_scores": {
+    "cpt_sft": 0.6036726038671418,
+    "sft": 0.6021204308673903,
+    "sft_grpo": 0.5961712006298353
+  }
+}

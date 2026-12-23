@@ -1,0 +1,66 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "seed": 42,
+  "quantization": {
+    "bits": 4,
+    "type": "nf4",
+    "double_quant": true
+  },
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "train": {
+    "max_length": 2048,
+    "cpt_block_size": 1024,
+    "sft_samples": 4000,
+    "grpo_samples": 800,
+    "batch_size": 1,
+    "grad_accum": 8,
+    "learning_rates": {
+      "cpt": 0.0001,
+      "sft": 0.0001,
+      "grpo": 1e-05
+    },
+    "max_steps": 100000,
+    "grpo_prompt_length": 2048,
+    "grpo_completion_length": 192,
+    "grpo_generations": 8,
+    "grpo_grad_accum": 8,
+    "grpo_beta": 0.04,
+    "warmup_ratio": 0.05,
+    "validation_examples": 12,
+    "validation_steps": 50,
+    "sft_lr_scheduler": "budget_cosine"
+  },
+  "budget_minutes": {
+    "sft": 90,
+    "cpt+sft": {
+      "cpt": 30,
+      "sft": 60
+    },
+    "sft+grpo": {
+      "sft": 45,
+      "grpo": 45
+    }
+  },
+  "eval": {
+    "max_prompt_tokens": 3072,
+    "max_new_tokens": 512,
+    "batch_size": 4,
+    "rag_top_k": 4,
+    "include_unit_hint": false,
+    "retrieval_scope": "document"
+  }
+}
