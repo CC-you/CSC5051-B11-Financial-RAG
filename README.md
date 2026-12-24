@@ -104,13 +104,17 @@ python -m finance_llm.run oracle --config "$CFG" --run "$RUN_DIR"
 
 The main table is written to `<RUN_DIR>/stage_comparison.csv` (archived reference: [`results/a100_qwen7b_v3_grpo_refusal/stage_comparison.csv`](results/a100_qwen7b_v3_grpo_refusal/stage_comparison.csv)). See also [`results/logs/run_formal_grpo_refusal.sh`](results/logs/run_formal_grpo_refusal.sh) for the exact Linux A100 execution script and [`notebooks/CSC5051_B11_A100_Colab_v3.ipynb`](notebooks/CSC5051_B11_A100_Colab_v3.ipynb) for Colab execution.
 
-### 3. Replay Human-Audit Summary (CPU-only)
+### 3. Replay the archived FinanceBench audit (CPU only)
+
+Run from the repository root with the dependencies in `requirements.txt` installed. This command writes a separate replay directory and preserves the confirmed exports.
 
 ```bash
-python human_review/finalize_human_review.py
+python human_review/finalize_human_review.py --accept-ai-for-clear --output-dir runs/review_replay
 ```
 
-Confirmed exports are archived in [`human_review/confirmed_exports/human_review_summary.csv`](human_review/confirmed_exports/human_review_summary.csv).
+The script reads the workbook and the six test folders under `results/a100_qwen7b_v3_grpo_refusal/eval/test`. Use `--eval-dir PATH` to select another copy of these frozen outputs. The flag retains the pre-audit labels for 208 blank high-confidence rows and 40 blank probe checks. All 51 borderline decisions must be explicit. Omit the flag for fully manual review.
+
+Compare `runs/review_replay/human_review_summary.csv` with the [confirmed summary](human_review/confirmed_exports/human_review_summary.csv). The console reports `borderline_only_kappa=0.726` (7 overrides in 51 decisions) separately from agreement including inherited labels. The paired audit difference is +1.33 pp (95% CI [-4.00, +6.67]).
 
 ---
 

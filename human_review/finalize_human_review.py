@@ -5,7 +5,7 @@ Finalize v3 Human Review after human reviewers complete sign-off.
 Usage:
     python finalize_human_review.py
 
-What this script does (READ-ONLY on Archive; writes only inside confirmed_exports/):
+What this script does (read-only on evaluation inputs):
 1. Reads your completed `financebench_blind_preaudit.csv` and `unanswerable_40_checklist.csv`.
 2. Validates every row has an explicit human decision (`0` or `1`) in `human_final_0_or_1`
    (or pass `--accept-ai-for-clear` ONLY if you have already audited all BORDERLINE_MUST_CHECK
@@ -16,7 +16,7 @@ What this script does (READ-ONLY on Archive; writes only inside confirmed_export
 4. Computes exact per-route Human Accuracy vs Automatic Score, Human-vs-AI agreement (Cohen's kappa),
    Base+RAG vs Best+RAG paired human accuracy contrast (5,000-resample bootstrap 95% CI),
    and writes complete `financebench_manual_review.csv` & `unanswerable_manual_review.csv`
-   into `v3_Human_Review/confirmed_exports/<route>/` (without modifying `Archive/`).
+   under --output-dir (default: human_review/confirmed_exports).
 """
 
 import argparse
@@ -28,7 +28,7 @@ from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-ARCHIVE_TEST = os.path.join(ROOT, "Archive", "runs", "a100_qwen7b_v3_grpo_refusal", "eval", "test")
+DEFAULT_EVAL_DIR = os.path.join(ROOT, "results", "a100_qwen7b_v3_grpo_refusal", "eval", "test")
 EXPORT_DIR = os.path.join(HERE, "confirmed_exports")
 ROUTES = ["base", "base_rag", "sft", "cpt_sft", "sft_grpo", "best_rag"]
 
@@ -66,10 +66,14 @@ def main():
     ap.add_argument(
         "--accept-ai-for-clear",
         action="store_true",
-        help="Allow blank human_final_0_or_1 on HIGH_CLEAR_0/HIGH_CLEAR_1 rows to inherit AI pre-audit label. "
+        help="Allow blank human_final_0_or_1 on HIGH_CLEAR_0/HIGH_CLEAR_1 rows to inherit AI pre-audit labels and use probe pre-audit labels for blank checklist rows. "
              "BORDERLINE_MUST_CHECK rows STILL require explicit human 0/1 entry!",
     )
+    ap.add_argument("--eval-dir", default=DEFAULT_EVAL_DIR, help="Frozen test directory containing the six route folders.")
+    ap.add_argument("--output-dir", default=EXPORT_DIR, help="Destination directory for review exports.")
     args = ap.parse_args()
+    if os.path.realpath(args.eval_dir) == os.path.realpath(args.output_dir):
+        ap.error("Use separate evaluation and output directories to protect the source CSV files.")
 
     # 1. Load blind pre-audit worksheet (prefer formatted Excel workbook if present)
     xlsx_path = os.path.join(HERE, "v3_Human_Review_Workbook.xlsx")
@@ -122,6 +126,7 @@ def main():
     missing_borderline = []
     missing_clear = []
     ai_labels, hu_labels = [], []
+    borderline_ai, borderline_human = [], []
     overrides = 0
 
     for row in fb_records:
@@ -138,7 +143,7 @@ def main():
             if conf == "BORDERLINE_MUST_CHECK":
                 missing_borderline.append(rid)
                 continue
-            elif args.accept_ai_for_clear:
+            elif args.accept_ai_for_clear and conf in ("HIGH_CLEAR_0", "HIGH_CLEAR_1"):
                 hu_val = ai_val
                 note = hu_note or f"[Confirmed AI clear pre-audit] {ai_reason}"
             else:
@@ -150,6 +155,9 @@ def main():
             hu_val = int(raw_hu)
             note = hu_note or ai_reason
 
+        if conf == "BORDERLINE_MUST_CHECK":
+            borderline_ai.append(ai_val)
+            borderline_human.append(hu_val)
         if hu_val != ai_val:
             overrides += 1
         ai_labels.append(ai_val)
@@ -208,15 +216,15 @@ def main():
             by_route_item[route][iid] = {"human": val, "auto": auto, "kind": kind, "note": note, "is_refusal": is_ref}
             by_route_kind[route][kind].append((val, auto))
 
-    # 4. Export complete per-route CSVs into confirmed_exports/ (Archive stays untouched!)
-    os.makedirs(EXPORT_DIR, exist_ok=True)
+    # 4. Export the six reviewed routes separately from their source files.
+    os.makedirs(args.output_dir, exist_ok=True)
     summary_rows = []
     for route in ROUTES:
-        r_out = os.path.join(EXPORT_DIR, route)
+        r_out = os.path.join(args.output_dir, route)
         os.makedirs(r_out, exist_ok=True)
 
         # FinanceBench export
-        src_fb = os.path.join(ARCHIVE_TEST, route, "financebench_manual_review.csv")
+        src_fb = os.path.join(args.eval_dir, route, "financebench_manual_review.csv")
         dst_fb = os.path.join(r_out, "financebench_manual_review.csv")
         fb_scores, auto_scores = [], []
         with open(src_fb, encoding="utf-8-sig", newline="") as fin, open(dst_fb, "w", encoding="utf-8-sig", newline="") as fout:
@@ -232,7 +240,7 @@ def main():
                 auto_scores.append(info["auto"])
 
         # Unanswerable export
-        src_un = os.path.join(ARCHIVE_TEST, route, "unanswerable_manual_review.csv")
+        src_un = os.path.join(args.eval_dir, route, "unanswerable_manual_review.csv")
         dst_un = os.path.join(r_out, "unanswerable_manual_review.csv")
         un_scores = []
         with open(src_un, encoding="utf-8-sig", newline="") as fin, open(dst_un, "w", encoding="utf-8-sig", newline="") as fout:
@@ -270,7 +278,7 @@ def main():
     delta_pp, ci_lo, ci_hi = paired_bootstrap_ci(best_vec, base_vec)
     kappa = cohens_kappa(ai_labels, hu_labels)
 
-    sum_csv = os.path.join(EXPORT_DIR, "human_review_summary.csv")
+    sum_csv = os.path.join(args.output_dir, "human_review_summary.csv")
     with open(sum_csv, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(summary_rows[0].keys()))
         w.writeheader()
@@ -285,8 +293,11 @@ def main():
             f"| UnansHall={r['unanswerable_human_hallucination_pct']:4.1f}%"
         )
     print(f"\nPaired Human Accuracy Contrast (best_rag - base_rag, n=150): {delta_pp:+.2f} pp  [95% CI: {ci_lo:+.2f}, {ci_hi:+.2f}]")
-    print(f"Human vs AI Pre-Audit Agreement (n={len(ai_labels)}): overrides={overrides}, raw_agree={(1 - overrides/len(ai_labels))*100:.1f}%, Cohen's kappa={kappa:.3f}")
-    print(f"\nExported complete per-route CSVs & summary to: {EXPORT_DIR}")
+    print(f"Final vs AI labels (including inherited labels, n={len(ai_labels)}): overrides={overrides}, raw_agree={(1 - overrides/len(ai_labels))*100:.1f}%, Cohen's kappa={kappa:.3f}")
+    borderline_only_kappa = cohens_kappa(borderline_ai, borderline_human)
+    changes = sum(ai != hu for ai, hu in zip(borderline_ai, borderline_human))
+    print(f"borderline_only_kappa={borderline_only_kappa:.3f} (n={len(borderline_ai)}, overrides={changes})")
+    print(f"\nExported complete per-route CSVs & summary to: {args.output_dir}")
 
 
 if __name__ == "__main__":
